@@ -3,21 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/kenya), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-11-05.
 
-## Identifying Kenya
-
-- Kenya is mostly covered in Generation 4 **pickup truck coverage**. Most trucks are blurred out, but sometimes you can see parts of the car, which can be many different colors, or a **snorkel**. NOTE: It is the only country other than Mongolia with a snorkel in Generation 4.
-- Outer lines in Kenya will always be solid white, while inner lines will be yellow and either solid or dashed.
-- Kenyan poles are either made of concrete or wood, and have an** L shaped crossbar**. NOTE: A [similar pole](https://maps.app.goo.gl/tZNFYkUB6yvXdjgn6) can be found in Ghana.
-- On a lot of the coverage you will see a grey Toyota SUV following the Street View car.
-- Kenya uses **long white** front licence plates. The rear counterpart is **square** and **yellow**.
-- This mobile network brand named **Safaricom **is unique to Kenya, and almost every city has one location.
-- Directional signs are **green **with a white border and text. They often display road numbers in white or [yellow](https://goo.gl/maps/DqEYtasj9mwbfE3G7).
-- While infrequent, road signs in Kenya will mostly be **red and white**.
-- These **repurposed vans** can be found all over Kenya. NOTE: While these vans can also be found in Uganda, the [design](https://goo.gl/maps/zn7PBhoaiJuyv6Ju7) of the vehicle wrap is clearly different.
-- Many species of **eucalyptus **are commonly found in Kenya. They can be identified by their long, often clumped leaves, and smooth bark. NOTE: Eucalyptus trees can be found in other countries. Use this information to help reinforce your country guess.
-- Generation 3 coverage in Kenya often features a **visible roof rack ** and a **snorkel**. Some Generation 3 coverage has [no visible car](https://maps.app.goo.gl/UGBAo7hH2mhLsUv46).
-- You will often see pole markings with a **skull** and a **danger message** on it.
-
 ## Regional/county-specific clues
 
 - Upon closer inspection of signs, billboards and posters, you will notice that the **county name** is often written. Therefore, knowledge of Kenyan counties can be extremely useful in region guessing. _You can practise Kenyan counties using the quiz in the resource section._
@@ -35,6 +20,21 @@ Guide updated on plonkit: 2026-11-05.
 - Houses that are made of **mud and sticks** are commonly seen around the western part of the country and the coast.
 - These **light color bricks** with **excessive amounts of mortar** are found along the coast. [Walls](https://maps.app.goo.gl/k9LPg72T65jHNfLi8) made of these bricks are commonly seen in this area.
 - Kenya has many **unique **Google cars in and around its National Parks and Reserves. These are still identifiable by the snorkel which is present in almost all of them. Many of the National Park and Reserve cars must be used in conjunction with landscape, as they can be found in multiple areas. _You can learn more about these National Parks and Reserves in the spotlight section._
+
+## Identifying Kenya
+
+- Kenya is mostly covered in Generation 4 **pickup truck coverage**. Most trucks are blurred out, but sometimes you can see parts of the car, which can be many different colors, or a **snorkel**. NOTE: It is the only country other than Mongolia with a snorkel in Generation 4.
+- Outer lines in Kenya will always be solid white, while inner lines will be yellow and either solid or dashed.
+- Kenyan poles are either made of concrete or wood, and have an** L shaped crossbar**. NOTE: A [similar pole](https://maps.app.goo.gl/tZNFYkUB6yvXdjgn6) can be found in Ghana.
+- On a lot of the coverage you will see a grey Toyota SUV following the Street View car.
+- Kenya uses **long white** front licence plates. The rear counterpart is **square** and **yellow**.
+- This mobile network brand named **Safaricom **is unique to Kenya, and almost every city has one location.
+- Directional signs are **green **with a white border and text. They often display road numbers in white or [yellow](https://goo.gl/maps/DqEYtasj9mwbfE3G7).
+- While infrequent, road signs in Kenya will mostly be **red and white**.
+- These **repurposed vans** can be found all over Kenya. NOTE: While these vans can also be found in Uganda, the [design](https://goo.gl/maps/zn7PBhoaiJuyv6Ju7) of the vehicle wrap is clearly different.
+- Many species of **eucalyptus **are commonly found in Kenya. They can be identified by their long, often clumped leaves, and smooth bark. NOTE: Eucalyptus trees can be found in other countries. Use this information to help reinforce your country guess.
+- Generation 3 coverage in Kenya often features a **visible roof rack ** and a **snorkel**. Some Generation 3 coverage has [no visible car](https://maps.app.goo.gl/UGBAo7hH2mhLsUv46).
+- You will often see pole markings with a **skull** and a **danger message** on it.
 
 ## Spotlight
 

@@ -3,6 +3,13 @@
 Source: [Plonk It](https://www.plonkit.net/jersey), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2023-03-06.
 
+## Regional and parish-specific clues
+
+- Most street name signs in Jersey are adorned with the **coat of arms** of the parish in which they are located. _You can click on the graphic to enlarge it._
+- Contrasting with the island’s typically rural look, the area surrounding the capital city of** St Helier** is more urbanised, featuring taller buildings, narrower streets and a more lively atmosphere.
+- The Les Mielles Nature Reserve is a vast, **treeless **expanse located on Jersey’s western coast. Combined with the gentle westward slope and partially overcast coverage, this makes for a very recognisable area.
+- Imagery containing a greenish-purple **discolouration **can be found in the southwest of the island. NOTE: This glitch typically makes parts of the screen appear darker than they actually are. In addition, it blends into the landscape more seamlessly than [other glitches](https://goo.gl/maps/4B8quhU7FXLricWn7). Moreover, this glitch is not unique to Jersey. It can be found in other countries as well.
+
 ## Identifying Jersey
 
 - Jersey is a self-governing** island territory** in the Channel Islands, located off France’s northwestern coast. It is a British Crown Dependency, so for country streaks purposes it is counted as part of the United Kingdom.
@@ -17,13 +24,6 @@ Guide updated on plonkit: 2023-03-06.
 - Jersey uses **yellow give-way lines** at intersections. NOTE: In contrast, the UK typically uses double dotted [white lines](https://goo.gl/maps/bKPN9mD7NQVUyoUi9) for this purpose.
 - Jersey has an extensive network of cycling routes. Most notably, you will find [signs](https://goo.gl/maps/i9MW5htcqMZYhqRq9) referencing the start or end of a **“Green Lane”**. Blue [**route markers**](https://goo.gl/maps/kqz88wFjRsujGHFx5), containing a map of the island in the centre, are also common.
 - Some road signs are **asymmetrically **attached to their signposts. This appears to be more prevalent on Jersey than on the British mainland. NOTE: Keep in mind that this only applies to a minority of signs. Most are attached regularly.
-
-## Regional and parish-specific clues
-
-- Most street name signs in Jersey are adorned with the **coat of arms** of the parish in which they are located. _You can click on the graphic to enlarge it._
-- Contrasting with the island’s typically rural look, the area surrounding the capital city of** St Helier** is more urbanised, featuring taller buildings, narrower streets and a more lively atmosphere.
-- The Les Mielles Nature Reserve is a vast, **treeless **expanse located on Jersey’s western coast. Combined with the gentle westward slope and partially overcast coverage, this makes for a very recognisable area.
-- Imagery containing a greenish-purple **discolouration **can be found in the southwest of the island. NOTE: This glitch typically makes parts of the screen appear darker than they actually are. In addition, it blends into the landscape more seamlessly than [other glitches](https://goo.gl/maps/4B8quhU7FXLricWn7). Moreover, this glitch is not unique to Jersey. It can be found in other countries as well.
 
 ## Spotlight
 

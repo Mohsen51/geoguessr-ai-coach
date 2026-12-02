@@ -3,28 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/russia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-25.
 
-## Identifying Russia
-
-- Russian licence plates are **fully white** with black text. NOTE: Most European counterparts will feature a blue strip on the left hand side.
-- The Russian language uses the **Cyrillic script**, and contains the special letters Ы, Э, Ё and Ъ. Ё is also used in Mongolian and Ъ is used in Bulgarian. NOTE: You may rarely come across Russian in both [Ukraine](https://www.google.com/maps/@46.7466337,33.3598742,3a,15y,252.53h,96.14t/data=!3m6!1e1!3m4!1snFUnRbez3yFUVjnKG9azVg!2e0!7i13312!8i6656?entry=ttu) and eastern [Estonia](https://www.google.com/maps/@59.3779623,28.1969594,3a,15y,61.93h,93.19t,1.18r/data=!3m7!1e1!3m5!1sLI0Eu3YxRqFjCr2pUN2tAw!2e0!5s20230901T000000!7i16384!8i8192?entry=ttu).
-- The Russian word for street is **улица** (ulitsa), sometimes abbreviated **ул.** (ul.). NOTE: Bulgarian and most other Slavic languages also use улица / ulica. The Ukrainian word however is вулиця (vulytsya), abbreviated вул. (vul.).
-- The Russian word for city is **город** (gorod), abbreviated **г.** (g.). NOTE: The Ukrainian word is місто (misto), abbreviated м. (m.).
-- Russia has three main types of bollards: a very thin type being attached to a stick, one with a black top section and a red vertical reflector below and a German-style bollard.
-- Near intersections in Russia you will commonly see a very **large number of bollards**.
-- Along with containing a large number of bollards, many intersections are **unusually wide** compared to other countries.
-- Signposts in Russia often have **black painted bottoms**. NOTE: This is also common in Kazakhstan.
-- Russia mainly uses **square concrete poles**. NOTE: Square concrete poles can be seen in other post-Soviet countries, such as Ukraine, Lithuania, Estonia, Georgia, Kazakhstan, and Kyrgyzstan.
-- You can often see **concrete support blocks** at the bottom of utility poles, with wooden poles often being raised above ground by the support. NOTE: [Similar blocks](https://www.google.com/maps/@48.4300351,17.7728644,3a,32.5y,3.03h,74.13t/data=!3m6!1e1!3m4!1sQ_utNdLPQAxCA1f1l0Jgnw!2e0!7i16384!8i8192?entry=ttu) are found in several Central and Eastern European countries.
-- Three Generation 3 Street View cars are commonly found in Russia. The two most useful ones for recognising Russia are a black and a [white](https://goo.gl/maps/MmC3SpuSmhV5ezux9) car, both with a long antenna. You may also see a [short antenna](https://goo.gl/maps/x1ryuJiJL9VjkEWx6) without a visible car. NOTE: Short antenna without a visible car in Generation 3 is common in Europe. Both black and white cars with long antenna can show up in Generation 3 Europe, but are not as common.
-- Russian pedestrian signs have a simply drawn person and **three stripes**. Signs will commonly have a **bright yellow border**. NOTE: Ukraine, Lithuania, Mongolia, Kazakhstan and Kyrgyzstan use the same design.
-- Russian pedestrian crossings contain alternating **white and yellow stripes**. NOTE: This is also common in Kazakhstan.
-- **Black and white striped guardrails**, kerbs and bridge barriers are common in Russia.
-- The vast majority of urban housing in Russia are large rectangular apartment buildings made of simple concrete. [Newer buildings](https://goo.gl/maps/qSWTTiaLytipTyBd7) in wealthier areas appear more modern.
-- Rural housing in Russia consists mostly of a **basic wooden structure** with metal roofs.
-- This style of **richly decorated window frames** is commonly found on traditional Russian homes, especially on log cabins. They are often painted blue.
-- In urban areas, you can sometimes see **pipes** which are exposed above the ground and are held up by other vertical pipes. NOTE: This also occurs in Georgia and Ukraine, but in Ukraine it is less common.
-- **Black & white-striped pole shields** are common along highways, especially in European Russia.
-
 ## Regional clues
 
 
@@ -109,6 +87,28 @@ Guide updated on plonkit: 2026-10-25.
 - [Generation 4 red car](https://maps.app.goo.gl/XZNnHtvtZbyWYqt99) is the most common generation 4 car meta, found primarily east around [Khanty-Mansi](https://maps.app.goo.gl/urkHYCZryyhY8kxdA), as well as along the main highways down to [Irkutsk](https://maps.app.goo.gl/xm2khKQjsmjipnq9A) and [Ulan-Ude](https://maps.app.goo.gl/camcQ4mEZpFN61Um9). There is also a sizable patch near [Penza](https://maps.app.goo.gl/V1cagu4DLNtD9pGq5) and [Tatarstan](https://maps.app.goo.gl/vitVoMssWGjKgixL6), as well as [Rostov-on-Don](https://maps.app.goo.gl/YCTYFcj5NZ1efTRN9).
 - [Generation 4 white car](https://maps.app.goo.gl/ysyGKt4TvtWbGAHC7) is found in the May coverage near [Lipetsk](https://maps.app.goo.gl/FS32oVQjxE4G5bu57), in [Moscow city](https://maps.app.goo.gl/YtkYaj1V3t1P5nqk9), and most notably across all the coverage north of Berkatit in the [Sakha Republic](https://maps.app.goo.gl/vE7pUiAVqX3rvTAg7) and [Magadan](https://maps.app.goo.gl/AGFGntoW6UFFcPm79).
 - [Generation 4 black car](https://maps.app.goo.gl/hV1BDavTfgWjBezk8) is found mostly near [Moscow](https://maps.app.goo.gl/d3GSjMCXAaZiwfBp9), [Tver](https://maps.app.goo.gl/UqwBFR7gry7wDpZy9), and [Voronezh](https://maps.app.goo.gl/p5YktDMBB7Mksd8SA), with some also existing in [Tatarstan](https://maps.app.goo.gl/w6tJLmTsuvTsMHvJ6) and less commonly in the south.
+
+## Identifying Russia
+
+- Russian licence plates are **fully white** with black text. NOTE: Most European counterparts will feature a blue strip on the left hand side.
+- The Russian language uses the **Cyrillic script**, and contains the special letters Ы, Э, Ё and Ъ. Ё is also used in Mongolian and Ъ is used in Bulgarian. NOTE: You may rarely come across Russian in both [Ukraine](https://www.google.com/maps/@46.7466337,33.3598742,3a,15y,252.53h,96.14t/data=!3m6!1e1!3m4!1snFUnRbez3yFUVjnKG9azVg!2e0!7i13312!8i6656?entry=ttu) and eastern [Estonia](https://www.google.com/maps/@59.3779623,28.1969594,3a,15y,61.93h,93.19t,1.18r/data=!3m7!1e1!3m5!1sLI0Eu3YxRqFjCr2pUN2tAw!2e0!5s20230901T000000!7i16384!8i8192?entry=ttu).
+- The Russian word for street is **улица** (ulitsa), sometimes abbreviated **ул.** (ul.). NOTE: Bulgarian and most other Slavic languages also use улица / ulica. The Ukrainian word however is вулиця (vulytsya), abbreviated вул. (vul.).
+- The Russian word for city is **город** (gorod), abbreviated **г.** (g.). NOTE: The Ukrainian word is місто (misto), abbreviated м. (m.).
+- Russia has three main types of bollards: a very thin type being attached to a stick, one with a black top section and a red vertical reflector below and a German-style bollard.
+- Near intersections in Russia you will commonly see a very **large number of bollards**.
+- Along with containing a large number of bollards, many intersections are **unusually wide** compared to other countries.
+- Signposts in Russia often have **black painted bottoms**. NOTE: This is also common in Kazakhstan.
+- Russia mainly uses **square concrete poles**. NOTE: Square concrete poles can be seen in other post-Soviet countries, such as Ukraine, Lithuania, Estonia, Georgia, Kazakhstan, and Kyrgyzstan.
+- You can often see **concrete support blocks** at the bottom of utility poles, with wooden poles often being raised above ground by the support. NOTE: [Similar blocks](https://www.google.com/maps/@48.4300351,17.7728644,3a,32.5y,3.03h,74.13t/data=!3m6!1e1!3m4!1sQ_utNdLPQAxCA1f1l0Jgnw!2e0!7i16384!8i8192?entry=ttu) are found in several Central and Eastern European countries.
+- Three Generation 3 Street View cars are commonly found in Russia. The two most useful ones for recognising Russia are a black and a [white](https://goo.gl/maps/MmC3SpuSmhV5ezux9) car, both with a long antenna. You may also see a [short antenna](https://goo.gl/maps/x1ryuJiJL9VjkEWx6) without a visible car. NOTE: Short antenna without a visible car in Generation 3 is common in Europe. Both black and white cars with long antenna can show up in Generation 3 Europe, but are not as common.
+- Russian pedestrian signs have a simply drawn person and **three stripes**. Signs will commonly have a **bright yellow border**. NOTE: Ukraine, Lithuania, Mongolia, Kazakhstan and Kyrgyzstan use the same design.
+- Russian pedestrian crossings contain alternating **white and yellow stripes**. NOTE: This is also common in Kazakhstan.
+- **Black and white striped guardrails**, kerbs and bridge barriers are common in Russia.
+- The vast majority of urban housing in Russia are large rectangular apartment buildings made of simple concrete. [Newer buildings](https://goo.gl/maps/qSWTTiaLytipTyBd7) in wealthier areas appear more modern.
+- Rural housing in Russia consists mostly of a **basic wooden structure** with metal roofs.
+- This style of **richly decorated window frames** is commonly found on traditional Russian homes, especially on log cabins. They are often painted blue.
+- In urban areas, you can sometimes see **pipes** which are exposed above the ground and are held up by other vertical pipes. NOTE: This also occurs in Georgia and Ukraine, but in Ukraine it is less common.
+- **Black & white-striped pole shields** are common along highways, especially in European Russia.
 
 ## Spotlight
 

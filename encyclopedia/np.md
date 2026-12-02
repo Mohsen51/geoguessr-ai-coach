@@ -3,20 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/nepal), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-03-02.
 
-## Identifying Nepal
-
-- Nepali licence plates are typically fairly long, with the most common design being white. Private vehicles use red plates, while public vehicles use black ones.
-- All of the road coverage in Nepal was taken with what’s commonly referred to as **“shitcam”**, which is a low-quality camera that can typically be recognised by the brownish colours and often, but not always, by a large circular blur covering the Street View car. NOTE: Shitcam coverage is also very common in India and can rarely be found in Bangladesh and Sri Lanka.
-- Nepal drives on the** left side** of the road.
-- Nepal uses the **Devanagari script**, which can be recognised by the line going through the top of each word and the straight vertical lines found in the majority of all letters. NOTE: The characters ङ and especially ङ्ग are much more common in Nepali than in Hindi/Marathi. It is also quite common to find [native Devanagari numbers](https://maps.app.goo.gl/iZWe7Td5ovENJDEF7) on signage in Nepal, which is very rare in India.
-- Nepal typically uses square concrete poles in the flat areas, and thin metallic poles in the mountainous regions. The poletops vary, but it is often some kind of trident. The concrete pole with a [trident pole top and triangle supports](https://maps.app.goo.gl/ZpwKw2HMY3K4QkQy9) is unique to Nepal. Another common pole almost unique to Nepal is a concrete square pole with [2 vertical insulators](https://maps.app.goo.gl/RBVJCNrtq2enZDS47) on the sides with a wide gap between them. Other poles can often appear very similar to poles in India.
-- Nepal commonly uses **outer yellow road lines** that are either [dashed](https://maps.app.goo.gl/QEJcARP1NNPetPwS8) or [solid](https://maps.app.goo.gl/sAwmxo23B4o9Hc4m7), with dashed white lines in the middle of bigger roads. Solid outer yellows are very common in eastern Bagmati province.
-- Nepal mainly uses **black-and-white striped concrete bollards** that often have a **red marking** on the top. The amount of stripes vary from 3 to 5.
-- You will see **flat agricultural areas** in the south as well as high altitude **mountain roads** in the northern half of Nepal.
-- Most buildings are either colorful blocky multi-story structures or small houses with painted concrete, red brick, or thatched looking walls, with either a tiled or tin roof. As part of the building facade, you will often spot [triangle shaped decorations](https://maps.app.goo.gl/YV9ysBvzpGBpQdwJ9).
-- Nepal uses black-and-white striped signposts. NOTE: Within South and Southeast Asia, India, Bhutan, Bangladesh, Sri Lanka and Malaysia also use black-and-white striped signposts.
-- This type of **white-painted Buddhist stupa**, sometimes with painted eyes on the sides, are only found in Nepal.
-
 ## Regional clues
 
 - Districts can show up on addresses, often in English as well.
@@ -66,6 +52,20 @@ Guide updated on plonkit: 2026-03-02.
 - A blocky grey truck can be found east of Birgunj and just south of Kathmandu.
 - A grey car with a visible backlight can be found in the following areas: - Around Pokhara, under the Nepal label - Around Kathmandu - North of Malangawa, near the Indian border southeast of Kathmandu - East of Itahari, in the east.
 - A red car, that usually has a long antenna, can be found in Kathmandu, and north of Janakpur, which is southeast of Kathmandu.
+
+## Identifying Nepal
+
+- Nepali licence plates are typically fairly long, with the most common design being white. Private vehicles use red plates, while public vehicles use black ones.
+- All of the road coverage in Nepal was taken with what’s commonly referred to as **“shitcam”**, which is a low-quality camera that can typically be recognised by the brownish colours and often, but not always, by a large circular blur covering the Street View car. NOTE: Shitcam coverage is also very common in India and can rarely be found in Bangladesh and Sri Lanka.
+- Nepal drives on the** left side** of the road.
+- Nepal uses the **Devanagari script**, which can be recognised by the line going through the top of each word and the straight vertical lines found in the majority of all letters. NOTE: The characters ङ and especially ङ्ग are much more common in Nepali than in Hindi/Marathi. It is also quite common to find [native Devanagari numbers](https://maps.app.goo.gl/iZWe7Td5ovENJDEF7) on signage in Nepal, which is very rare in India.
+- Nepal typically uses square concrete poles in the flat areas, and thin metallic poles in the mountainous regions. The poletops vary, but it is often some kind of trident. The concrete pole with a [trident pole top and triangle supports](https://maps.app.goo.gl/ZpwKw2HMY3K4QkQy9) is unique to Nepal. Another common pole almost unique to Nepal is a concrete square pole with [2 vertical insulators](https://maps.app.goo.gl/RBVJCNrtq2enZDS47) on the sides with a wide gap between them. Other poles can often appear very similar to poles in India.
+- Nepal commonly uses **outer yellow road lines** that are either [dashed](https://maps.app.goo.gl/QEJcARP1NNPetPwS8) or [solid](https://maps.app.goo.gl/sAwmxo23B4o9Hc4m7), with dashed white lines in the middle of bigger roads. Solid outer yellows are very common in eastern Bagmati province.
+- Nepal mainly uses **black-and-white striped concrete bollards** that often have a **red marking** on the top. The amount of stripes vary from 3 to 5.
+- You will see **flat agricultural areas** in the south as well as high altitude **mountain roads** in the northern half of Nepal.
+- Most buildings are either colorful blocky multi-story structures or small houses with painted concrete, red brick, or thatched looking walls, with either a tiled or tin roof. As part of the building facade, you will often spot [triangle shaped decorations](https://maps.app.goo.gl/YV9ysBvzpGBpQdwJ9).
+- Nepal uses black-and-white striped signposts. NOTE: Within South and Southeast Asia, India, Bhutan, Bangladesh, Sri Lanka and Malaysia also use black-and-white striped signposts.
+- This type of **white-painted Buddhist stupa**, sometimes with painted eyes on the sides, are only found in Nepal.
 
 ## Spotlight
 

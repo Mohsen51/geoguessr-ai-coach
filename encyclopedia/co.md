@@ -3,6 +3,16 @@
 Source: [Plonk It](https://www.plonkit.net/colombia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-15.
 
+## Regional and province-specific clues
+
+- Coverage in Colombia is mainly found in the **north and west**. The islands of Providencia and San Andrés, northwest of the mainland, also have coverage.
+- The Northern part of the country is characterised by **white, sandy soil** and an arid landscape.
+- East of the Andes lies a **vast lowland** called Llanos. It is characterised by open tropical grasslands, savannas with scattered trees, small areas of forest and seasonal flooding.
+- These pole markings with one short black strip on the top and bottom, and a **longer yellow section** in the middle, are most commonly found in the Antioquia department. Sometimes, you can find them in the Cordoba department as well.
+- As a result of slave trade, the Pacific coast of Colombia is home to an overwhelming majority of **Afro-Colombians**.
+- **Sugar cane** is grown along the Cauca river in Valle del Cauca and neighbouring departments.
+- A camera glitch that makes a part of the image look very saturated can be found in southern Colombia.
+
 ## Identifying Colombia
 
 - Colombian licence plates are typically **yellow**. NOTE: Within South America, yellow licence plates are almost exclusively found in Colombia.
@@ -14,16 +24,6 @@ Guide updated on plonkit: 2026-08-15.
 - Colombian taxis are always this **pastel yellow** colour. As opposed to private vehicles, they have white licence plates, which are often printed on the side and roof. If unblurred, you will often see the city name. NOTE: Ecuadorian taxis may look similar. However, they use a slightly more saturated yellow and typically have orange plates.
 - Colombian poles are generally **concrete** with a variety of pole tops. Moreover, dark-coloured poles are more common in Colombia than in neighbouring countries. NOTE: It is the only country in the Americas, apart from Mexico and Ecuador, where octagonal poles can be found.
 - In Colombia, it is particularly common for sidewalks to be decorated with **reddish tiles**.
-
-## Regional and province-specific clues
-
-- Coverage in Colombia is mainly found in the **north and west**. The islands of Providencia and San Andrés, northwest of the mainland, also have coverage.
-- The Northern part of the country is characterised by **white, sandy soil** and an arid landscape.
-- East of the Andes lies a **vast lowland** called Llanos. It is characterised by open tropical grasslands, savannas with scattered trees, small areas of forest and seasonal flooding.
-- These pole markings with one short black strip on the top and bottom, and a **longer yellow section** in the middle, are most commonly found in the Antioquia department. Sometimes, you can find them in the Cordoba department as well.
-- As a result of slave trade, the Pacific coast of Colombia is home to an overwhelming majority of **Afro-Colombians**.
-- **Sugar cane** is grown along the Cauca river in Valle del Cauca and neighbouring departments.
-- A camera glitch that makes a part of the image look very saturated can be found in southern Colombia.
 
 ## Spotlight
 

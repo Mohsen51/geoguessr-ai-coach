@@ -3,19 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/panama), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-03.
 
-## Identifying Panama
-
-- Panama features short licence plates, most commonly white with a horizontal **turquoise strip **on the** top**. Rarely, the strip can have [other colours](https://goo.gl/maps/xCKZgTN28Dzp9W8w6). Front plates are **not **required in Panama.
-- Panama was covered by a large white pickup truck that is usually **entirely blurred**. An antenna is occasionally visible. NOTE: The [Costa Rican](https://maps.app.goo.gl/468aLVF3daz21MRLA) truck is usually unblurred. The car used in [Ecuador](https://maps.app.goo.gl/dSweUPGTkgTasq9B7) has neither an antenna nor a white metal railing.
-- Panama is a tropical country with a lot of hills. You will find a lot of palms and other tropical plants along with drier rolling hills and fields.
-- Most roads are paralleled by fences that are partly or fully made out of small trees. The rest of the fence posts are also almost always wooden.
-- Panamanian architecture often reflects **Spanish colonial influences**, featuring vibrant colours, and some ornate detailing. The most common type of building has **painted concrete** or sometimes brick** **walls with red metal sheets or tiles for a roof. Many** **windows have bars on them for security.
-- Panama features a diverse set of road lines, but the most common combination is [solid outer white with an inner yellow line](https://goo.gl/maps/KAGUqGk3zVKLnNXH8). However, those are not unique to Panama. Within Latin America, solid outer white lines with no middle line are almost unique to Panama.
-- Panama uses a wide variety of poles, but the most common type is a **round concrete pole**, with a varying amount of insulators. Poles can also be wooden or metallic. They often have [plates](https://goo.gl/maps/5u2MsQ5wAd6cLHTt7) attached to them. [Blue](https://goo.gl/maps/wCUF3vx7iUtNgZjAA), [white](https://goo.gl/maps/4wmrWMk22ZnZtY3x5), or [red](https://goo.gl/maps/4tDyan7Qz2WnrPsX9) numbers are commonly painted on them as well.
-- **Yellow **taxis with a **chequerboard patterned horizontal stripe** are a common sight in Panama. The licence plate will be drawn on the side, containing the city name and a [regional code](/panama#taxiplates).
-- Panama uses the Spanish word “**ALTO**” on stop signs. NOTE: [Mexico](https://goo.gl/maps/f1zLdwAo5VhYDhtC7), [Costa Rica](https://maps.app.goo.gl/K6pZqyNn2Hw52GXJ7) and [Guatemala](https://www.google.com/maps/@14.6255005,-90.5568668,3a,15y,74.14h,81.77t/data=!3m6!1e1!3m4!1smSi97ivNOrtG5_baoEx9YQ!2e0!7i13312!8i6656?entry=ttu) also use “ALTO”, but the font is thinner.
-- Red octagonal signs with an oddly **realistic eye** are unique to Panama.
-
 ## Regional clues
 
 - While Panama is quite well covered, there is barely any coverage on the north coast, or east of Panama City.
@@ -42,6 +29,19 @@ Guide updated on plonkit: 2026-08-03.
 - The road going to Changuinola features a lush and **green hilly landscape**. The weather is **cloudy **or overcast** **on the entire road.
 - Highway 9 going from Panama City north to Colón is a **divided concrete highway**. The road is visibly **grainy **and has a lot of **tar lines**. The landscape is lush and hilly.
 - Most of Road 407 features a **freshly paved road**, with visibly **orange soil** on the sides of the road. The southern portion is [hilly](https://goo.gl/maps/jAhhHN6t4w56XvCM6), right before the road quality [deteriorates](https://goo.gl/maps/F59mLWj9TrUS9LXM8).
+
+## Identifying Panama
+
+- Panama features short licence plates, most commonly white with a horizontal **turquoise strip **on the** top**. Rarely, the strip can have [other colours](https://goo.gl/maps/xCKZgTN28Dzp9W8w6). Front plates are **not **required in Panama.
+- Panama was covered by a large white pickup truck that is usually **entirely blurred**. An antenna is occasionally visible. NOTE: The [Costa Rican](https://maps.app.goo.gl/468aLVF3daz21MRLA) truck is usually unblurred. The car used in [Ecuador](https://maps.app.goo.gl/dSweUPGTkgTasq9B7) has neither an antenna nor a white metal railing.
+- Panama is a tropical country with a lot of hills. You will find a lot of palms and other tropical plants along with drier rolling hills and fields.
+- Most roads are paralleled by fences that are partly or fully made out of small trees. The rest of the fence posts are also almost always wooden.
+- Panamanian architecture often reflects **Spanish colonial influences**, featuring vibrant colours, and some ornate detailing. The most common type of building has **painted concrete** or sometimes brick** **walls with red metal sheets or tiles for a roof. Many** **windows have bars on them for security.
+- Panama features a diverse set of road lines, but the most common combination is [solid outer white with an inner yellow line](https://goo.gl/maps/KAGUqGk3zVKLnNXH8). However, those are not unique to Panama. Within Latin America, solid outer white lines with no middle line are almost unique to Panama.
+- Panama uses a wide variety of poles, but the most common type is a **round concrete pole**, with a varying amount of insulators. Poles can also be wooden or metallic. They often have [plates](https://goo.gl/maps/5u2MsQ5wAd6cLHTt7) attached to them. [Blue](https://goo.gl/maps/wCUF3vx7iUtNgZjAA), [white](https://goo.gl/maps/4wmrWMk22ZnZtY3x5), or [red](https://goo.gl/maps/4tDyan7Qz2WnrPsX9) numbers are commonly painted on them as well.
+- **Yellow **taxis with a **chequerboard patterned horizontal stripe** are a common sight in Panama. The licence plate will be drawn on the side, containing the city name and a [regional code](/panama#taxiplates).
+- Panama uses the Spanish word “**ALTO**” on stop signs. NOTE: [Mexico](https://goo.gl/maps/f1zLdwAo5VhYDhtC7), [Costa Rica](https://maps.app.goo.gl/K6pZqyNn2Hw52GXJ7) and [Guatemala](https://www.google.com/maps/@14.6255005,-90.5568668,3a,15y,74.14h,81.77t/data=!3m6!1e1!3m4!1smSi97ivNOrtG5_baoEx9YQ!2e0!7i13312!8i6656?entry=ttu) also use “ALTO”, but the font is thinner.
+- Red octagonal signs with an oddly **realistic eye** are unique to Panama.
 
 ## Spotlight
 

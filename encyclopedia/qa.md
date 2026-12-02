@@ -3,6 +3,15 @@
 Source: [Plonk It](https://www.plonkit.net/qatar), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2023-10-27.
 
+## Regional clues
+
+- Qatar is pretty well covered, with almost every main road and some side roads having coverage. Only the south and west lack coverage at the moment.
+- Qatar is divided into municipalities, further divided into **numbered zones**, which can be seen on [street signs](https://goo.gl/maps/M8fdWeriuhXw3Meu5). This infographic shows which number corresponds to each zone.
+- This very **short** antenna is found in northern Qatar.
+- This **fairly long** antenna is found in and around Doha.
+- And this **long** antenna is mostly found in southwestern Qatar.
+- **Bollards **in Qatar are only found on a few roads, and you can easily tell them apart. - The horizontal [road just west of Qatar map label](https://maps.app.goo.gl/gTG4kNoWi6Nvgzgd9#extra%5BloadMode%5D=latLng) uses black and yellow centre lines. - The horizontal [road south of Madinat al Ka`ban](https://maps.app.goo.gl/8zw6N5R1F83nVcoE7#extra%5BloadMode%5D=latLng) has a lot more greenery and, the coverage is also very overcast. - The [coastal road south of Fuwayrit](https://maps.app.goo.gl/TccRhQzayTorZkmP9#extra%5BloadMode%5D=latLng) has coastal shrubs all around, and you can often see the coast. - If the road doesn’t fit the above descriptions, guess on [the long vertical road west of Qatar map label](https://maps.app.goo.gl/Zc4PecYmyuGQXYju7#extra%5BloadMode%5D=latLng).
+
 ## Identifying Qatar
 
 - Regular cars in Qatar have **long, white** licence plates with a **maroon** strip on the left. Trucks have **square, black** licence plates and police plates are blue.
@@ -13,15 +22,6 @@ Guide updated on plonkit: 2023-10-27.
 - Qatar uses **white on red** and **white on blue** chevrons.
 - Since some coverage was taken before the **2022 World Cup** took place, many banners can be seen mentioning the event.
 - Qatari crossing signs feature a man in a [**thobe**](https://en.wikipedia.org/wiki/Thawb).
-
-## Regional clues
-
-- Qatar is pretty well covered, with almost every main road and some side roads having coverage. Only the south and west lack coverage at the moment.
-- Qatar is divided into municipalities, further divided into **numbered zones**, which can be seen on [street signs](https://goo.gl/maps/M8fdWeriuhXw3Meu5). This infographic shows which number corresponds to each zone.
-- This very **short** antenna is found in northern Qatar.
-- This **fairly long** antenna is found in and around Doha.
-- And this **long** antenna is mostly found in southwestern Qatar.
-- **Bollards **in Qatar are only found on a few roads, and you can easily tell them apart. - The horizontal [road just west of Qatar map label](https://maps.app.goo.gl/gTG4kNoWi6Nvgzgd9#extra%5BloadMode%5D=latLng) uses black and yellow centre lines. - The horizontal [road south of Madinat al Ka`ban](https://maps.app.goo.gl/8zw6N5R1F83nVcoE7#extra%5BloadMode%5D=latLng) has a lot more greenery and, the coverage is also very overcast. - The [coastal road south of Fuwayrit](https://maps.app.goo.gl/TccRhQzayTorZkmP9#extra%5BloadMode%5D=latLng) has coastal shrubs all around, and you can often see the coast. - If the road doesn’t fit the above descriptions, guess on [the long vertical road west of Qatar map label](https://maps.app.goo.gl/Zc4PecYmyuGQXYju7#extra%5BloadMode%5D=latLng).
 
 ## Spotlight
 

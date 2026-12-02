@@ -3,6 +3,18 @@
 Source: [Plonk It](https://www.plonkit.net/uruguay), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-29.
 
+## Regional and department-specific clues
+
+- **Coverage** in Uruguay is somewhat limited. The densest coverage is in the south, in and around Montevideo. Outside of this area, most coverage is confined to yellow roads. This makes **angle guessing** a powerful tool to potentially get very close guesses. For a zoomable overview of official street view coverage, [see this site](https://sv-map.netlify.app/#base=roadmap&cov=official&zoom=7&center=-32.46354529706703%2C-55.93139648437501).
+- Subtle differences in **elevation** can help when trying to region-guess Uruguay. The highest hills are mostly concentrated around two areas: - Near Minas, east of Montevideo. - North of Tacuarembo, in the far north of the country.
+- As opposed to the smallcam coverage found throughout the country, Generation 4 **truck coverage** is centered around Montevideo. It can be recognised by the white blur and protruding antenna.
+- The landscape near the town of Minas is recognizable: some of the **tallest hills** in the country, with lots of **exposed rocks**, and often [heavy bushland vegetation](https://goo.gl/maps/1ZNebpfyoL27cq6C9). The image shown here is a fairly extreme example of this landscape, used for illustration purposes – usually it is more subtle. However, the exposed rock is always a good clue. NOTE: The landscape in the Quebrada de los Cuervos nature reserve, situated further north, [can look similar](https://goo.gl/maps/eaDMYgJxi43cnmJK9). In addition, there are also very tall hills in the north of the country. However, these look different (see the tip below).
+- You can also find tall hills in the north of the country. These can be recognized by their noticeably **darker soil**. These hills also typically do not have the exposed rocks that are visible in the Minas hills. The vegetation tends to be natural, and you will often see **tree plantations**. This specific landscape tends to be most noticeable very close to the Brazil border, on Route 30 near Tranqueras.
+- **Tree plantations** are a defining feature of much of Uruguay’s countryside, but they are especially common in two areas in the north and northwest. Note that the highest density of plantations is in these areas, but more isolated plantations can be found all over the country.
+- The region near Lagoa Mirim and the Brazil border in the southeast of the country is noticeably **very flat**, in contrast to the slight hills found in most of the rest of the country.
+- There are only a couple of **divided highways** in Uruguay, all of which are close to Montevideo: - Ruta 1 going west out of Montevideo, up until Colonia Valdense. - Ruta IB going east out of Montevideo, up until Punta del Este. - A short section of Ruta 5 going north out of Montevideo, up until Canelones. The only exceptions to this are some divided avenues in urban areas, which should be easy to distinguish from actual highways.
+- These bins with **orange lids are** specific to Rocha Department. However, you can still find these [black bins](https://goo.gl/maps/6evWkb48DFNw31847) in both the Rocha and Canelones Department.
+
 ## Identifying Uruguay
 
 - This is the stereotypical Uruguay round. The coverage often, but not always, features **overcast** weather. Most of the landscape consists of open grasslands with gentle hills. Occasionally, you might see separated tree plantations. Roads are generally in worse condition than in neighbouring countries.
@@ -23,18 +35,6 @@ Guide updated on plonkit: 2026-10-29.
 - Many **Uruguayan houses** are made out of concrete, and are somewhat cube-shaped. Walls often have drab colours and tend to look weathered. Flat roofs are relatively common. NOTE: Architecture in Argentina often looks similar.
 - Occasionally, you might see **palm trees**. These short and stocky species of palm tree are particularly common.
 - **Cattle farming** is an important part of Uruguay’s agriculture. Cattle outnumber people four by one, so you will see a lot of them around in rural rounds.
-
-## Regional and department-specific clues
-
-- **Coverage** in Uruguay is somewhat limited. The densest coverage is in the south, in and around Montevideo. Outside of this area, most coverage is confined to yellow roads. This makes **angle guessing** a powerful tool to potentially get very close guesses. For a zoomable overview of official street view coverage, [see this site](https://sv-map.netlify.app/#base=roadmap&cov=official&zoom=7&center=-32.46354529706703%2C-55.93139648437501).
-- Subtle differences in **elevation** can help when trying to region-guess Uruguay. The highest hills are mostly concentrated around two areas: - Near Minas, east of Montevideo. - North of Tacuarembo, in the far north of the country.
-- As opposed to the smallcam coverage found throughout the country, Generation 4 **truck coverage** is centered around Montevideo. It can be recognised by the white blur and protruding antenna.
-- The landscape near the town of Minas is recognizable: some of the **tallest hills** in the country, with lots of **exposed rocks**, and often [heavy bushland vegetation](https://goo.gl/maps/1ZNebpfyoL27cq6C9). The image shown here is a fairly extreme example of this landscape, used for illustration purposes – usually it is more subtle. However, the exposed rock is always a good clue. NOTE: The landscape in the Quebrada de los Cuervos nature reserve, situated further north, [can look similar](https://goo.gl/maps/eaDMYgJxi43cnmJK9). In addition, there are also very tall hills in the north of the country. However, these look different (see the tip below).
-- You can also find tall hills in the north of the country. These can be recognized by their noticeably **darker soil**. These hills also typically do not have the exposed rocks that are visible in the Minas hills. The vegetation tends to be natural, and you will often see **tree plantations**. This specific landscape tends to be most noticeable very close to the Brazil border, on Route 30 near Tranqueras.
-- **Tree plantations** are a defining feature of much of Uruguay’s countryside, but they are especially common in two areas in the north and northwest. Note that the highest density of plantations is in these areas, but more isolated plantations can be found all over the country.
-- The region near Lagoa Mirim and the Brazil border in the southeast of the country is noticeably **very flat**, in contrast to the slight hills found in most of the rest of the country.
-- There are only a couple of **divided highways** in Uruguay, all of which are close to Montevideo: - Ruta 1 going west out of Montevideo, up until Colonia Valdense. - Ruta IB going east out of Montevideo, up until Punta del Este. - A short section of Ruta 5 going north out of Montevideo, up until Canelones. The only exceptions to this are some divided avenues in urban areas, which should be easy to distinguish from actual highways.
-- These bins with **orange lids are** specific to Rocha Department. However, you can still find these [black bins](https://goo.gl/maps/6evWkb48DFNw31847) in both the Rocha and Canelones Department.
 
 ## Spotlight
 

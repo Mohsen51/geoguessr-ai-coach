@@ -3,22 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/philippines), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-03-27.
 
-## Identifying the Philippines
-
-- **Concrete roads** are extremely common in the Philippines. NOTE: Thailand also has a lot of concrete roads.
-- The Philippines drives on the **right**. NOTE: Within Southeast Asia, Cambodia, Laos, Taiwan and Vietnam also drive on the right.
-- Standard white licence plates with black text are used for passenger vehicles. You can also find many older plates from the 2002 series, which are recognisable due to their **green tint**.
-- **Octagonal metal poles** are quite common in the Philippines. NOTE: They can sometimes be found in [Bangladesh](https://maps.app.goo.gl/LAQNfYnDxvMB8vTbA) and [some parts of Malaysia](https://maps.app.goo.gl/jCzCnTXETaJUq5Af9) as well.
-- You will often see a single insulator at the top of a vertical bar which is attached to the side of a utility pole.
-- Middle road lines in the Philippines can be either yellow or white. In particular, you will often see combined **yellow and white** middle lines, which is not common in any other East Asian country. Yellow road lines commonly have a distinct [**orange tint**](https://goo.gl/maps/vT9Mpun12cRGEgun7).
-- These tall, square **yellow road stones** are unique to the Philippines.
-- Chevrons are typically **red on white**.
-- Sign posts are often painted **red**, **orange** or **yellow**.
-- **Tuk-tuks**, also referred to as tricycles, are extremely common in the Philippines, in many areas they are more common than typical cars.
-- Although Filipino is the official language of the Philippines, **English** is extremely common to find on signs. It is the only major Southeast Asian country where you’re likely to come across English.
-- In Generation 3 you can come across a white Street View car with the **black roof** clearly visible. You may also come across a silvery grey car, which is also found in [Bhutan](https://maps.app.goo.gl/WWXr2nyNkq8i9Gna8).
-- It is somewhat common to see grains being spread out on roads to dry. NOTE: This practice is also common in Vietnam.
-
 ## Region-specific clues
 
 - These black or white boxes are commonly seen on utility poles. Most of the time they feature a three letter abbreviation of the municipality you are in. The abbreviations will either have all three letters stand for the municipality, or the first two letters will abbreviate the municipality while the third letter indicates the province. In the first image the "GMI" and "GMU" stands for the town of Gamu in the province of Isabela while the second image the "BGE" stands for the town of Bangued. NOTE: Most towns do not have any standardised abbreviation so you might find many different abbreviations for the same place.
@@ -43,6 +27,22 @@ Guide updated on plonkit: 2026-03-27.
 - While most of the Philippines is strongly Christian, a region of western Mindanao is majority **Muslim**.
 - Decorations made of neon-green **Mountain Dew bottles** are commonly found in the north, particularly on northern Luzon.
 - This type of tractor, called a [kuliglig](https://noypicollections.blogspot.com/2011/07/improvised-vehicle-in-northern-luzon.html), is mostly found on the plains around Cauayan on northern Luzon.
+
+## Identifying the Philippines
+
+- **Concrete roads** are extremely common in the Philippines. NOTE: Thailand also has a lot of concrete roads.
+- The Philippines drives on the **right**. NOTE: Within Southeast Asia, Cambodia, Laos, Taiwan and Vietnam also drive on the right.
+- Standard white licence plates with black text are used for passenger vehicles. You can also find many older plates from the 2002 series, which are recognisable due to their **green tint**.
+- **Octagonal metal poles** are quite common in the Philippines. NOTE: They can sometimes be found in [Bangladesh](https://maps.app.goo.gl/LAQNfYnDxvMB8vTbA) and [some parts of Malaysia](https://maps.app.goo.gl/jCzCnTXETaJUq5Af9) as well.
+- You will often see a single insulator at the top of a vertical bar which is attached to the side of a utility pole.
+- Middle road lines in the Philippines can be either yellow or white. In particular, you will often see combined **yellow and white** middle lines, which is not common in any other East Asian country. Yellow road lines commonly have a distinct [**orange tint**](https://goo.gl/maps/vT9Mpun12cRGEgun7).
+- These tall, square **yellow road stones** are unique to the Philippines.
+- Chevrons are typically **red on white**.
+- Sign posts are often painted **red**, **orange** or **yellow**.
+- **Tuk-tuks**, also referred to as tricycles, are extremely common in the Philippines, in many areas they are more common than typical cars.
+- Although Filipino is the official language of the Philippines, **English** is extremely common to find on signs. It is the only major Southeast Asian country where you’re likely to come across English.
+- In Generation 3 you can come across a white Street View car with the **black roof** clearly visible. You may also come across a silvery grey car, which is also found in [Bhutan](https://maps.app.goo.gl/WWXr2nyNkq8i9Gna8).
+- It is somewhat common to see grains being spread out on roads to dry. NOTE: This practice is also common in Vietnam.
 
 ## Spotlight
 

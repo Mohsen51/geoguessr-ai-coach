@@ -3,6 +3,10 @@
 Source: [Plonk It](https://www.plonkit.net/faroe-islands), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-04-19.
 
+## Regional clues
+
+- Torshavn is by far the **biggest town** on the islands, and the only place where you will find buildings taller than three floors. The landscape is somewhat open relative to the rest of the country, particularly to the east.
+
 ## Identifying the Faroe Islands
 
 - The landscape of the Faroe islands is characterised by long, wide fjords with jagged **green mountains** that rise straight out of the water, with rocky ridge lines along the mountainsides. The mountains generally look more imposing and greener than coastal mountains in Iceland, which can often be used to tell them apart.
@@ -14,10 +18,6 @@ Guide updated on plonkit: 2026-04-19.
 - Faroese bollards are small wooden sticks that are mainly painted **yellow **and sometimes** red on the top. **
 - Guardrails on the Faroes have yellow reflectors. NOTE: Yellow reflectors are not found on guardrails in any other northern European countries.
 - Directional signs are **yellow** with a **thin black border** and a metal frame, very similar to the ones in [Iceland](https://maps.app.goo.gl/5HsMnQt8A7fSwKpo6).
-
-## Regional clues
-
-- Torshavn is by far the **biggest town** on the islands, and the only place where you will find buildings taller than three floors. The landscape is somewhat open relative to the rest of the country, particularly to the east.
 
 ## Spotlight
 

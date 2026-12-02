@@ -3,22 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/kazakhstan), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-15.
 
-## Identifying Kazakhstan
-
-- When blurred, the standard Kazakh licence plates are mostly white, with a small hint of blue on the left side.
-- Kazakhstan uses both Cyrillic and Latin alphabets. Though sometimes, Russian is used monolingually. - The following letters are found in the Kazakh but not Russian alphabet: Ә (Ä), Ғ (Ǵ), Қ (Q), Ң (Ń), Ө (Ö), Ұ (W), Ү (Ü), Һ (H), І (I). - Kazakh is related to Turkish, so the Latin text can appear similar.
-- All of the coverage in Kazakhstan was taken with a white pickup truck, which can either be fully visible or mostly blurred.
-- Kazakhstan is a big and diverse country, which features a plethora of distinct landscapes like [deserts](https://goo.gl/maps/DWJvw2JjfZTTF2ER9), [grassy steppes](https://goo.gl/maps/FtuwHnxx1cACr5HU9), [mountain passes](https://goo.gl/maps/dnJR7qdEBDQLUkUC9), and [birch forests](https://goo.gl/maps/NTfW9tkDsF2mVbqT8). Most strikingly, most of the rural coverage in Kazakhstan is in a very empty, open and mostly flat landscape.
-- A lot of Kazakh infrastructure, from pedestrian signs, poles, houses, to bollards, is very similar to what you see in Russia.
-- Like Russia, Kazakhstan uses **yellow and white stripes** on their pedestrian crossings. However, unlike Russia the stripes often have white dashes on either side. Sometimes, you can find the [dashes](https://goo.gl/maps/sXKtyw86YGYSEKLY9) without the stripes.
-- Street Signs in Kazakhstan are often attached to buildings and are **blue **in colour, with white intricate patterns on the top and bottom. They are usually **bilingual or trilingual** and can also contain a **QR code**. NOTE: They are often inconsistent, with many designs being found in a single city.
-- Kazakhstan uses a variety of post-Soviet style bollards, as well as ones that resemble Turkish bollards. Notably, the bollards seemingly consisting of two thin bollards attached at a **90° angle** are unique to Kazakhstan.
-- The bottom of tree trunks are very often **painted white**. NOTE: This is common in several eastern European countries, as well as in parts of Russia.
-- Unlike neighbouring countries, Kazakhstan primarily uses **yellow and black** chevrons, except on T Intersections, where you will find the more generic [red and white chevrons](https://goo.gl/maps/PBScqLGeZf5WhaJa7).
-- Gas pipes are extremely common in Kazakh cities.
-- This **ornamental pattern** known as the koshkar-muiz can be found as part of decorations in all kinds of settings in Kazakhstan.
-- Many cities and towns in Kazakhstan have these entrance arcs, which are often quite intricate and ornate.
-
 ## Regional clues
 
 - Coverage in Kazakhstan is fairly limited. While most major roads and cities are covered, coverage on small rural roads is fairly uncommon. As such, knowing which roads have coverage can help narrow down the guess.
@@ -66,6 +50,22 @@ Guide updated on plonkit: 2026-08-15.
 - Lamps in Kulsary have a sizable **blue photocell** on the top.
 - Some lamps in Uralsk have this very unique design, with **3 separate lamps** in an **ascending pattern**.
 - East of Aktobe, there is a **vertical line of dirt** on the right side of the roof.
+
+## Identifying Kazakhstan
+
+- When blurred, the standard Kazakh licence plates are mostly white, with a small hint of blue on the left side.
+- Kazakhstan uses both Cyrillic and Latin alphabets. Though sometimes, Russian is used monolingually. - The following letters are found in the Kazakh but not Russian alphabet: Ә (Ä), Ғ (Ǵ), Қ (Q), Ң (Ń), Ө (Ö), Ұ (W), Ү (Ü), Һ (H), І (I). - Kazakh is related to Turkish, so the Latin text can appear similar.
+- All of the coverage in Kazakhstan was taken with a white pickup truck, which can either be fully visible or mostly blurred.
+- Kazakhstan is a big and diverse country, which features a plethora of distinct landscapes like [deserts](https://goo.gl/maps/DWJvw2JjfZTTF2ER9), [grassy steppes](https://goo.gl/maps/FtuwHnxx1cACr5HU9), [mountain passes](https://goo.gl/maps/dnJR7qdEBDQLUkUC9), and [birch forests](https://goo.gl/maps/NTfW9tkDsF2mVbqT8). Most strikingly, most of the rural coverage in Kazakhstan is in a very empty, open and mostly flat landscape.
+- A lot of Kazakh infrastructure, from pedestrian signs, poles, houses, to bollards, is very similar to what you see in Russia.
+- Like Russia, Kazakhstan uses **yellow and white stripes** on their pedestrian crossings. However, unlike Russia the stripes often have white dashes on either side. Sometimes, you can find the [dashes](https://goo.gl/maps/sXKtyw86YGYSEKLY9) without the stripes.
+- Street Signs in Kazakhstan are often attached to buildings and are **blue **in colour, with white intricate patterns on the top and bottom. They are usually **bilingual or trilingual** and can also contain a **QR code**. NOTE: They are often inconsistent, with many designs being found in a single city.
+- Kazakhstan uses a variety of post-Soviet style bollards, as well as ones that resemble Turkish bollards. Notably, the bollards seemingly consisting of two thin bollards attached at a **90° angle** are unique to Kazakhstan.
+- The bottom of tree trunks are very often **painted white**. NOTE: This is common in several eastern European countries, as well as in parts of Russia.
+- Unlike neighbouring countries, Kazakhstan primarily uses **yellow and black** chevrons, except on T Intersections, where you will find the more generic [red and white chevrons](https://goo.gl/maps/PBScqLGeZf5WhaJa7).
+- Gas pipes are extremely common in Kazakh cities.
+- This **ornamental pattern** known as the koshkar-muiz can be found as part of decorations in all kinds of settings in Kazakhstan.
+- Many cities and towns in Kazakhstan have these entrance arcs, which are often quite intricate and ornate.
 
 ## Spotlight
 

@@ -3,6 +3,17 @@
 Source: [Plonk It](https://www.plonkit.net/croatia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-05.
 
+## Regional and county-specific clues
+
+- Croatian landlines typically start with a zero followed by the **area code**.
+- The north-eastern region of Croatia is mostly **flat **and features a lot of agriculture. It is similar in terms of landscape to Hungary and north-western Serbia.
+- The region north and west of Zagreb is **hilly **and **agricultural**.
+- The Adriatic coast features **rocky **mountains similar to those seen in Montenegro or Albania. Shrubs are more common instead of trees along the coast, especially in the south. This coastal region has a lot of islands and peninsulas.
+- Houses and walls made of **beige brick** are common on the Adriatic coast. They often feature **green **shutters. NOTE: Similar architecture can also be found in some regions in Italy. Additionally, Croatian shutters can also be white, beige etc.
+- The north-western region of Istria, south of the Italian city of Trieste, sometimes has distinct **red **soil.
+- Bilingual street name signs with Croatian and **Italian** are typically found in Istria, especially in the western cities.
+- Town names ending with “**-ec**” are common to see in the northern parts of central Croatia.
+
 ## Identifying Croatia
 
 - Croatia has long, **white licence plates**. Some plates have a blue strip on the left, some are fully white. Most cars seen in Generation 3 will not feature a blue strip on their licence plates. In addition, there is a mix of cars with or without blue strips in Generation 4, with blue strips more common on newer cars. NOTE: Blue strips are more common along the coast due to travelling tourists from other EU countries such as Italy.
@@ -22,17 +33,6 @@ Guide updated on plonkit: 2026-08-05.
 - Croatia’s pedestrian sign features a **pedestrian with a belt** and a zebra path with 5 stripes. NOTE: The pedestrian on Slovenia’s sign does not have a belt.
 - **Karlovačko **and **Ožujsko** are common Croatian beer companies, with advertisements seen around the country. **Konzum** and **Plodine** are common supermarket chains, mostly found in big cities. Plodine is exclusive to Croatia, while Konzum also operates stores in Bosnia.
 - Croatia does not have Generation 2 car coverage. However, in some historic downtown areas, a **Generation 2 trekker** camera was used. NOTE: In some of this trekker coverage, the Google employee’s red cap is visible.
-
-## Regional and county-specific clues
-
-- Croatian landlines typically start with a zero followed by the **area code**.
-- The north-eastern region of Croatia is mostly **flat **and features a lot of agriculture. It is similar in terms of landscape to Hungary and north-western Serbia.
-- The region north and west of Zagreb is **hilly **and **agricultural**.
-- The Adriatic coast features **rocky **mountains similar to those seen in Montenegro or Albania. Shrubs are more common instead of trees along the coast, especially in the south. This coastal region has a lot of islands and peninsulas.
-- Houses and walls made of **beige brick** are common on the Adriatic coast. They often feature **green **shutters. NOTE: Similar architecture can also be found in some regions in Italy. Additionally, Croatian shutters can also be white, beige etc.
-- The north-western region of Istria, south of the Italian city of Trieste, sometimes has distinct **red **soil.
-- Bilingual street name signs with Croatian and **Italian** are typically found in Istria, especially in the western cities.
-- Town names ending with “**-ec**” are common to see in the northern parts of central Croatia.
 
 ## Spotlight
 

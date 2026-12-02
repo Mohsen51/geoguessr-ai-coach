@@ -1,19 +1,7 @@
 # India (in)
 
 Source: [Plonk It](https://www.plonkit.net/india), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-07-28.
-
-## Identifying India
-
-- The vast majority of the coverage in India was taken with what’s commonly referred to as “shitcam”, which is a **low-quality camera** that can typically be recognised by the brownish colours and often, but not always, by a large circular blur covering the Street View car. NOTE: Within Asia, Nepal is also entirely “shitcam”, while it’s also common in Cambodia and can rarely be seen in Sri Lanka and Bangladesh.
-- All the Generation 4 coverage in India was taken using the smallcam, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot.
-- While most of India is covered in shitcam, there is also a significant amount of **Generation 3 trekkers** throughout the country.
-- India drives on the **left side** of the road.
-- A wide variety of scripts can be found in India. Most of them can be used to narrow down the region.
-- **English** is also an official language in India and can be seen on a lot of signage.
-- Indian licence plates are typically fairly long, with the most common design being white. Commercial vehicles typically use yellow plates, while electric vehicles use green.
-- India typically has **black and white striped signposts**. NOTE: Bangladesh, Nepal and Sri Lanka also have black and white signposts.
-- The most common Indian utility pole is a concrete square pole with a trident pole top. Beware that many regions have their own distinct poles and poletops. NOTE: Indian poles will almost always be made of concrete or metal. Wooden poles are extremely uncommon.
+Guide updated on plonkit: 2026-11-18.
 
 ## Regional and state-specific clues
 
@@ -38,7 +26,7 @@ Guide updated on plonkit: 2026-07-28.
 ### Infrastructure
 
 - **Yellow tuk tuks** with **black roofs** are common in the southern Indian states of Telangana, Andhra Pradesh, and Tamil Nadu. NOTE: They can also rarely be found [elsewhere](https://www.google.com/maps/@26.0016426,92.846562,3a,36.4y,218.5h,82.82t/data=!3m6!1e1!3m4!1sNm7a6dUzWhFoZT4TDVehnQ!2e0!7i13312!8i6656?entry=ttu).
-- **Concrete holey poles** are unique to Gujarat and the Union territory of Daman and Diu, and Dadra and Nagar Haveli. Gujarat uses a variety of poletops, some of which can be used to identify other states. Beware that holey poles generally take precedence over poletop metas. NOTE: They are rarely found in other states especially Maharashtra, Madhya Pradesh, and Chhattisgarh.
+- **Concrete holey poles** are unique to Gujarat and the Union territory of Dadra and Nagar Haveli and Daman and Diu. Gujarat uses a variety of poletops, some of which can be used to identify other states. Beware that holey poles generally take precedence over poletop metas. NOTE: They are rarely found in other states especially Maharashtra, Madhya Pradesh, and Chhattisgarh.
 - Poles divided in** two sections**, in a similar fashion to [Brazilian poles](https://www.google.com/maps/@-24.9571111,-53.4509436,3a,51.7y,197.35h,89.21t/data=!3m6!1e1!3m4!1s5lhJHp3bn7bMpsWZg81SCA!2e0!7i16384!8i8192?entry=ttu), are common in Andhra Pradesh and Telangana.
 - Metal poles with a **mesh pattern** are commonly found in Sikkim.
 - **Metal holey poles** are common in Kerala.
@@ -102,6 +90,18 @@ Guide updated on plonkit: 2026-07-28.
 - Large visible, **square shaped cars** can be found in the areas shown on the map. NOTE: A somewhat [similar car](https://maps.app.goo.gl/TndhJZRCdFvoMJqq9) with a visible hood on the car can be found in Odisha.
 - In the northeast you will commonly see fences made of thin wooden sticks in a **square pattern**.
 - **Buddhist prayer flags** are found in Sikkim and Arunachal Pradesh.
+
+## Identifying India
+
+- The vast majority of the coverage in India was taken with what’s commonly referred to as “shitcam”, which is a **low-quality camera** that can typically be recognised by the brownish colours and often, but not always, by a large circular blur covering the Street View car. NOTE: Within Asia, Nepal is also entirely “shitcam”, while it’s also common in Cambodia and can rarely be seen in Sri Lanka and Bangladesh.
+- All the Generation 4 coverage in India was taken using the smallcam, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot.
+- While most of India is covered in shitcam, there is also a significant amount of **Generation 3 trekkers** throughout the country.
+- India drives on the **left side** of the road.
+- A wide variety of scripts can be found in India. Most of them can be used to narrow down the region.
+- **English** is also an official language in India and can be seen on a lot of signage.
+- Indian licence plates are typically fairly long, with the most common design being white. Commercial vehicles typically use yellow plates, while electric vehicles use green.
+- India typically has **black and white striped signposts**. NOTE: Bangladesh, Nepal and Sri Lanka also have black and white signposts.
+- The most common Indian utility pole is a concrete square pole with a trident pole top. Beware that many regions have their own distinct poles and poletops. NOTE: Indian poles will almost always be made of concrete or metal. Wooden poles are extremely uncommon.
 
 ## Spotlight
 

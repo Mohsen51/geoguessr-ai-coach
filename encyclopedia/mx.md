@@ -3,28 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/mexico), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-25.
 
-## Identifying Mexico
-
-- Most utility poles in Mexico are made of concrete and have an **octagonal shape**. There will often be engravings on the side. NOTE: Octagonal poles are also common in Colombia.
-- Mexico uses short licence plates with a large variety of designs. Front plates are required. NOTE: For an overview of the most common regional designs, see step 2.
-- The most typical Mexican road lines are white solid outer lines with a **single unbroken yellow middle line**. NOTE: [Single](https://goo.gl/maps/Dbjb5sJ1xcrQBTof7) broken yellow middle lines and [double](https://goo.gl/maps/L9YSqFc6h79idwkm8) yellow middle lines are also common.
-- These small, **cylindrical** white bollards with a **black base** are unique to Mexico. A yellow reflector can sometimes be seen, as well as a flat version.
-- Mexico has two general road shields; one for national highways with “MEXICO” written at the top and a slightly curvy design, and one for state roads which have straight borders, and typically has the state initials written at the top.
-- Mexican directional signs have a distinctly large, **all-caps** white font.
-- Mexican **kilometre markers** are white, with black font and outline.
-- **Cacti**, of many different species, are extremely common in Mexico.
-- Mexico uses the word “ALTO” on stop signs. NOTE: All of South America, as well as Puerto Rico, use the word “PARE”. Panama, Costa Rica, and Guatemala also use “ALTO”.
-- Arrows on signs are noticeably **very thick**.
-- **Yellow **accents on kerbs and bridge barriers are quite common.
-- You will commonly see wide cylindrical, **black or white water tanks** on rooftops.
-- **OXXO** and **Pemex** are two of the most popular gas station brands in Mexico. NOTE: While less common, OXXO can still be found in [other countries](https://www.google.com/maps/@-33.4481518,-70.5764202,3a,15y,199.57h,89.44t,1.18r/data=!3m7!1e1!3m5!1sJaAVdAE4oby9-yp1rsx3PQ!2e0!5s20230501T000000!7i16384!8i8192?entry=ttu).
-- Many place names in Mexico are of [Nahuatl](https://en.wikipedia.org/wiki/Nahuatl) origin, featuring a lot of ‘x’ and ‘tl’ as well as ‘-ec’ and ‘-tlan’ suffixes.
-- Mexico uses **circular** electricity counters. NOTE: Circular electricity counters are not unique to Mexico and can also be found in the US, Guatemala, Dominican Republic and the Philippines.
-- United States car brands are popular in Mexico. In particular, you will see a lot of **pickup trucks**.
-- Mexico is one of very few Latin American countries that has **Generation 2 coverage**. NOTE: Brazil has some Generation 2, but it is considerably more rare, as most of it is overwritten.
-- The Generation 3 coverage in Mexico mainly feature two cars: - A white car with a **stubby antenna**. There is a diagonal coil wrapped around the antenna. - A white car with a more **visible **back and a long red **brake light** instead of an antenna. It is possible to find a white car without a stubby antenna, but with a tiny [sliver](https://goo.gl/maps/qxynyEHgmp85RBmu5) visible where the antenna should be.
-- The Generation 4 cars in Mexico commonly have a visible front and can feature various different colour patterns. The three most common ones are: - Blue - White with a blue stripe - Black
-
 ## Region-specific clues
 
 - The first digit of Mexican **area codes** are regional and can be seen on this map.
@@ -91,6 +69,28 @@ Guide updated on plonkit: 2026-10-25.
 - This pavement consisting of **hexagonal tiles** is found in Puebla and Tlaxcala.
 - This exact pavement design with **three lines** of cobblestone patterning is mainly found in Oaxaca.
 - Taxis in and around Mexico City have a white lower half with a **pink upper half**.
+
+## Identifying Mexico
+
+- Most utility poles in Mexico are made of concrete and have an **octagonal shape**. There will often be engravings on the side. NOTE: Octagonal poles are also common in Colombia.
+- Mexico uses short licence plates with a large variety of designs. Front plates are required. NOTE: For an overview of the most common regional designs, see step 2.
+- The most typical Mexican road lines are white solid outer lines with a **single unbroken yellow middle line**. NOTE: [Single](https://goo.gl/maps/Dbjb5sJ1xcrQBTof7) broken yellow middle lines and [double](https://goo.gl/maps/L9YSqFc6h79idwkm8) yellow middle lines are also common.
+- These small, **cylindrical** white bollards with a **black base** are unique to Mexico. A yellow reflector can sometimes be seen, as well as a flat version.
+- Mexico has two general road shields; one for national highways with “MEXICO” written at the top and a slightly curvy design, and one for state roads which have straight borders, and typically has the state initials written at the top.
+- Mexican directional signs have a distinctly large, **all-caps** white font.
+- Mexican **kilometre markers** are white, with black font and outline.
+- **Cacti**, of many different species, are extremely common in Mexico.
+- Mexico uses the word “ALTO” on stop signs. NOTE: All of South America, as well as Puerto Rico, use the word “PARE”. Panama, Costa Rica, and Guatemala also use “ALTO”.
+- Arrows on signs are noticeably **very thick**.
+- **Yellow **accents on kerbs and bridge barriers are quite common.
+- You will commonly see wide cylindrical, **black or white water tanks** on rooftops.
+- **OXXO** and **Pemex** are two of the most popular gas station brands in Mexico. NOTE: While less common, OXXO can still be found in [other countries](https://www.google.com/maps/@-33.4481518,-70.5764202,3a,15y,199.57h,89.44t,1.18r/data=!3m7!1e1!3m5!1sJaAVdAE4oby9-yp1rsx3PQ!2e0!5s20230501T000000!7i16384!8i8192?entry=ttu).
+- Many place names in Mexico are of [Nahuatl](https://en.wikipedia.org/wiki/Nahuatl) origin, featuring a lot of ‘x’ and ‘tl’ as well as ‘-ec’ and ‘-tlan’ suffixes.
+- Mexico uses **circular** electricity counters. NOTE: Circular electricity counters are not unique to Mexico and can also be found in the US, Guatemala, Dominican Republic and the Philippines.
+- United States car brands are popular in Mexico. In particular, you will see a lot of **pickup trucks**.
+- Mexico is one of very few Latin American countries that has **Generation 2 coverage**. NOTE: Brazil has some Generation 2, but it is considerably more rare, as most of it is overwritten.
+- The Generation 3 coverage in Mexico mainly feature two cars: - A white car with a **stubby antenna**. There is a diagonal coil wrapped around the antenna. - A white car with a more **visible **back and a long red **brake light** instead of an antenna. It is possible to find a white car without a stubby antenna, but with a tiny [sliver](https://goo.gl/maps/qxynyEHgmp85RBmu5) visible where the antenna should be.
+- The Generation 4 cars in Mexico commonly have a visible front and can feature various different colour patterns. The three most common ones are: - Blue - White with a blue stripe - Black
 
 ## Spotlight
 

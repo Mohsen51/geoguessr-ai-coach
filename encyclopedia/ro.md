@@ -3,6 +3,18 @@
 Source: [Plonk It](https://www.plonkit.net/romania), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-16.
 
+## Regional clues
+
+- This is an **elevation map** of Romania. The tallest mountains are found in the middle and north of the country, while the south and west are particularly flat.
+- **Completely flat** agricultural landscapes can be found in the south and west. NOTE: If you can see distant hills or mountains to the north, you are likely in the south, and if you see them to the south or east, you are likely in the west.
+- If you see several houses and almost all of them have **orange tiled roofs**, you are likely to be in the western half of the country.
+- Similarly, if you see several houses and almost all of them have **metal** or **plastic fake tiled roofs**, you will probably be in the eastern half of the country.
+- Villages near the Hungarian border will often be built in the **same style** as villages in Hungary. This style can be summarised as having long, straight streets with single-storey houses being evenly spaced along the road, typically having the short side of the house facing the road. The vast majority of roofs will have orange tiles.
+- South of Iași, near the border to Moldova, you can find rolling agricultural valleys with a very specific **north-north-west** to **south-south-east** angle. NOTE: Make sure to look for agricultural fields on top of the hills to confirm this region.
+- Bilingual signs with **Hungarian** are mostly found in the central regions of Covasna, Harghita and Mureş, but also less commonly near the Hungarian border.
+- Elaborately **decorated wooden gates** are commonly found in the region of Maramureș.
+- **Sunflowers** are primarily found in the far east of the country, and secondly in the far west.
+
 ## Identifying Romania
 
 - Romania uses standard long, **white** European plates with a single **blue strip** on the left.
@@ -25,18 +37,6 @@ Guide updated on plonkit: 2026-07-16.
 - The Romanian landscape ranges from tall forested mountains and hills in the centre to flat or rolling agricultural landscapes in the south, west and east.
 - This type of **haystack**, typically featuring a stick going straight through, is very common in Romania.
 - Dacia is the most common car brand in Romania, making up more than a quarter of all vehicles in the country. NOTE: No other eastern European country has more than 10% Dacias.
-
-## Regional clues
-
-- This is an **elevation map** of Romania. The tallest mountains are found in the middle and north of the country, while the south and west are particularly flat.
-- **Completely flat** agricultural landscapes can be found in the south and west. NOTE: If you can see distant hills or mountains to the north, you are likely in the south, and if you see them to the south or east, you are likely in the west.
-- If you see several houses and almost all of them have **orange tiled roofs**, you are likely to be in the western half of the country.
-- Similarly, if you see several houses and almost all of them have **metal** or **plastic fake tiled roofs**, you will probably be in the eastern half of the country.
-- Villages near the Hungarian border will often be built in the **same style** as villages in Hungary. This style can be summarised as having long, straight streets with single-storey houses being evenly spaced along the road, typically having the short side of the house facing the road. The vast majority of roofs will have orange tiles.
-- South of Iași, near the border to Moldova, you can find rolling agricultural valleys with a very specific **north-north-west** to **south-south-east** angle. NOTE: Make sure to look for agricultural fields on top of the hills to confirm this region.
-- Bilingual signs with **Hungarian** are mostly found in the central regions of Covasna, Harghita and Mureş, but also less commonly near the Hungarian border.
-- Elaborately **decorated wooden gates** are commonly found in the region of Maramureș.
-- **Sunflowers** are primarily found in the far east of the country, and secondly in the far west.
 
 ## Spotlight
 

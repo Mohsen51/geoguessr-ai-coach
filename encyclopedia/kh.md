@@ -3,6 +3,17 @@
 Source: [Plonk It](https://www.plonkit.net/cambodia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-04.
 
+## Regional and province-specific clues
+
+- **Street view coverage** is somewhat limited. Most of the coverage is located around the cities of Phnom Penh, Siem Reap and Battambang. _You can click on the image to enlarge it. You can also view the official street view coverage in more detail on [this site](https://sv-map.netlify.app/#base=roadmap&cov=official2x&zoom=8&center=12.541158630852788%2C104.71069335937501)._
+- Shitcam in Cambodia is only found in the **southwestern** half.
+- The **low-lying central plain** is home to most agricultural land. The landscape is flat, cultivated, and dotted with villages and farms.
+- Conversely, **the northeast** is much more uncultivated: there is less agriculture and more natural vegetation. Some areas are slightly hilly.
+- **The southwest** is the area with the most elevation in Cambodia. This region is characterized by hills and low mountains. Some inland roads feature dense forest cover, but the coastal areas in particular are fairly densely populated.
+- **Sandy, white soil** is very common in the region southeast of Phnom Penh, as well as around the city itself. The colour can range from bright white to slightly beige. NOTE: You may find sandy, white soil in other parts of the country, however it is by far the most common in this area. Conversely, some roads in this region can have darker soil than expected.
+- Near the northern border with Thailand, you can often see a **mountainous ridgeline to your north**. The soil in this region tends to be red, ranging from a slight reddish tinge to deep dark red. The ridgeline closely corresponds with the border with Thailand. The drop-off to the Cambodian lowland to its south is abrupt. This means that the roads you are on are themselves located in a very flat landscape (see inset map).
+- **Rubber tree plantations** are found in three places: - In a narrow belt northeast of Phnom Penh, mostly centred around the southern sections of Roads 7 and 71 - Around the town of Ban Lung in the far northeast, as well as east of it on and near Road 78. - Around the town of Pech Sreada. This area has a distinct look. See the tip in the spotlight section. Rubber trees can be recognized by their thin trunks and dark green crowns. The trees are neatly arranged in rows. They often have small taps near the bottom of the trunk. NOTE: Rubber trees are common in Thailand. Only use this clue to region-guess if you are certain that you are in Cambodia, and not to identify the country.
+
 ## Identifying Cambodia
 
 - Licence plates are **white** with **blue** letters. The blue sheen of the letters can be hard to see through the blur, and the plates might appear as plain white. Plates on government vehicles are [green](https://goo.gl/maps/Y5GJLe2TPsuKVnts5).
@@ -22,17 +33,6 @@ Guide updated on plonkit: 2026-07-04.
 - You will see a lot of **advertisements** for the beer brands Angkor, Anchor, and the very creatively named Cambodia Beer.
 - Throughout the country, you can find distinct **blue signs** from the Cambodian People’s Party (CPP). These signs occasionally feature the likenesses of major party politicians: usually [three men](https://goo.gl/maps/uWwgvxjSdKMp7W676) side by side.
 - Google used a weird, low-quality camera in Cambodia. This camera is known as the official Ari (or “Shitcam”). It has a wide circular car blur and often somewhat brownish colours. A good map will not usually include this coverage, but it is good to be aware of its existence, in order to not be caught off-guard by it. NOTE: Within Asia, India, Bangladesh, Sri Lanka and Nepal also have shitcam coverage.
-
-## Regional and province-specific clues
-
-- **Street view coverage** is somewhat limited. Most of the coverage is located around the cities of Phnom Penh, Siem Reap and Battambang. _You can click on the image to enlarge it. You can also view the official street view coverage in more detail on [this site](https://sv-map.netlify.app/#base=roadmap&cov=official2x&zoom=8&center=12.541158630852788%2C104.71069335937501)._
-- Shitcam in Cambodia is only found in the **southwestern** half.
-- The **low-lying central plain** is home to most agricultural land. The landscape is flat, cultivated, and dotted with villages and farms.
-- Conversely, **the northeast** is much more uncultivated: there is less agriculture and more natural vegetation. Some areas are slightly hilly.
-- **The southwest** is the area with the most elevation in Cambodia. This region is characterized by hills and low mountains. Some inland roads feature dense forest cover, but the coastal areas in particular are fairly densely populated.
-- **Sandy, white soil** is very common in the region southeast of Phnom Penh, as well as around the city itself. The colour can range from bright white to slightly beige. NOTE: You may find sandy, white soil in other parts of the country, however it is by far the most common in this area. Conversely, some roads in this region can have darker soil than expected.
-- Near the northern border with Thailand, you can often see a **mountainous ridgeline to your north**. The soil in this region tends to be red, ranging from a slight reddish tinge to deep dark red. The ridgeline closely corresponds with the border with Thailand. The drop-off to the Cambodian lowland to its south is abrupt. This means that the roads you are on are themselves located in a very flat landscape (see inset map).
-- **Rubber tree plantations** are found in three places: - In a narrow belt northeast of Phnom Penh, mostly centred around the southern sections of Roads 7 and 71 - Around the town of Ban Lung in the far northeast, as well as east of it on and near Road 78. - Around the town of Pech Sreada. This area has a distinct look. See the tip in the spotlight section. Rubber trees can be recognized by their thin trunks and dark green crowns. The trees are neatly arranged in rows. They often have small taps near the bottom of the trunk. NOTE: Rubber trees are common in Thailand. Only use this clue to region-guess if you are certain that you are in Cambodia, and not to identify the country.
 
 ## Spotlight
 

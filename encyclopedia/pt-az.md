@@ -3,6 +3,15 @@
 Source: [Plonk It](https://www.plonkit.net/azores), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-11-13.
 
+## Region-specific clues
+
+- The only islands in the Azores with car coverage are Ilha de São Miguel, Ilha Terceira and Ilha do Faial.
+- The only island with **Generation 4** coverage is Ilha de São Miguel.
+- **Shitcam** coverage is found on Ilha de São Miguel and Ilha do Faial. The car seen on [São Miguel](https://maps.app.goo.gl/JAvRHWSUTF1WN64C8) has an **indentation** in the centre, while the one on [Faial](https://maps.app.goo.gl/SFnsE3SAKAeeX8Pw7) appears as a smooth surface, sometimes with an antenna visible.
+- Ilha de São Miguel is the only island in the Azores or Madeira where you can find lakes.
+- Rock walls with a white painted concrete top are somewhat common on Ilha Terceira.
+- On Ilha do Faial, you will sometimes find traditional whitewashed rock walls with unevenly sized dark basalt stones.
+
 ## Identifying the Azores
 
 - Since the Azores is an autonomous region of Portugal, you will often come across various types of Portuguese infrastructure, such as poles, chevrons and bollards.
@@ -14,15 +23,6 @@ Guide updated on plonkit: 2025-11-13.
 - Street signs in the Azores are almost exclusively painted ceramic tiles, with blue letters and, typically, a decorative pattern around the edge.
 - Signposts on the Azores are often striped. NOTE: These are also seen on Madeira.
 - **Black and white cows** are very common on the Azores. NOTE: Cows on Madeira are usually [brown with white spots](https://maps.app.goo.gl/6cXY7T6okctmsJ9FA).
-
-## Region-specific clues
-
-- The only islands in the Azores with car coverage are Ilha de São Miguel, Ilha Terceira and Ilha do Faial.
-- The only island with **Generation 4** coverage is Ilha de São Miguel.
-- **Shitcam** coverage is found on Ilha de São Miguel and Ilha do Faial. The car seen on [São Miguel](https://maps.app.goo.gl/JAvRHWSUTF1WN64C8) has an **indentation** in the centre, while the one on [Faial](https://maps.app.goo.gl/SFnsE3SAKAeeX8Pw7) appears as a smooth surface, sometimes with an antenna visible.
-- Ilha de São Miguel is the only island in the Azores or Madeira where you can find lakes.
-- Rock walls with a white painted concrete top are somewhat common on Ilha Terceira.
-- On Ilha do Faial, you will sometimes find traditional whitewashed rock walls with unevenly sized dark basalt stones.
 
 ## Spotlight
 

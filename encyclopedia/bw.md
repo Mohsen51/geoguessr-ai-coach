@@ -3,21 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/botswana), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-04-09.
 
-## Identifying Botswana
-
-- All of Botswana was covered by a **white** Google car without an antenna. NOTE: Within Africa, this car can also be found in South Africa, Lesotho and Eswatini.
-- Botswana has **white** front plates and **yellow** rear plates, similar to UK-style plates. NOTE: Botswana and Namibia are the only countries in southern Africa where yellow rear plates are predominantly found.
-- Signs in Botswana are usually in **English**. Most town names, however, are derived from any of the indigenous languages spoken in the country. NOTE: The Afrikaans language, which is closely related to Dutch and common in South Africa, is very rare in Botswana. You will almost never find Afrikaans place names.
-- The typical Botswana landscape is **dry and mostly flat**, though a limited amount of elevation can be found in certain regions. Common vegetation includes shrubs, small trees, and occasionally dry, golden grasslands. The soil is arid, sandy and ranges in colour from white to red. NOTE: The border region of South Africa can have a similar landscape.
-- Like the other countries in Southern Africa, outside road lines (if present) are **yellow**, while centre road lines are **white**. NOTE: Outside yellow road lines in arid environments also exist in Israel, Palestine, Jordan, and the UAE. However, these countries all drive on the right side.
-- Botswana has a unique **black-and-yellow striped signpost**. More rarely, you can see red-and-white signposts. NOTE: In Southern Africa, these signposts are only found in Botswana.
-- Curbs and guardrails are usually **striped**. Possible colour schemes are black-and-yellow, red-and-white, and black-and-white.
-- These small **red-and-white chevrons** can sometimes be found next to the road. NOTE: They are also very common in South Africa.
-- Just like the other Southern African countries, direction signs have a **green background**. The numbers of major roads start with **A**. These road numbers frequently appear on direction signs. NOTE: Road numbers in South Africa never start with A.
-- Some road signs have a **blue background**. This is an older style of sign that was used before signs with white backgrounds were introduced. They are relatively unique to Botswana. Note that most road signs will have the newer white background.
-- Typical Botswana houses range from small impoverished shacks to comfortable middle-class bungalows. Some buildings have exposed grey bricks. On occasion, you might find traditional round huts. NOTE: All of these house styles are also found in the other southern African countries.
-- **Random small blurs** are common in Botswana’s coverage. These blurs are similar to the ones found on licence plates and faces, but they cover seemingly random parts of the panorama instead. This is especially noticeable in urban areas, and mostly absent on more rural roads.
-
 ## Regional and district-specific clues
 
 - Botswana has many unique and distinct regions throughout the country. This image breaks down the main factors that differentiate each distinctive landscape by soil, vegetation and other clues. _You can click on the image to enlarge it._ RESOURCE: This image was made possible by the invaluable research done by Jasper Woodard. You can check out his [Botswana videos](https://www.youtube.com/watch?v=-FLhEAs1GfI) on his [YouTube channel](https://www.youtube.com/@jasperwoodard8134).
@@ -33,6 +18,21 @@ Guide updated on plonkit: 2026-04-09.
 - Gaborone is the capital and largest city. It tends to look **richer and more developed** than the rest of Botswana, though some neighbourhoods may still look impoverished. In some southern parts of the city hills can be seen, but most of the town is flat. NOTE: The only other place in the country that often looks similar is Francistown.
 - In Francistown, you can often see a** lone hill with radio antennas**, which is located on the north side of the city. This hill is a good way to distinguish Francistown from Gaborone. NOTE: The town of Serowe has a similar hill with antennas. Here, the towers are taller, red-and-white striped, and the hill has a flat top.
 - Maun is the only relatively large city in Botswana that has this bright **white sandy soil**, which is typical for the middle western region of the country.
+
+## Identifying Botswana
+
+- All of Botswana was covered by a **white** Google car without an antenna. NOTE: Within Africa, this car can also be found in South Africa, Lesotho and Eswatini.
+- Botswana has **white** front plates and **yellow** rear plates, similar to UK-style plates. NOTE: Botswana and Namibia are the only countries in southern Africa where yellow rear plates are predominantly found.
+- Signs in Botswana are usually in **English**. Most town names, however, are derived from any of the indigenous languages spoken in the country. NOTE: The Afrikaans language, which is closely related to Dutch and common in South Africa, is very rare in Botswana. You will almost never find Afrikaans place names.
+- The typical Botswana landscape is **dry and mostly flat**, though a limited amount of elevation can be found in certain regions. Common vegetation includes shrubs, small trees, and occasionally dry, golden grasslands. The soil is arid, sandy and ranges in colour from white to red. NOTE: The border region of South Africa can have a similar landscape.
+- Like the other countries in Southern Africa, outside road lines (if present) are **yellow**, while centre road lines are **white**. NOTE: Outside yellow road lines in arid environments also exist in Israel, Palestine, Jordan, and the UAE. However, these countries all drive on the right side.
+- Botswana has a unique **black-and-yellow striped signpost**. More rarely, you can see red-and-white signposts. NOTE: In Southern Africa, these signposts are only found in Botswana.
+- Curbs and guardrails are usually **striped**. Possible colour schemes are black-and-yellow, red-and-white, and black-and-white.
+- These small **red-and-white chevrons** can sometimes be found next to the road. NOTE: They are also very common in South Africa.
+- Just like the other Southern African countries, direction signs have a **green background**. The numbers of major roads start with **A**. These road numbers frequently appear on direction signs. NOTE: Road numbers in South Africa never start with A.
+- Some road signs have a **blue background**. This is an older style of sign that was used before signs with white backgrounds were introduced. They are relatively unique to Botswana. Note that most road signs will have the newer white background.
+- Typical Botswana houses range from small impoverished shacks to comfortable middle-class bungalows. Some buildings have exposed grey bricks. On occasion, you might find traditional round huts. NOTE: All of these house styles are also found in the other southern African countries.
+- **Random small blurs** are common in Botswana’s coverage. These blurs are similar to the ones found on licence plates and faces, but they cover seemingly random parts of the panorama instead. This is especially noticeable in urban areas, and mostly absent on more rural roads.
 
 ## Spotlight
 

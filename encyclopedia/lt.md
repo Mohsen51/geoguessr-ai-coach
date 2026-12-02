@@ -1,7 +1,12 @@
 # Lithuania (lt)
 
 Source: [Plonk It](https://www.plonkit.net/lithuania), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-04-10.
+Guide updated on plonkit: 2026-11-13.
+
+## Regional and county-specific clues
+
+- Lithuania is overall a fairly flat country, with no hills over 300 metres. However, you can sometimes distinguish the **hilly areas** from the more flat areas. The biggest hills are in the southeast, with some hills in the central part of the west.
+- **Metal pole tags** are predominantly found in the eastern part of the country. _For more information on Lithuanian pole stickers and car metas, please see this [document](https://docs.google.com/document/d/1IzsTIUFuTojmx2x4KtWyxB5ZZcoPcLtiNSE2w4fSXYo/edit?tab=t.0)._
 
 ## Identifying Lithuania
 
@@ -15,8 +20,8 @@ Guide updated on plonkit: 2026-04-10.
 - Lithuania has normal A-type guardrails with **orange reflectors**. NOTE: Estonia has no reflectors. Latvia has red or white reflectors. For a good overview of European guardrails, see [this infographic](/images/lithuania/europeguardrail.png).
 - Lithuanian pedestrian signs have **3 stripes**. The shape of the pedestrian has a relatively low level of detail. NOTE: Both [Russia](https://www.google.com/maps/@55.7423905,37.5885686,3a,15y,227.43h,93.29t/data=!3m7!1e1!3m5!1sM2IafnQY_X5LJKXlumRVzQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DM2IafnQY_X5LJKXlumRVzQ%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D122.40399%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192?entry=ttu) and [Ukraine](https://goo.gl/maps/KBnV7gubZHs349dc8) share the same design.** **[Estonian](https://goo.gl/maps/5vqjNxsfM1wHnxSw5) signs also have 3 stripes, but the pedestrian looks more detailed. !!Latvian pedestrian signs have 5 stripes.
 - Lithuanian bus stop signs have this design. The bus has **four windows**. This is mostly useful to distinguish it from the Latvian bus stop sign, which has five windows. Note however, that Estonia has the same bus stop signs as Lithuania.
-- **Lithuanian** belongs to the Baltic languages. The other major member of this branch is Latvian, to which it is closely related. Within the Baltic languages, the following letters are unique to Lithuanian: - Vowels with small hooks: Ą Ę Į Ų. - Ė with a single dot. - Y (also in Estonian, but only in loan words). NOTE: Estonian is not a member of the Baltic languages (despite its name), and therefore looks significantly different.
-- The Lithuanian word for street is **gatve**, often abbreviated as **g.** on signs and Google Maps. This word is almost entirely unique to Lithuanian. However, very rarely, you might see ‘gatve’ (abbreviated as gat.) in the Latvian capital of Riga.
+- **Lithuanian** belongs to the Baltic languages. The other major member of this branch is Latvian, to which it is closely related. Within the Baltic languages, the following letters are unique to Lithuanian: - Vowels with small hooks: Ą Ę Į Ų. - Ė with a single dot. - Y (also in Estonian, but only in loan words). NOTE: Estonian is not a member of the Baltic languages, and therefore looks significantly different.
+- The Lithuanian word for street is **gatvė**, often abbreviated as **g.** on signs and Google Maps. This word is almost entirely unique to Lithuanian. However, very rarely, you might see ‘gatve’ (abbreviated as gat.) in the Latvian capital of Riga.
 - Many Lithuanian place names end in **-ai**.
 - Lithuanian architecture primarily consists of light coloured brick buildings, usually with somewhat steep corrugated metal roofs. Wooden buildings are also fairly common, however less so than in Estonia. Pastel painted stone buildings are somewhat common, especially in newer suburbs.
 - Lithuanian directional signs are blue with white text. NOTE: The arrow on [Latvian](https://goo.gl/maps/g3aqkLH6yjQwrCSF7) signs is more stylized than in [Estonia](https://goo.gl/maps/eW7AJWdVriTfsprx7) and Lithuania, where the back part of the arrowhead is vertical.
@@ -25,11 +30,6 @@ Guide updated on plonkit: 2026-04-10.
 - In Generation 3 coverage, you will often see **random small blurs**. These blurs look similar to the ones that are used to blur out licence plates or faces, but instead they cover seemingly random parts of the image – often on direction signs. NOTE: This is also common in the Russian oblast of Kaliningrad, just to the southwest of Lithuania. !!These random blurs are not typically found in Estonia or Latvia.
 - A black generation 4 Google car can be found in Lithuania. NOTE: It can also be found in a few other European countries, including Latvia, but not Estonia.
 - A red generation 4 Google car can also be found in Lithuania. NOTE: It can also be found in a few other European countries, including Latvia, but not Estonia.
-
-## Regional and county-specific clues
-
-- Lithuania is overall a fairly flat country, with no hills over 300 metres. However, you can sometimes distinguish the **hilly areas** from the more flat areas. The biggest hills are in the southeast, with some hills in the central part of the west.
-- **Metal pole tags** are predominantly found in the eastern part of the country. _For more information on Lithuanian pole stickers and car metas, please see this [document](https://docs.google.com/document/d/1IzsTIUFuTojmx2x4KtWyxB5ZZcoPcLtiNSE2w4fSXYo/edit?tab=t.0)._
 
 ## Spotlight
 

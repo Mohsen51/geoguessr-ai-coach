@@ -1,7 +1,11 @@
 # Latvia (lv)
 
 Source: [Plonk It](https://www.plonkit.net/latvia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-04-10.
+Guide updated on plonkit: 2026-11-16.
+
+## Regional and municipality-specific clues
+
+- The area south of Jelgava is characterised by a **wide open landscape** with considerably less forest and more fields than most of the rest of Latvia.
 
 ## Identifying Latvia
 
@@ -14,17 +18,13 @@ Guide updated on plonkit: 2026-04-10.
 - Latvian pedestrian signs have **five stripes**, which is unique within the Baltics. Uniquely, the pedestrian has noticeably **long legs** compared to pedestrian signs in other European countries. The other two Baltic countries have three stripes on their pedestrian signs.
 - Latvian bus stop signs have this design. Most importantly, the bus has **five windows**. Within the Baltics, this is unique to Latvia. The other two Baltic countries have four windows.
 - Latvia has normal A-type guardrails with **white or red reflectors**. NOTE: Estonia has no reflectors. Lithuania has orange reflectors. For a good overview of European guardrails, see [this infographic](/images/latvia/europeguardrail.png).
-- **Latvian** belongs to the Baltic languages. The other major member of this branch is Lithuanian, to which it is closely related. Within the Baltic languages, the following letters are unique to Latvian: - Vowels with a macron (horizontal stripe): Ā Ē Ī. - Consonants with a small hook: Ģ Ķ Ļ Ņ. NOTE: Estonian is not a member of the Baltic languages(despite the name), and therefore looks significantly different.
+- **Latvian** belongs to the Baltic languages. The other major member of this branch is Lithuanian, to which it is closely related. Within the Baltic languages, the following letters are unique to Latvian: - Vowels with a macron (horizontal stripe): Ā Ē Ī. - Consonants with a small hook: Ģ Ķ Ļ Ņ. NOTE: Estonian is not a member of the Baltic languages, and therefore looks significantly different.
 - The Latvian word for street is **iela**. This word is unique to Latvian. Very rarely, you might see ‘gatve’ in Riga (abbreviated as gat.). This word is also the standard word for street in Lithuania (usually abbreviated as g.).
 - Latvian house numbers are often shaped like **tall rectangles** and can be found in [several colours](https://www.google.com/maps/@56.6568307,23.7457261,3a,15y,38.74h,91.25t/data=!3m6!1e1!3m4!1sP7bXCAylAr5ghFSDKp9l1g!2e0!7i16384!8i8192?entry=ttu). NOTE: This is not common in Estonia or Lithuania.
 - Latvian architecture generally consists of a combination of **wood** and **white brick**, typically with somewhat steep **corrugated metal roofs**. Slightly modern houses with **pastel coloured stone walls** and houses with a combination of wood with another material, particularly white brick, are also common.
 - Latvian directional signs are blue with white text. NOTE: The arrow on Latvian signs is more stylized than in [Estonia](https://goo.gl/maps/eW7AJWdVriTfsprx7) and [Lithuania](https://goo.gl/maps/17A5xxGivFmbs4ae8), where the back part of the arrowhead is vertical.
 - A red generation 4 Google car can be found in Latvia. NOTE: It can also be found in a few other European countries, including Lithuania, but not Estonia.
 - A black generation 4 Google car can also be found in Latvia. NOTE: It can also be found in many other European countries, including Lithuania, but not Estonia.
-
-## Regional and municipality-specific clues
-
-- The area south of Jelgava is characterised by a **wide open landscape** with considerably less forest and more fields than most of the rest of Latvia.
 
 ## Spotlight
 

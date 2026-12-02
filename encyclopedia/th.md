@@ -3,25 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/thailand), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-15.
 
-## Identifying Thailand
-
-- Thailand uses large, **white** licence plates on **passenger vehicles**, and yellow ones on commercial vehicles. NOTE: Within Southeast Asia, yellow commercial plates are only found in Thailand. Be careful, however, as Laos uses yellow licence plates for regular vehicles.
-- Thailand drives on the **left hand** side of the road. NOTE: Cambodia, Vietnam and Laos drive on the right hand side.
-- The Thai bollard is square shaped with a pointed top, and has **black-and-white stripes**. NOTE: In Southeast Asia, these bollards are also found in Cambodia, Laos and Indonesia.
-- Signposts in Thailand are square and bulky in shape, usually white, and often have the **bottom painted black**. NOTE: In Southeast Asia, this design is unique to Thailand.
-- **Concrete roads** are common in Thailand. They often have a large square shaped pattern. NOTE: In Southeast Asia, these can also be found commonly in the Philippines, and less commonly in Indonesia.
-- Thai poles are **square **and have small **holes** running vertically up the pole. NOTE: You will see similar poles in Sri Lanka, Cambodia and Laos. Make sure to look for other clues before guessing.
-- **Thai script** is compact and in many fonts has tiny circles within most letters. NOTE: The Cambodian (Khmer) script often has longer lines and more accents underneath the lettering, as opposed to the Thai script. The Lao script looks similar to the Thai script. Make sure to check the driving side before guessing.
-- Thailand has** yellow middle lines**. These middle lines are either solid or [dashed](https://goo.gl/maps/3skrWJJNZ7JxFzyi7) lines. NOTE: Malaysia only has white middle lines.
-- Street light poles have **red-and-black** or **black-and-white** stripes on the bottom.
-- Thailand has very distinct long, thin **lamp posts** that hang over the side of the road.
-- Directional signs on smaller roads are **white**, and are composed of two signs: one with an arrow at the bottom, and one with the information at the top. These can have place names. When they do not, you will see them as just the road number with a [Garuda](https://en.wikipedia.org/wiki/Emblem_of_Thailand). Moreover, highway signs are **green**, and frequently feature the place names in Latin script below the Thai name.
-- Stop signs in Thailand feature the **Thai script**, instead of Latin. NOTE: Stop signs in Laos feature the Lao script, similar to Thai, but they have just 2 characters instead of 3.
-- These two road markers are generally found in Thailand. They will either have a white or a black **Garuda** on them. NOTE: White Garudas are found on national roads and appear [white](/images/thailand/Thai+roads.png) on the map, while black ones are found on provincial roads and appear [dark blue](/images/thailand/Thai+roads.png) on the map.
-- Thailand often has many flags lining the side of its streets. Aside from the national flag, you can often see [royal flags](https://en.wikipedia.org/wiki/Royal_flags_of_Thailand), which are usually **yellow**.
-- These distinctive **green **signs can be found all around Thailand, often in small villages. NOTE: You will not find this sign in any other country.
-- Most Generation 3 coverage has **no visible Street View car**. NOTE: [Vientiane](https://maps.app.goo.gl/E53R9yBhmgzxiKaY8) and some Generation 3 coverage in [Cambodia](https://maps.app.goo.gl/G3n69goD22xopDMg7) will also not have a visible car. [Bike trekkers](https://maps.app.goo.gl/89XmAqRyVAqEU8wK6) and a [white car with a brake light](https://maps.app.goo.gl/SnHxSHmoqq64yXfr6) can rarely be found all throughout the country in Generation 3.
-
 ## Regional/province-specific clues
 
 - Thai **landline phone numbers** have 9 digits. The first digits of phone numbers are the area code. The Bangkok area code is 02, the other area codes have three digits. The area codes are grouped, so even just learning the first digit is useful. NOTE: Mobile phone numbers start with 08 or 09 and have 10 digits. None of these numbers overlap with the area codes. Numbers starting with 06 are also not regional.
@@ -73,6 +54,25 @@ Guide updated on plonkit: 2026-08-15.
 - Insulators with **7 or more ridges** are found in the southern half of the peninsula, as well as highways in Chiang Rai and Phayao. NOTE: In the north, you may still find 5 or 6 ridges on insulators, as these are the standard amount throughout the country.
 - Poles with only **one insulator **on the crossbar can be found from south on the peninsula to Ranong and Chumphon.
 - Conversely, poles with **two insulators** on the crossbar can be found in the rest of the country.
+
+## Identifying Thailand
+
+- Thailand uses large, **white** licence plates on **passenger vehicles**, and yellow ones on commercial vehicles. NOTE: Within Southeast Asia, yellow commercial plates are only found in Thailand. Be careful, however, as Laos uses yellow licence plates for regular vehicles.
+- Thailand drives on the **left hand** side of the road. NOTE: Cambodia, Vietnam and Laos drive on the right hand side.
+- The Thai bollard is square shaped with a pointed top, and has **black-and-white stripes**. NOTE: In Southeast Asia, these bollards are also found in Cambodia, Laos and Indonesia.
+- Signposts in Thailand are square and bulky in shape, usually white, and often have the **bottom painted black**. NOTE: In Southeast Asia, this design is unique to Thailand.
+- **Concrete roads** are common in Thailand. They often have a large square shaped pattern. NOTE: In Southeast Asia, these can also be found commonly in the Philippines, and less commonly in Indonesia.
+- Thai poles are **square **and have small **holes** running vertically up the pole. NOTE: You will see similar poles in Sri Lanka, Cambodia and Laos. Make sure to look for other clues before guessing.
+- **Thai script** is compact and in many fonts has tiny circles within most letters. NOTE: The Cambodian (Khmer) script often has longer lines and more accents underneath the lettering, as opposed to the Thai script. The Lao script looks similar to the Thai script. Make sure to check the driving side before guessing.
+- Thailand has** yellow middle lines**. These middle lines are either solid or [dashed](https://goo.gl/maps/3skrWJJNZ7JxFzyi7) lines. NOTE: Malaysia only has white middle lines.
+- Street light poles have **red-and-black** or **black-and-white** stripes on the bottom.
+- Thailand has very distinct long, thin **lamp posts** that hang over the side of the road.
+- Directional signs on smaller roads are **white**, and are composed of two signs: one with an arrow at the bottom, and one with the information at the top. These can have place names. When they do not, you will see them as just the road number with a [Garuda](https://en.wikipedia.org/wiki/Emblem_of_Thailand). Moreover, highway signs are **green**, and frequently feature the place names in Latin script below the Thai name.
+- Stop signs in Thailand feature the **Thai script**, instead of Latin. NOTE: Stop signs in Laos feature the Lao script, similar to Thai, but they have just 2 characters instead of 3.
+- These two road markers are generally found in Thailand. They will either have a white or a black **Garuda** on them. NOTE: White Garudas are found on national roads and appear [white](/images/thailand/Thai+roads.png) on the map, while black ones are found on provincial roads and appear [dark blue](/images/thailand/Thai+roads.png) on the map.
+- Thailand often has many flags lining the side of its streets. Aside from the national flag, you can often see [royal flags](https://en.wikipedia.org/wiki/Royal_flags_of_Thailand), which are usually **yellow**.
+- These distinctive **green **signs can be found all around Thailand, often in small villages. NOTE: You will not find this sign in any other country.
+- Most Generation 3 coverage has **no visible Street View car**. NOTE: [Vientiane](https://maps.app.goo.gl/E53R9yBhmgzxiKaY8) and some Generation 3 coverage in [Cambodia](https://maps.app.goo.gl/G3n69goD22xopDMg7) will also not have a visible car. [Bike trekkers](https://maps.app.goo.gl/89XmAqRyVAqEU8wK6) and a [white car with a brake light](https://maps.app.goo.gl/SnHxSHmoqq64yXfr6) can rarely be found all throughout the country in Generation 3.
 
 ## Spotlight
 

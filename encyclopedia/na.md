@@ -1,18 +1,7 @@
 # Namibia (na)
 
 Source: [Plonk It](https://www.plonkit.net/namibia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-04-22.
-
-## Identifying Namibia
-
-- Namibia primarily uses yellow front and back licence plates. Vanity plates are white, with blue lettering. NOTE: Botswana and Namibia are the only countries in southern Africa where yellow rear plates are predominantly found.
-- Namibia drives on the **left side** of the road. NOTE: This is also true for other countries in southern and eastern Africa. However all Middle Eastern countries with coverage drive on the right side.
-- All the coverage in Namibia was taken with a white pickup truck with a short antenna on the front. Notably, this antenna will always lean slightly to the left. NOTE: No other country in southern Africa has a similar car. The most similar country with this type of car is Oman, however the antenna there will never lean left, but often clearly [to the right](https://maps.app.goo.gl/bwxUiVzL65G2i3d77).
-- Most roads in Namibia use single **yellow outer lines **and white centre lines. NOTE: The other southern African countries also use single yellow outer lines.
-- Namibia uses **green** directional signs with the road number in yellow. NOTE: Green directional signs with yellow road numbers are also used in South Africa and the other Southern African countries. - Namibia uses A, B, C, D, M, and sometimes F-roads. - South Africa uses N and R-roads.
-- Namibia used to be a German colony, and as such, you can still notice the German influence, most notably in their place names. Some older buildings can have a German style as well.
-- You can spot these **small stone bollards** at intersections and on the sides of roads.
-- Round metal bins, often painted green and white like the Nigerian flag, can be spotted at many rest stops and intersections. NOTE: On some roads, the bins are blue and white.
+Guide updated on plonkit: 2026-11-13.
 
 ## Region-specific clues
 
@@ -31,6 +20,17 @@ Guide updated on plonkit: 2026-04-22.
 - A coastal sandy landscape with the occasional sand dunes can be found around and north of Swakopmund, as well as two small pockets around Luderitz and Oranjemund further south.
 - The southeast part of Namibia has countless small ridges that are NW to SE in orientation. Roads [‘riding’](https://maps.app.goo.gl/jsk2o2cmYARgmVAY7) these red sandy ridges appear bumpy, almost like a rollercoaster. Roads [winding between the](https://maps.app.goo.gl/SN2Vcep8NbA69Cxd8)[ ](https://maps.app.goo.gl/SN2Vcep8NbA69Cxd8)[ridges](https://maps.app.goo.gl/SN2Vcep8NbA69Cxd8) make them appear like miniature valleys.
 - Tall **pink sand dunes** are mainly found just east of Sossusvlei, and can also be seen from further away on a few roads.
+
+## Identifying Namibia
+
+- Namibia primarily uses yellow front and back licence plates. Vanity plates are white, with blue lettering. NOTE: Botswana and Namibia are the only countries in southern Africa where yellow rear plates are predominantly found.
+- Namibia drives on the **left side** of the road. NOTE: This is also true for other countries in southern and eastern Africa. However all Middle Eastern countries with coverage drive on the right side.
+- All the coverage in Namibia was taken with a white pickup truck with a short antenna on the front. Notably, this antenna will always lean slightly to the left. NOTE: No other country in southern Africa has a similar car. The most similar country with this type of car is Oman, however the antenna there will never lean left, but often clearly [to the right](https://maps.app.goo.gl/bwxUiVzL65G2i3d77).
+- Most roads in Namibia use single **yellow outer lines **and white centre lines. NOTE: The other southern African countries also use single yellow outer lines.
+- Namibia uses **green** directional signs with the road number in yellow. NOTE: Green directional signs with yellow road numbers are also used in South Africa and the other Southern African countries. - Namibia uses A, B, C, D, M, and sometimes F-roads. - South Africa uses N and R-roads.
+- Namibia used to be a German colony, and as such, you can still notice the German influence, most notably in their place names. Some older buildings can have a German style as well.
+- You can spot these **small stone bollards** at intersections and on the sides of roads.
+- Round metal bins, often painted green and white like the Nigerian flag, can be spotted at many rest stops and intersections. NOTE: On some roads, the bins are blue and white.
 
 ## Spotlight
 

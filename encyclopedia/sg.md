@@ -3,6 +3,12 @@
 Source: [Plonk It](https://www.plonkit.net/singapore), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2023-03-06.
 
+## Regional clues
+
+- Many streets are named after the neighbourhood they are in, especially in the suburbs. NOTE: These neighbourhood names appear very quickly on the map, so you can save yourself a lot of time scanning for 5k’s that way. For example, the sign in the image refers to Street 31 in the neighbourhood of Ang Mo Kio.
+- The Tuas planning area is an **industrial area** that is characterised by straight roads, industrial complexes, cranes and shipping containers, making it recognisable.
+- You can easily recognise the **island of Sentosa** thanks to the green signposts, winding roads and general resort feel. Occasionally you might see a green lane like [this](https://goo.gl/maps/hrc9MLAc4F6GQihy5) as well.
+
 ## Identifying Singapore
 
 - Singapore is a highly developed city-state, characterised by an overall **cleanliness and orderliness**. Main roads are often divided, and commonly feature black-and-white curbs and double yellow outside lines. You will often see tall apartment blocks nearby. NOTE: In many cases, this “general look” is all you need to easily identify Singapore. Nevertheless, we have listed some more specific tips below.
@@ -16,12 +22,6 @@ Guide updated on plonkit: 2023-03-06.
 - Moreover, all bus stops are protected by **concrete bollards** with unique black-and-yellow **warning bands**. NOTE: Similar, but not quite identical designs are found in some Malaysian cities.
 - In addition to the concrete bollards on bus stops, Singapore sometimes has a unique and yellow **bus-leaving box** with an **arrow** on the street.
 - Almost all Singaporean traffic lights follow this design and are supported by a curved **sheet of metal** containing several **holes**.
-
-## Regional clues
-
-- Many streets are named after the neighbourhood they are in, especially in the suburbs. NOTE: These neighbourhood names appear very quickly on the map, so you can save yourself a lot of time scanning for 5k’s that way. For example, the sign in the image refers to Street 31 in the neighbourhood of Ang Mo Kio.
-- The Tuas planning area is an **industrial area** that is characterised by straight roads, industrial complexes, cranes and shipping containers, making it recognisable.
-- You can easily recognise the **island of Sentosa** thanks to the green signposts, winding roads and general resort feel. Occasionally you might see a green lane like [this](https://goo.gl/maps/hrc9MLAc4F6GQihy5) as well.
 
 ## Spotlight
 

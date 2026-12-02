@@ -3,13 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/reunion), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-04-29.
 
-## Identifying Réunion
-
-- Réunion, officially the Department of Réunion, is an overseas department and region of France, east of Madagascar in the Indian Ocean. As such, for country streaks purposes, it is **counted as France**.
-- Réunion has a Street View car with visible side mirrors, a roof rack, and **black tape** at the end of the **rear right bar**. NOTE: Make sure not to get this confused with the Ghana car, which has tape on the front right bar.
-- Being a French Department, you will see **French infrastructure**, such as [signs](https://goo.gl/maps/g4Zs8JkqkiWbQYt28), [bollards](https://www.google.com/maps/@-21.2427103,55.3131219,3a,75y,99.88h,80.84t,358.51r/data=!3m6!1e1!3m4!1sfAEf2UYNe56no-OLI1RWoA!2e0!7i13312!8i6656?entry=ttu) and [poles](https://www.google.com/maps/@-21.281482,55.4317286,3a,90y,19.99h,96.64t/data=!3m6!1e1!3m4!1sm6b5qi8oScL85YCcGo5E_g!2e0!7i13312!8i6656?entry=ttu).
-- Réunion is a mountainous volcanic island in the Indian Ocean on a similar latitude to Queensland, Australia. Most roads are along the coast, with lush green mountains visible close by. Vegetation consists of [palms](https://goo.gl/maps/NjLXjEScWkmUzNQ17) and [ferns](https://goo.gl/maps/6oLGxZkvfaiTBqZg7), [pine trees](https://goo.gl/maps/J7vpe2wV2kptobfE9) at higher elevation, and [flowering plants](https://goo.gl/maps/zKst3y8NcdYipxtf6) due to the island’s tropical savanna climate.
-
 ## Regional and arrondissement-specific clues
 
 - Only a handful of roads were covered without a trekker. Learning the general regions with coverage will help you get those extra 10 points.
@@ -17,6 +10,13 @@ Guide updated on plonkit: 2026-04-29.
 - **Sugarcane plantations** on Réunion can be found in two regions: the northeast and the southwest. The southwest is generally more built up and densely populated, meaning you will see more buildings or cars around.
 - Cilaos is a town inside a **caldera**. It can be recognized by the **wall** of mountains surrounding the town with **overcast** coverage.
 - You can spot this **rectangular blur** on the front camera in all the coverage going north of Saint-Louis.
+
+## Identifying Réunion
+
+- Réunion, officially the Department of Réunion, is an overseas department and region of France, east of Madagascar in the Indian Ocean. As such, for country streaks purposes, it is **counted as France**.
+- Réunion has a Street View car with visible side mirrors, a roof rack, and **black tape** at the end of the **rear right bar**. NOTE: Make sure not to get this confused with the Ghana car, which has tape on the front right bar.
+- Being a French Department, you will see **French infrastructure**, such as [signs](https://goo.gl/maps/g4Zs8JkqkiWbQYt28), [bollards](https://www.google.com/maps/@-21.2427103,55.3131219,3a,75y,99.88h,80.84t,358.51r/data=!3m6!1e1!3m4!1sfAEf2UYNe56no-OLI1RWoA!2e0!7i13312!8i6656?entry=ttu) and [poles](https://www.google.com/maps/@-21.281482,55.4317286,3a,90y,19.99h,96.64t/data=!3m6!1e1!3m4!1sm6b5qi8oScL85YCcGo5E_g!2e0!7i13312!8i6656?entry=ttu).
+- Réunion is a mountainous volcanic island in the Indian Ocean on a similar latitude to Queensland, Australia. Most roads are along the coast, with lush green mountains visible close by. Vegetation consists of [palms](https://goo.gl/maps/NjLXjEScWkmUzNQ17) and [ferns](https://goo.gl/maps/6oLGxZkvfaiTBqZg7), [pine trees](https://goo.gl/maps/J7vpe2wV2kptobfE9) at higher elevation, and [flowering plants](https://goo.gl/maps/zKst3y8NcdYipxtf6) due to the island’s tropical savanna climate.
 
 ## Spotlight
 

@@ -3,6 +3,11 @@
 Source: [Plonk It](https://www.plonkit.net/estonia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-04-10.
 
+## Regional/county-specific clues
+
+- Estonia is a fairly flat country throughout, with only 10% of the country being higher than 100 metres, and the highest point being 318 metres tall. Still, the **hilly parts** can sometimes be recognizable. The hilliest areas are in the southeast, and the southern half of Lääne-Viru County. Note that the colours of this map are highly exaggerated to show the location of the hills more clearly.
+- Estonia has a large Russian minority. In most of Ida-Viru County, they form a majority. As a result, you will sometimes see bilingual signs with **Russian Cyrillic** and Estonian in the region in and around Narva. Note that the majority of signs will still be in Estonian. You may occasionally see Cyrillic in other places.
+
 ## Identifying Estonia
 
 - Estonian **licence plates** are long and white, with the standard blue European strip on the left.
@@ -26,11 +31,6 @@ Guide updated on plonkit: 2026-04-10.
 - Directional signs in Estonia are blue with white text and a white outline. NOTE: In [Finland](https://maps.app.goo.gl/SsE9X8eTamwvhp1T6), the arrow is built into the white border instead of being an icon inside the border. The arrow on [Latvian](https://goo.gl/maps/g3aqkLH6yjQwrCSF7) signs is more stylized than in Estonia and [Lithuania](https://goo.gl/maps/17A5xxGivFmbs4ae8), where the back part of the arrowhead is vertical.
 - Generation 3 coverage in Estonia often has a slight green tint to part of the panorama, which is referred to as “**green blur**” by the community. For many players, this green blur can be hard to identify at first. The location shown in this tip’s image is a fairly extreme example. To familiarise you with how it might look in-game, here are some more examples where it is fairly visible: [1](https://goo.gl/maps/wRwNJGnT6JyKTjyx9), [2](https://goo.gl/maps/ivTZffp9bnQfVCaU6), [3](https://goo.gl/maps/qpR7tU68UehPT8Rr6), [4](https://goo.gl/maps/r8tN2ahKmzEhUsG18). NOTE: This discoloration usually does not occur in Latvia and Lithuania. !!It can however also be found in Sweden, often on the island of Gotland.
 - The Generation 3 coverage in Estonia is more extensive than the other two Baltic countries, meaning that a lot of **very rural roads** are covered. As a result, if you are considering guessing in one of the Baltic countries, and your location is Generation 3 on a very thin and rural road, you are slightly more likely to be in Estonia. Of course, use caution. This meta has many variables, and is not always reliable. Only use it as a last resort in no-info Baltic roulette rounds, when you have no better clues available.
-
-## Regional/county-specific clues
-
-- Estonia is a fairly flat country throughout, with only 10% of the country being higher than 100 metres, and the highest point being 318 metres tall. Still, the **hilly parts** can sometimes be recognizable. The hilliest areas are in the southeast, and the southern half of Lääne-Viru County. Note that the colours of this map are highly exaggerated to show the location of the hills more clearly.
-- Estonia has a large Russian minority. In most of Ida-Viru County, they form a majority. As a result, you will sometimes see bilingual signs with **Russian Cyrillic** and Estonian in the region in and around Narva. Note that the majority of signs will still be in Estonian. You may occasionally see Cyrillic in other places.
 
 ## Spotlight
 

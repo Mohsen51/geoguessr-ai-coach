@@ -3,18 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/serbia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-04.
 
-## Identifying Serbia
-
-- Serbia has a few bollard designs, however most of them will have an **off-centred reflector.** The bollards are usually flat, with no depth to them.
-- Serbia uses **B-Profile** guardrails exclusively. NOTE: North Macedonia does not use B-Profile guardrails. For a good overview of European guardrails, see [this infographic](/images/serbia/europeguardrail.png).
-- Serbia uses chevrons with a **black arrow** on a **white** background. NOTE: Within Europe, these chevrons can also be found in Slovenia, Montenegro and North Macedonia.
-- Serbian licence plates are white with a **blue strip** on the left. Agricultural plates, on vehicles such as tractors, are **green**. NOTE: Croatian and North Macedonian plates typically do not have a blue strip.
-- Serbian is a Slavic language which uses both the **Cyrillic** and Latin script. These letters are unique to Serbian: - Ђ ђ - Ћ ћ These letters are found in Serbian and Macedonian: - Љ љ - Њ њ - Џ џ
-- When written in the **Latin** script, Serbian uses the special letters Č, Ć, Đ, Š and Ž. Note that all of these letters may also be found in Croatian and Montenegrin.
-- Serbia has **4 different truck colours** that were used in different areas.
-- Serbia also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot. And a short antenna or black blur can be seen on the backside. NOTE: Most of the Balkans also have Smallcam.
-- Most of the Generation 3 coverage in Serbia was taken by a Google car with **no antenna**. NOTE: Other than North Macedonia, almost all of central and eastern Europe has antenna coverage in Generation 3.
-
 ## Regional/district-specific clues
 
 - This is a Generation 3 coverage map of Serbia. Most of the coverage is in the north in Vojvodina, around Belgrade and in the southeast around Niš. Kosovo does not have any Generation 3 coverage.
@@ -26,6 +14,18 @@ Guide updated on plonkit: 2026-08-04.
 - A similarly rolling landscape can be seen in the southern Morava River basin, however **larger hills and mountains** can be seen.
 - A **lush**, **green**, **mountainous** landscape can be seen in the south and southeast, along the Bulgarian and Kosovo border.
 - Generation 3 **Fall coverage** can be seen in this region south of Čačak, and a small area around Valjevo.
+
+## Identifying Serbia
+
+- Serbia has a few bollard designs, however most of them will have an **off-centred reflector.** The bollards are usually flat, with no depth to them.
+- Serbia uses **B-Profile** guardrails exclusively. NOTE: North Macedonia does not use B-Profile guardrails. For a good overview of European guardrails, see [this infographic](/images/serbia/europeguardrail.png).
+- Serbia uses chevrons with a **black arrow** on a **white** background. NOTE: Within Europe, these chevrons can also be found in Slovenia, Montenegro and North Macedonia.
+- Serbian licence plates are white with a **blue strip** on the left. Agricultural plates, on vehicles such as tractors, are **green**. NOTE: Croatian and North Macedonian plates typically do not have a blue strip.
+- Serbian is a Slavic language which uses both the **Cyrillic** and Latin script. These letters are unique to Serbian: - Ђ ђ - Ћ ћ These letters are found in Serbian and Macedonian: - Љ љ - Њ њ - Џ џ
+- When written in the **Latin** script, Serbian uses the special letters Č, Ć, Đ, Š and Ž. Note that all of these letters may also be found in Croatian and Montenegrin.
+- Serbia has **4 different truck colours** that were used in different areas.
+- Serbia also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot. And a short antenna or black blur can be seen on the backside. NOTE: Most of the Balkans also have Smallcam.
+- Most of the Generation 3 coverage in Serbia was taken by a Google car with **no antenna**. NOTE: Other than North Macedonia, almost all of central and eastern Europe has antenna coverage in Generation 3.
 
 ## Spotlight
 

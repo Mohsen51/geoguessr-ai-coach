@@ -1,26 +1,7 @@
 # Canada (ca)
 
 Source: [Plonk It](https://www.plonkit.net/canada), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-08-08.
-
-## Identifying Canada
-
-- Canada uses the word **‘maximum’ **on speed signs. Because speed is measured in kilometres instead of miles, the numbers tend to be higher than the US which can be identifiable from afar. NOTE: The US uses the words **‘speed limit’ **on such signs. In addition, speed limits ending with 5 are more common in the US, and the ‘speed limit’ text takes up two lines versus one for ‘maximum’ in Canada.
-- Canadian road signs tend to be **less wordy** compared to their US counterparts. Good examples of this are railroad crossing and yield signs. In the US, these usually have the literal words ‘railroad crossing’ and ‘yield’ written on them, whereas in Canada, these signs are typically** **blank.
-- The English-speaking parts of Canada use **British English** spelling (e.g. centre; colour). In addition, Canada mostly uses the [metric system](https://en.wikipedia.org/wiki/Metric_system). For example, speed is measured in **kilometres **per hour. NOTE: This is useful to distinguish between the US, where American English spelling and (usually) the [imperial system](https://en.wikipedia.org/wiki/Imperial_units) are used. For example, the US measures speed in miles.
-- Canada uses unique **diamond**-shaped T-Intersection signs. NOTE: Canada is the only country in the world where you can find these signs. The US, for example, uses rectangular** **T-Intersection signs.
-- Canadian roads usually have **single yellow **centre lines. However, double middle yellow centre lines are still decently common. NOTE: Double yellow centre lines are more common in the US. This is not a 100% reliable clue, so make sure to use this along with other clues.
-- Canada has a fair amount of **Generation 2 coverage**, especially in rural** **or remote areas. Generation 2 can be recognized by the big circular car blur and the halo-like colour distortion in the sky. NOTE: Generation 2 is very rare in the US. If you are between Canada and the US, and the location is in Generation 2, you are much more likely to be in Canada.
-- **Generation 3** is significantly more common in Canada than in the US. In addition, the side mirrors are blurred out differently: While they generally appear as **two peaks** in Canadian Gen 3 coverage, you will mostly see a single peak in the US.
-- You can sometimes find **communal mailboxes** in Canada. Personal mailboxes are still very common, though. Canada Post has a **red logo**, which sometimes appears on mailboxes. NOTE: These communal mailboxes are very rare in the US. In addition, the US Postal Service has a blue logo.
-- This style of mailbox, resting on top of a post and with a **small flag** on the side, is mostly associated with North America.
-- North America primarily uses **wooden utility poles**. Several European countries also primarily use wooden utility poles. However, a concrete pole in particular is mostly associated with Europe. In addition, the US and Canada use transformers that are **large metallic cylinders**. This will never be seen in European countries.
-- This style of insulator, which is raised slightly on top of the utility pole, can be a good clue for the US and Canada. It is not typically found in Europe. It is especially apparent on simple poles with a single insulator.
-- The United States and Canada will usually have **short license plates**. Europe usually uses a **long license plate** which will also have a blue strip on the side. NOTE: Each province has its own designs. An overview of the specific designs in each province can be seen in step 2.
-- In the US and Canada, especially at large intersections, **long metal bars** with **stop lights** attached to them hang over the street. These bars also commonly have street signs, highway signs, or other signs attached to them.
-- **Thin metal signposts** are common. They will typically either have several small holes or have a [U profile](https://maps.app.goo.gl/oqFAZpsUpMhbDx5P8).
-- **Water towers** in towns across the United States and Canada are typically very tall, and sometimes have the name of the town on them.
-- Both the US and Canada also have Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot. When the car isn’t blurred properly, you will usually see a mirror sticking out on the right side.
+Guide updated on plonkit: 2026-11-22.
 
 ## Regional/province-specific clues
 
@@ -96,17 +77,36 @@ Guide updated on plonkit: 2026-08-08.
 - **Provincial flags** appear decently often. The [Fleurdelisé](https://en.wikipedia.org/wiki/Flag_of_Quebec) of Québec in particular is very common. _You can click on the image to enlarge it._
 - **Acadia** is a French-speaking cultural region in the Canadian Maritimes without clearly defined borders. It is usually understood to at least include north and east New Brunswick, with some isolated communities in Nova Scotia and Prince Edward Island. It has its own flag, which is a French-style tricolour with a yellow star in the blue band. It can be seen either flown or painted on [poles](https://maps.app.goo.gl/4VfcnD6JmdyFURQD8) in this region.
 
+## Identifying Canada
+
+- Canada uses the word **‘maximum’ **on speed signs. Because speed is measured in kilometres instead of miles, the numbers tend to be higher than the US which can be identifiable from afar. NOTE: The US uses the words **‘speed limit’ **on such signs. In addition, speed limits ending with 5 are more common in the US, and the ‘speed limit’ text takes up two lines versus one for ‘maximum’ in Canada.
+- Canadian road signs tend to be **less wordy** compared to their US counterparts. Good examples of this are railroad crossing and yield signs. In the US, these usually have the literal words ‘railroad crossing’ and ‘yield’ written on them, whereas in Canada, these signs are typically** **blank.
+- The English-speaking parts of Canada use **British English** spelling (e.g. centre; colour). In addition, Canada mostly uses the [metric system](https://en.wikipedia.org/wiki/Metric_system). For example, speed is measured in **kilometres **per hour. NOTE: This is useful to distinguish between the US, where American English spelling and (usually) the [imperial system](https://en.wikipedia.org/wiki/Imperial_units) are used. For example, the US measures speed in miles.
+- Canada uses unique **diamond**-shaped T-Intersection signs. NOTE: Canada is the only country in the world where you can find these signs. The US, for example, uses rectangular** **T-Intersection signs.
+- Canadian roads usually have **single yellow **centre lines. However, double middle yellow centre lines are still decently common. NOTE: Double yellow centre lines are more common in the US. This is not a 100% reliable clue, so make sure to use this along with other clues.
+- Canada has a fair amount of **Generation 2 coverage**, especially in rural** **or remote areas. Generation 2 can be recognized by the big circular car blur and the halo-like colour distortion in the sky. NOTE: Generation 2 is very rare in the US. If you are between Canada and the US, and the location is in Generation 2, you are much more likely to be in Canada.
+- **Generation 3** is significantly more common in Canada than in the US. In addition, the side mirrors are blurred out differently: While they generally appear as **two peaks** in Canadian Gen 3 coverage, you will mostly see a single peak in the US.
+- You can sometimes find **communal mailboxes** in Canada. Personal mailboxes are still very common, though. Canada Post has a **red logo**, which sometimes appears on mailboxes. NOTE: These communal mailboxes are very rare in the US. In addition, the US Postal Service has a blue logo.
+- This style of mailbox, resting on top of a post and with a **small flag** on the side, is mostly associated with North America.
+- North America primarily uses **wooden utility poles**. Several European countries also primarily use wooden utility poles. However, a concrete pole in particular is mostly associated with Europe. In addition, the US and Canada use transformers that are **large metallic cylinders**. This will never be seen in European countries.
+- This style of insulator, which is raised slightly on top of the utility pole, can be a good clue for the US and Canada. It is not typically found in Europe. It is especially apparent on simple poles with a single insulator.
+- The United States and Canada will usually have **short license plates**. Europe usually uses a **long license plate** which will also have a blue strip on the side. NOTE: Each province has its own designs. An overview of the specific designs in each province can be seen in step 2.
+- In the US and Canada, especially at large intersections, **long metal bars** with **stop lights** attached to them hang over the street. These bars also commonly have street signs, highway signs, or other signs attached to them.
+- **Thin metal signposts** are common. They will typically either have several small holes or have a [U profile](https://maps.app.goo.gl/oqFAZpsUpMhbDx5P8).
+- **Water towers** in towns across the United States and Canada are typically very tall, and sometimes have the name of the town on them.
+- Both the US and Canada also have Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot. When the car isn’t blurred properly, you will usually see a mirror sticking out on the right side.
+
 ## Spotlight
 
 - These flat, **yellow bollards** can be found on the Trans-Canada highway in New Brunswick.
-- The **Dempster Highway** (road numbers 5 and 8) connects the Klondike Highway (road number 2) in Yukon with the remote town of Inuvik in the Northwest Territories. It is very recognizable: it is an unpaved road with Generation 2 coverage, **dark brown** soil, and a tundra landscape with **short trees**. It is mostly hilly and mountainous, but the section between Fort McPherson and Inuvik is flat. Closer to Inuvik, the weather gets cloudy.
-- The **Top of the World Highway** west of Dawson City in Yukon has overcast Generation 2 coverage and is located mostly high up in the mountains, making it recognizable.
+- The **Dempster Highway** (road numbers 5 and 8) connects the Klondike Highway (road number 2) in Yukon with the remote town of Inuvik in the Northwest Territories. It is very recognizable: it is an unpaved road with Generation 2 and Generation 4 coverage, **dark brown** soil, and a tundra landscape with **short trees**. It is mostly hilly and mountainous, but the section between Fort McPherson and Inuvik is flat.
+- The **Top of the World Highway** west of Dawson City in Yukon has Generation 4 coverage and is located mostly high up in the mountains, making it recognizable.
 - A group of **motorcyclists **can be seen in front of the Google car on this stretch of Highway 1 near Beaver Creek in Yukon.
 - The AB-93 highway through Banff and Jasper National Park features distinct, gradual, and steep mountains with a **sharp **peak on either side of the road. Tall, somewhat thin trees can also be seen.
 - The area near Drumheller, Alberta has distinct canyon-like **treeless **rock formations that comprise the landscape.
 - The **Trans-Labrador Highway** (road numbers 500 and 510) is a recognizable road, covered by Generation 4, mostly during sunny weather conditions. Thin pine** **trees line the side of the road, and it has a remote, cold, and northern feel. On many parts of the road, the sun is low in the sky. In addition, when the car drives past the city of **Happy Valley-Goose Bay**, it is common to see [snow on the ground](https://maps.app.goo.gl/oGGyzG5H1sVvQot78).
 - QC-167 and QC-113 are covered in Gen 3 and identifiable for their **overcast autumn** coverage, often with **snow** on the ground. In addition, a [smudge](https://maps.app.goo.gl/8TUyRYbPxNvXMX2m9) can be seen on this road.
-- The inland roads of the **Gaspé Peninsula** feature densely forested mountainous terrain. It is particularly common to encounter **overcast **coverage in this region.
+- The inland roads of the **Gaspé Peninsula** feature densely forested mountainous terrain. In generation 4 coverage, it is common to see **smallcam**. And in generation 3 coverage, it is common to encounter **overcast **coverage in this region.
 - The **Cape Breton Highlands** in northeastern Nova Scotia have an unusual amount of elevation for Eastern Canadian standards. It is very forested, with a mix of broad-leaf trees and pine trees.
 - **Route 430 **on Newfoundland runs in a roughly south-southwest to north-northeast direction, with the road lines slightly washed out. It is located in a remote and sparsely populated part of the island. On many sections of the road, the coast is visible to your west. To your east, you will usually see low **balsam fir** forests, and occasionally an imposing [wall of mountains](https://www.google.com/maps/@49.81276,-57.8695694,3a,90y,101.84h,97.1t/data=!3m6!1e1!3m4!1sR6Wwvxu7AYQ_tISVDbXjzg!2e0!7i13312!8i6656) in the far distance.
 

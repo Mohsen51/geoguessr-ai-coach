@@ -3,6 +3,25 @@
 Source: [Plonk It](https://www.plonkit.net/czechia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-11-05.
 
+## Regional and province-specific clues
+
+- The first digit of road numbers can be anything between 1-6. Though, roads starting with 6 are scattered across most of the country. There are three exceptions, being roads 7, 8 and 9, which all start in Prague and go to the north and northwest. Roads starting with 1-5 are mostly distributed as the map shows, with some overlap and exceptions mainly due to longer, two-digit roads.
+- Four-digit bike paths follow a geographical pattern, increasing clockwise, starting in Southern Bohemia. They do not show up on Google Maps, and as such remembering the general pattern is necessary to make them useful. Single- and two-digit bike paths are shown on [this map](https://www.vychodni-cechy.info/repository/3f900db2608fb3eecb3ee77ba9ef5f601f1b3/dalkove-cyklotrasy.jpg), however they are far less useful to know. NOTE: Paths starting with A are unique to Prague, regardless how big the number. Some paths spill into neighbouring regions.
+- Czech phone numbers are typically made up of 9 digits, of which the first 1-3 digits are the **area code**. Note that if the first digit is 6 or higher, it does not indicate a specific area. They’re not very common. NOTE: Slovak phone numbers typically begin with a 0.
+- Around 95% of all wine produced in Czechia comes from the **Moravian wine region**.
+- Much of the northern Bohemian landscape can be characterised by a rolling landscape combined with **steep solitary hills**. NOTE: The hills can sometimes have [castles](https://www.google.com/maps/@50.4371068,14.0015438,3a,43.8y,108.34h,98.72t/data=!3m7!1e1!3m5!1sf48uOBx0xRr90Q7aC9y1Ow!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3Df48uOBx0xRr90Q7aC9y1Ow%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D62.330986%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192!5m1!1e4) on the top, which look absolutely awesome.
+- **Timber framed** houses in Czechia are mostly found along the northern parts of the German border.
+- Houses with thick, dark **wooden poles** supporting the upper floors are common in the northernmost parts of the country.
+- Dark wooden houses, with **white stripes** shining through the wood, are common in most of northern Czechia.
+- Town houses in Moravia typically have two distinctive features: - Houses have the long side **parallel** to the road and are often connected in large groups. - Front doors are **abnormally large**, similar in size and shape to barn doors. NOTE: This is also common in northeastern [Austria](https://www.google.com/maps/@48.7559741,16.4949051,3a,72y,332.39h,86.97t/data=!3m6!1e1!3m4!1sME9cWV1NiHnfiGEqqsE0NQ!2e0!7i16384!8i8192!5m1!1e4).
+- A variant of baroque architecture called **Selské Baroko** (folk baroque) can be found in the region surrounding České Budějovice. The style is characterised by highly decorated walls, with the setting being small villages rather than towns and cities.
+- It is more common to see houses with **single pane windows** in the northwestern parts of the country.
+- While possible to find in most of the country, **blue street signs** are more common in the east of the country, with Ostrava being the only major city to mainly use them.
+- If you see a white street sign with **blue text** and a **red border**, the same as is typical for Slovakia, then you should be near the Slovak border.
+- White street signs with **red text** are most commonly found in the eastern parts of the country. They can also be found in the southernmost parts. NOTE: Brno notably uses this design.
+- White street signs with **blue text** are most common in the eastern parts of the country, but can also be seen in the central northern parts.
+- White street signs with **black text** are most commonly found in the southeastern parts of the country. Note that these can look very similar to the ones with blue text.
+
 ## Identifying Czechia
 
 - Bollards in Czechia have **orange double reflectors** on the front and a single white reflector on the back. There are also rarer [blue](https://goo.gl/maps/Hcc6dNhyH4bVS86N6) and [red](https://goo.gl/maps/8C1jWJLNWKQLpDxY8) variants. NOTE: The only other country with the same design is Slovakia.
@@ -40,25 +59,6 @@ Guide updated on plonkit: 2026-11-05.
 - A white Google car is present in Czechia but not Slovakia. NOTE: Other European countries can have a white Google Car.
 - Czech railway crossing signs do **not** have a background. NOTE: [Slovak](https://www.google.se/maps/@48.5221855,17.4540175,3a,15y,74.7h,97.77t/data=!3m6!1e1!3m4!1sD6lspMXwIUgsJJU74xCt6Q!2e0!7i16384!8i8192) railway crossing signs have a white rectangular background.
 - While rare, it is possible to find **Generation 2** in Czechia. NOTE: Slovakia does not have any Generation 2.
-
-## Regional and province-specific clues
-
-- The first digit of road numbers can be anything between 1-6. Though, roads starting with 6 are scattered across most of the country. There are three exceptions, being roads 7, 8 and 9, which all start in Prague and go to the north and northwest. Roads starting with 1-5 are mostly distributed as the map shows, with some overlap and exceptions mainly due to longer, two-digit roads.
-- Four-digit bike paths follow a geographical pattern, increasing clockwise, starting in Southern Bohemia. They do not show up on Google Maps, and as such remembering the general pattern is necessary to make them useful. Single- and two-digit bike paths are shown on [this map](https://www.vychodni-cechy.info/repository/3f900db2608fb3eecb3ee77ba9ef5f601f1b3/dalkove-cyklotrasy.jpg), however they are far less useful to know. NOTE: Paths starting with A are unique to Prague, regardless how big the number. Some paths spill into neighbouring regions.
-- Czech phone numbers are typically made up of 9 digits, of which the first 1-3 digits are the **area code**. Note that if the first digit is 6 or higher, it does not indicate a specific area. They’re not very common. NOTE: Slovak phone numbers typically begin with a 0.
-- Around 95% of all wine produced in Czechia comes from the **Moravian wine region**.
-- Much of the northern Bohemian landscape can be characterised by a rolling landscape combined with **steep solitary hills**. NOTE: The hills can sometimes have [castles](https://www.google.com/maps/@50.4371068,14.0015438,3a,43.8y,108.34h,98.72t/data=!3m7!1e1!3m5!1sf48uOBx0xRr90Q7aC9y1Ow!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3Df48uOBx0xRr90Q7aC9y1Ow%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D62.330986%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192!5m1!1e4) on the top, which look absolutely awesome.
-- **Timber framed** houses in Czechia are mostly found along the northern parts of the German border.
-- Houses with thick, dark **wooden poles** supporting the upper floors are common in the northernmost parts of the country.
-- Dark wooden houses, with **white stripes** shining through the wood, are common in most of northern Czechia.
-- Town houses in Moravia typically have two distinctive features: - Houses have the long side **parallel** to the road and are often connected in large groups. - Front doors are **abnormally large**, similar in size and shape to barn doors. NOTE: This is also common in northeastern [Austria](https://www.google.com/maps/@48.7559741,16.4949051,3a,72y,332.39h,86.97t/data=!3m6!1e1!3m4!1sME9cWV1NiHnfiGEqqsE0NQ!2e0!7i16384!8i8192!5m1!1e4).
-- A variant of baroque architecture called **Selské Baroko** (folk baroque) can be found in the region surrounding České Budějovice. The style is characterised by highly decorated walls, with the setting being small villages rather than towns and cities.
-- It is more common to see houses with **single pane windows** in the northwestern parts of the country.
-- While possible to find in most of the country, **blue street signs** are more common in the east of the country, with Ostrava being the only major city to mainly use them.
-- If you see a white street sign with **blue text** and a **red border**, the same as is typical for Slovakia, then you should be near the Slovak border.
-- White street signs with **red text** are most commonly found in the eastern parts of the country. They can also be found in the southernmost parts. NOTE: Brno notably uses this design.
-- White street signs with **blue text** are most common in the eastern parts of the country, but can also be seen in the central northern parts.
-- White street signs with **black text** are most commonly found in the southeastern parts of the country. Note that these can look very similar to the ones with blue text.
 
 ## Spotlight
 

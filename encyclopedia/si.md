@@ -3,6 +3,14 @@
 Source: [Plonk It](https://www.plonkit.net/slovenia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-10-22.
 
+## Regional clues
+
+- The tallest mountains in the country can be found in the northwestern **alpine** region.
+- **Flat**, or rolling, agricultural fields with **no mountains or tall hills** in view can be seen in the east of the country.
+- Near the coast you get a landscape similar to the rest of the Adriatic coast; **white cliffs** with bushy vegetation, vineyards and Mediterranean architecture.
+- A **wide valley** going east to west, with mountains to the north and south can be found in the southeast.
+- **Italian bilingual signs** can be found in the westernmost region.
+
 ## Identifying Slovenia
 
 - The Slovenian landscape is generally very **hilly and forested**, with occasional agriculture. _For exceptions to this, see the region guessing section._
@@ -21,14 +29,6 @@ Guide updated on plonkit: 2025-10-22.
 - This type of shed, called a [kozolec](https://en.wikipedia.org/wiki/Hayrack), made of thin **wooden beams** with noticeable gaps in between, is very typical for Slovenia.
 - A black generation 4 car can be found in Slovenia. NOTE: A black car can be found in many European countries.
 - A white generation 4 Google car can also rarely be found in Slovenia. NOTE: It can also be found in other European countries.
-
-## Regional clues
-
-- The tallest mountains in the country can be found in the northwestern **alpine** region.
-- **Flat**, or rolling, agricultural fields with **no mountains or tall hills** in view can be seen in the east of the country.
-- Near the coast you get a landscape similar to the rest of the Adriatic coast; **white cliffs** with bushy vegetation, vineyards and Mediterranean architecture.
-- A **wide valley** going east to west, with mountains to the north and south can be found in the southeast.
-- **Italian bilingual signs** can be found in the westernmost region.
 
 ## Spotlight
 

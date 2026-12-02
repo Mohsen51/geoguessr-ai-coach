@@ -3,23 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/israel-west-bank), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-08-06.
 
-## Identifying Israel & the West Bank
-
-- Israeli licence plates are **yellow **with a blue strip on the left. NOTE: While this design is specific for Israel, it is also very common on the West Bank. Jordan and the UAE use white licence plates. Tunisia uses black plates.
-- Most Generation 3 coverage was taken by a **black** Street View car with a **long antenna**. You may also see the black car [without an antenna](https://goo.gl/maps/WnSVs5zTAD2Ek8vu5) and a [silver car](https://www.google.com/maps/@32.8549507,35.0841946,3a,38.6y,212.8h,56.31t/data=!3m6!1e1!3m4!1sumy_ztStyzHowLAKdqEq6g!2e0!7i13312!8i6656?entry=ttu) with a short antenna.
-- You will typically find two languages; **Hebrew**, which is practically only found in Israel and the West Bank, and Arabic, which is particularly common in the West Bank.
-- The landscape ranges from a greener Mediterranean landscape in the north, to a very arid landscape in the south.
-- Architecture tends to consist of bright and warm-coloured stone buildings, often with a blocky appearance. While Mediterranean-style houses with orange tiled roofs are more common than in other Middle Eastern countries, flat roofs are still just as common.
-- Most roads feature **yellow outer lines** with white centre lines.
-- You will very often see striped kerbs: **red and white** and fairly commonly black and white. [Red and yellow](https://goo.gl/maps/x7aWo5BaepqFo2LB9) and [blue and white](https://goo.gl/maps/JhFtRwM7ARjWGsq98) are also rarely found.
-- Both A-type and B-type guardrails are common. NOTE: The only other Middle Eastern country where B-type guardrails are common is Turkey.
-- Chevrons are **white** on **black**.
-- Kilometre markers are white with a **thick border**, which can either be red, green or blue.
-- Rather than having a word meaning ‘stop’ written on them, stop signs have a **hand** painted on them.
-- Utility poles commonly feature these painted **black and white striped** bottoms.
-- Utility poles with a **mesh framework** are very common.
-- You can often find this **yellow warning sign** on poles.
-
 ## Regional clues
 
 - This is a coverage map over Israel and the West Bank. Notably, southern Israel and most of the West Bank has very sparse coverage. _You can click on the image to enlarge it._
@@ -44,6 +27,23 @@ Guide updated on plonkit: 2024-08-06.
 - A significant portion of the coverage in the West Bank has a visible security **follow car**. The most extensive of these is a small **white Suzuki**, which is found in the central and southern regions.
 - Another follow car is a small **dark blue Ford**, which is found in the northwest.
 - This **larger white** Citroën follow car with a **West Bank licence plate** can be found in a region surrounding Jerusalem. It is noticeably found in the cities of Bethlehem and Ramallah. NOTE: The [side](https://goo.gl/maps/CyZBjDakijcXH87L6) of this car features the text “SECURITY” in a bold font. Furthermore, this coverage will always feature a black Street View car with [no antenna](https://goo.gl/maps/qSquP511uzs7bk9o6).
+
+## Identifying Israel & the West Bank
+
+- Israeli licence plates are **yellow **with a blue strip on the left. NOTE: While this design is specific for Israel, it is also very common on the West Bank. Jordan and the UAE use white licence plates. Tunisia uses black plates.
+- Most Generation 3 coverage was taken by a **black** Street View car with a **long antenna**. You may also see the black car [without an antenna](https://goo.gl/maps/WnSVs5zTAD2Ek8vu5) and a [silver car](https://www.google.com/maps/@32.8549507,35.0841946,3a,38.6y,212.8h,56.31t/data=!3m6!1e1!3m4!1sumy_ztStyzHowLAKdqEq6g!2e0!7i13312!8i6656?entry=ttu) with a short antenna.
+- You will typically find two languages; **Hebrew**, which is practically only found in Israel and the West Bank, and Arabic, which is particularly common in the West Bank.
+- The landscape ranges from a greener Mediterranean landscape in the north, to a very arid landscape in the south.
+- Architecture tends to consist of bright and warm-coloured stone buildings, often with a blocky appearance. While Mediterranean-style houses with orange tiled roofs are more common than in other Middle Eastern countries, flat roofs are still just as common.
+- Most roads feature **yellow outer lines** with white centre lines.
+- You will very often see striped kerbs: **red and white** and fairly commonly black and white. [Red and yellow](https://goo.gl/maps/x7aWo5BaepqFo2LB9) and [blue and white](https://goo.gl/maps/JhFtRwM7ARjWGsq98) are also rarely found.
+- Both A-type and B-type guardrails are common. NOTE: The only other Middle Eastern country where B-type guardrails are common is Turkey.
+- Chevrons are **white** on **black**.
+- Kilometre markers are white with a **thick border**, which can either be red, green or blue.
+- Rather than having a word meaning ‘stop’ written on them, stop signs have a **hand** painted on them.
+- Utility poles commonly feature these painted **black and white striped** bottoms.
+- Utility poles with a **mesh framework** are very common.
+- You can often find this **yellow warning sign** on poles.
 
 ## Spotlight
 

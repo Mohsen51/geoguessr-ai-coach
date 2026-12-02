@@ -3,12 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/antarctica), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-02-28.
 
-## Identifying Antarctica
-
-- Most of Antarctica is covered in **snow and ice**.
-- The soil will always be **dark**.
-- **Penguins** can be found on parts of the coverage. NOTE: This is mostly useful to exclude coverage in the Arctics.
-
 ## Regional clues
 
 - Half Moon Island was covered by a **tripod**. It can also be recognized by the numerous other people in red jackets.
@@ -28,3 +22,9 @@ Guide updated on plonkit: 2024-02-28.
 - A **vast, snowy landscape **with spread out hills can be seen south of McMurdo station.
 - The tripod at the **south pole** can be recognized by numerous countries’ flags around the tripod, and a sign with ‘Geographic South Pole’ written on it. This location is often on community-made world maps for a better scoring range.
 - The South Pole Observatory has tripod coverage going around and inside of it.
+
+## Identifying Antarctica
+
+- Most of Antarctica is covered in **snow and ice**.
+- The soil will always be **dark**.
+- **Penguins** can be found on parts of the coverage. NOTE: This is mostly useful to exclude coverage in the Arctics.
