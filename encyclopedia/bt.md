@@ -3,6 +3,13 @@
 Source: [Plonk It](https://www.plonkit.net/bhutan), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-03-02.
 
+## Regional and province-specific clues
+
+- Most of the Bhutanese street view coverage was taken on the main roads and cities.
+- Two **solid white outside lines **are only seen in western Bhutan south and close to the capital **Thimphu**.
+- Flat landscapes like this in Bhutan can only be found in the **south**. NOTE: The coverage in the south is **limited** to the four regions shown on the map.
+- The Phobjikha Valley, south of Nubding, is a wide and relatively flat agricultural valley. It is by far the largest open valley with no major river visible on Street View.
+
 ## Identifying Bhutan
 
 - Licence plates in Bhutan are almost always **red** and can easily be seen on vehicles. NOTE: Within Asia, Bhutan is the only country that uses full red licence plates.
@@ -17,13 +24,6 @@ Guide updated on plonkit: 2026-03-02.
 - These signs are frequently found in the cities of Bhutan and are often coloured **red** or **blue**. NOTE: As seen here, they will typically have the town name you are in written on them.
 - Taxis in Bhutan have **yellow** licence plates and **yellow** roofs.
 - Signposts in Bhutan frequently have black-and-white **stripes**. NOTE: Within Asia, these posts are also found in Sri Lanka, India, Nepal, Malaysia and Bangladesh. Make sure to check other clues before guessing.
-
-## Regional and province-specific clues
-
-- Most of the Bhutanese street view coverage was taken on the main roads and cities.
-- Two **solid white outside lines **are only seen in western Bhutan south and close to the capital **Thimphu**.
-- Flat landscapes like this in Bhutan can only be found in the **south**. NOTE: The coverage in the south is **limited** to the four regions shown on the map.
-- The Phobjikha Valley, south of Nubding, is a wide and relatively flat agricultural valley. It is by far the largest open valley with no major river visible on Street View.
 
 ## Spotlight
 

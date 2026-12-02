@@ -3,14 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/pakistan), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-02-07.
 
-## Identifying Pakistan
-
-- Coverage in Pakistan was mainly taken with a Generation 3** trekker** camera.
-- While many languages are spoken in Pakistan, Urdu is considered the National language and most commonly found on signage. It is written in the [Urdu alphabet](https://en.wikipedia.org/wiki/Urdu_alphabet), which is closely related to the Arabic alphabet and may appear almost indistinguishable, however Urdu often uses softer and curvier fonts. Notably, [English](https://goo.gl/maps/Arq4sy3Xs784b4h18) is also an official language in Pakistan and is fairly common on signage.
-- Pakistan uses **short** licence plates and each region has its unique design. However, as all of the coverage was taken in Punjab, most plates will have the Punjab design, with a **green strip** on the left side. [Fully green plates](https://www.google.com/maps/@31.5699275,74.3126068,2a,15y,346.42h,75.04t/data=!3m6!1e1!3m4!1sFje7OKBVT_esVcdJIZy0BQ!2e0!7i13312!8i6656?entry=ttu) are also fairly common. NOTE: India primarily uses long licence plates.
-- A significant portion of the Pakistani coverage was taken in large, well ordered gardens, often surrounded by stone walls and in combination with old temples or fortresses. This type of garden is typically referred to as a [Mughal garden](https://en.wikipedia.org/wiki/Mughal_garden).
-- Typically brightly coloured, **baggy pants** are very common in Pakistan. NOTE: This is mostly useful to differentiate it from Generation 3 trekkers in [India](https://www.google.com/maps/@28.3597449,75.5836959,3a,47.8y,328.5h,69.24t/data=!3m6!1e1!3m4!1sUQeRSW7849ilaZajHH6AyQ!2e0!7i13312!8i6656?entry=ttu), where pants tend to be tighter.
-
 ## Region-specific clues
 
 - Coverage in Pakistan is extremely limited, only being found in Punjab around major temples and tourist attractions. Due to the number of distinct coverage spots, this section will only focus on the parts that are considered pinpointable.
@@ -33,3 +25,11 @@ Guide updated on plonkit: 2024-02-07.
 - The coverage in Katas, north of Sargodha, can be recognised by the hazy sky combined with the **hilliness**.
 - Patriata, northeast of Islamabad can be recognised by the **hilly forests**, mainly consisting of **tall pine trees**. Interestingly, parts of the coverage were taken from an [aerial lift](https://goo.gl/maps/sa5D6rT9i6EcbGYy8).
 - The coverage in Changa Manga Forest Park can be recognised by the path angle being northeastern, and the narrow channel closely following the path, either on the northern or [southern](https://goo.gl/maps/bAPXGSaAF1SUyPun6) side.
+
+## Identifying Pakistan
+
+- Coverage in Pakistan was mainly taken with a Generation 3** trekker** camera.
+- While many languages are spoken in Pakistan, Urdu is considered the National language and most commonly found on signage. It is written in the [Urdu alphabet](https://en.wikipedia.org/wiki/Urdu_alphabet), which is closely related to the Arabic alphabet and may appear almost indistinguishable, however Urdu often uses softer and curvier fonts. Notably, [English](https://goo.gl/maps/Arq4sy3Xs784b4h18) is also an official language in Pakistan and is fairly common on signage.
+- Pakistan uses **short** licence plates and each region has its unique design. However, as all of the coverage was taken in Punjab, most plates will have the Punjab design, with a **green strip** on the left side. [Fully green plates](https://www.google.com/maps/@31.5699275,74.3126068,2a,15y,346.42h,75.04t/data=!3m6!1e1!3m4!1sFje7OKBVT_esVcdJIZy0BQ!2e0!7i13312!8i6656?entry=ttu) are also fairly common. NOTE: India primarily uses long licence plates.
+- A significant portion of the Pakistani coverage was taken in large, well ordered gardens, often surrounded by stone walls and in combination with old temples or fortresses. This type of garden is typically referred to as a [Mughal garden](https://en.wikipedia.org/wiki/Mughal_garden).
+- Typically brightly coloured, **baggy pants** are very common in Pakistan. NOTE: This is mostly useful to differentiate it from Generation 3 trekkers in [India](https://www.google.com/maps/@28.3597449,75.5836959,3a,47.8y,328.5h,69.24t/data=!3m6!1e1!3m4!1sUQeRSW7849ilaZajHH6AyQ!2e0!7i13312!8i6656?entry=ttu), where pants tend to be tighter.

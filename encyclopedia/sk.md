@@ -1,7 +1,19 @@
 # Slovakia (sk)
 
 Source: [Plonk It](https://www.plonkit.net/slovakia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-07-21.
+Guide updated on plonkit: 2026-11-30.
+
+## Regional and province-specific clues
+
+- Slovak phone numbers typically consist of 10 digits, of which the first 2-3 digits are the **area code**. NOTE: Czech phone numbers generally do not begin with a 0.
+- Apart from the major highways, for which the numbers do not follow any clear pattern, there are **two types **of numbered roads in Slovakia: 3-digit and 4-digit roads. While many 3-digit roads do not follow any pattern, the ones between 500-560 are generally ordered from west to east. Similarly, the 4-digit road numbers also increase to the east. _You can click on the image to enlarge it._
+- The tallest mountains in Slovakia are found in the **central **and **northern **parts of the country, while the flattest areas are found mainly in the southwest and in the southeast.
+- The western lowlands in Slovakia are characterised by **completely flat** agricultural fields, which are rare to find anywhere else in the country. NOTE: While there are some generally flat areas in Czechia, it is rare to see complete flatness which reaches beyond the horizon.
+- The eastern lowlands can typically be recognized by wide, flat fields, surrounded by hills or mountains in the far distance.
+- Several areas in southern Slovakia have a **Hungarian majority**, with bilingual street and information signs.
+- Concrete poles in Nitra and Trnava regions commonly have** yellow circles** painted on them, usually containing a number. They are also occasionally found in adjacent regions. NOTE: This is only the case with circles, other shapes are found [elsewhere](https://goo.gl/maps/QyZSJSBRyQfXziUD6) in the country.
+- **Yellow** lamp posts with a **blue base** are mainly found in the east, with a notable exception being the city of Zvolen. NOTE: This rule only applies to lamps with this exact colour arrangement. Other infrastructure with similar colour schemes can be found all over the country.
+- Two wide valleys surrounded by tall, often sharp mountains can be found in the northern parts of the country. Due to the directions of the valleys, figuring out the direction to the closest mountain is typically enough to differentiate the two. NOTE: The light red area has tall, sharp mountains to the northwest, and much lower hills and mountains to the southeast.
 
 ## Identifying Slovakia
 
@@ -43,18 +55,6 @@ Guide updated on plonkit: 2026-07-21.
 - Slovakia recently changed its standard bollard to a design very similar to the one found in [Hungary](https://www.google.se/maps/@47.1765642,18.80994,3a,19.3y,185.88h,68.68t/data=!3m7!1e1!3m5!1scybzctaIto3MgG1bEOvhmw!2e0!5s20220901T000000!7i16384!8i8192!5m1!1e4?entry=ttu): a standard European wedge-shaped bollard with a **red front reflector**. Note that for the time being, this bollard is still very rare.
 - It is somewhat more common to see **wooden poles**, and in turn, white concrete supports in Slovakia rather than in Czechia. Note that because there are many variables, it may sometimes be inconsistent. Therefore, this information should preferably be used to help decide between a difficult fifty-fifty.
 
-## Regional and province-specific clues
-
-- Slovak phone numbers typically consist of 10 digits, of which the first 2-3 digits are the **area code**. NOTE: Czech phone numbers generally do not begin with a 0.
-- Apart from the major highways, for which the numbers do not follow any clear pattern, there are **two types **of numbered roads in Slovakia: 3-digit and 4-digit roads. While many 3-digit roads do not follow any pattern, the ones between 500-560 are generally ordered from west to east. Similarly, the 4-digit road numbers also increase to the east. _You can click on the image to enlarge it._
-- The tallest mountains in Slovakia are found in the **central **and **northern **parts of the country, while the flattest areas are found mainly in the southwest and in the southeast.
-- The western lowlands in Slovakia are characterised by **completely flat** agricultural fields, which are rare to find anywhere else in the country. NOTE: While there are some generally flat areas in Czechia, it is rare to see complete flatness which reaches beyond the horizon.
-- The eastern lowlands can typically be recognized by wide, flat fields, surrounded by hills or mountains in the far distance.
-- Several areas in southern Slovakia have a **Hungarian majority**, with bilingual street and information signs.
-- Concrete poles in Nitra and Trnava regions commonly have** yellow circles** painted on them, usually containing a number. They are also occasionally found in adjacent regions. NOTE: This is only the case with circles, other shapes are found [elsewhere](https://goo.gl/maps/QyZSJSBRyQfXziUD6) in the country.
-- **Yellow** lamp posts with a **blue base** are mainly found in the east, with a notable exception being the city of Zvolen. NOTE: This rule only applies to lamps with this exact colour arrangement. Other infrastructure with similar colour schemes can be found all over the country.
-- Two wide valleys surrounded by tall, often sharp mountains can be found in the northern parts of the country. Due to the directions of the valleys, figuring out the direction to the closest mountain is typically enough to differentiate the two. NOTE: The light red area has tall, sharp mountains to the northwest, and much lower hills and mountains to the southeast.
-
 ## Spotlight
 
 - **Pine forests** are common in the westernmost part of the country.
@@ -64,6 +64,10 @@ Guide updated on plonkit: 2026-07-21.
 - Trolleybuses in Žilina use a **green-yellow-white** colour scheme. The trolley supporting electricity poles, often doubling as [lamps](https://maps.app.goo.gl/nfWAtqUmKhWctMb56), are painted with matching yellow and green colours.
 - Skalica, in the northwestern corner of the country, has **red street signs**, similar to the ones commonly found in Czechia. However, the somewhat stylized font distinguishes it from the Czech signs.
 - Čičmany, in the westernmost parts of the Žilina Region, is easily recognized by the dark brown wooden houses, whose walls are filled with art consisting of **white lines**.
+
+## Maps and resources
+
+['In addition, here are some resources to help you practise Slovenia:', '- **Plonk It Slovakia **([map link](https://www.geoguessr.com/maps/6af8cebda265be99f493aa2e)) - This map contains locations for practising each meta in the Plonk It Slovenia guide from step 2 to 3.']
 
 ## Community documents
 

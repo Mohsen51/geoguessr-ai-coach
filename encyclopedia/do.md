@@ -3,14 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/dominican-republic), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-25.
 
-## Identifying the Dominican Republic
-
-- This unique car was used for all street view coverage in the Dominican Republic. It can be recognized by the two metal bars, the **thick black stripes** on them, as well as the white hood visible at the front. NOTE: These stripes can also be found on one of the Mongolian cars, but the landscape should allow you to tell them apart. Within the Americas, you will also see metal bars in Guatemala and Curaçao. However, they will not have thick black stripes.
-- Most electricity poles are **square and concrete**, with a reverse “L” shape at the top. Less commonly, round or octagonal poles are used. NOTE: Within the Americas, only the Dominican Republic, Puerto Rico and Uruguay use square poles.
-- DR licence plates are somewhat reminiscent of New Jersey plates, being pale **yellow **at the top and **white **at the bottom. NOTE: The Dominican Republic is the only part of Latin America, apart from Puerto Rico and Panama, where front plates are not required.
-- Roads in the Dominican Republic are often made of this **smooth** **asphalt**, which has a noticeably darker colour than in other countries.
-- Despite being located in Central America, stop signs in DR contain the South American “PARE”. Moreover, many signs are attached to **yellow signposts**. NOTE: ‘PARE’ is also used in all of South America as well as Puerto Rico.
-
 ## Regional and province-specific clues
 
 - Street View coverage in the Dominican Republic is **very limited**. Only the capital Santo Domingo and the Northern city of Santiago de los Caballeros are covered.
@@ -20,6 +12,14 @@ Guide updated on plonkit: 2026-10-25.
 - Street name signs in Santo Domingo often contain the letters **“ADN”**, a reference to the Distrito Nacional, which the city is located in.
 - These **black-and-purple **pole markings are only found on poles in the Santo Domingo area.
 - This type of landscape is found on the outskirts of Santo Domingo. It is characterised by narrow dirt tracks, whitish dirt, **dried green shrubbery** and debris next to the road.
+
+## Identifying the Dominican Republic
+
+- This unique car was used for all street view coverage in the Dominican Republic. It can be recognized by the two metal bars, the **thick black stripes** on them, as well as the white hood visible at the front. NOTE: These stripes can also be found on one of the Mongolian cars, but the landscape should allow you to tell them apart. Within the Americas, you will also see metal bars in Guatemala and Curaçao. However, they will not have thick black stripes.
+- Most electricity poles are **square and concrete**, with a reverse “L” shape at the top. Less commonly, round or octagonal poles are used. NOTE: Within the Americas, only the Dominican Republic, Puerto Rico and Uruguay use square poles.
+- DR licence plates are somewhat reminiscent of New Jersey plates, being pale **yellow **at the top and **white **at the bottom. NOTE: The Dominican Republic is the only part of Latin America, apart from Puerto Rico and Panama, where front plates are not required.
+- Roads in the Dominican Republic are often made of this **smooth** **asphalt**, which has a noticeably darker colour than in other countries.
+- Despite being located in Central America, stop signs in DR contain the South American “PARE”. Moreover, many signs are attached to **yellow signposts**. NOTE: ‘PARE’ is also used in all of South America as well as Puerto Rico.
 
 ## Spotlight
 

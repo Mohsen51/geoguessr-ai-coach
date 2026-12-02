@@ -3,6 +3,11 @@
 Source: [Plonk It](https://www.plonkit.net/northern-mariana-islands), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2023-10-15.
 
+## Regional clues
+
+- The only island with car coverage is the main island of **Saipan**. The islands north of that have no coverage. Tinian and Sinapalu south of Saipan only have **tripod** coverage.
+- **Dense commercial areas** can be found on the southern half of the west coast.
+
 ## Identifying Northern Mariana Islands
 
 - The Northern Mariana Islands is a United States overseas territory. As such, it is counted as **the US** for country streaks purposes.
@@ -13,11 +18,6 @@ Guide updated on plonkit: 2023-10-15.
 - Royal Poinciana, Flamboyant Tree or Flame Tree ([Delonix Regia](https://en.wikipedia.org/wiki/Delonix_regia)) is the official tree of the Northern Mariana Islands and very common to see in the territory. Its **wide crown** with **bright red flowers** is easy to recognize. NOTE: This tree is not common in Guam.
 - Both Northern Mariana Islands and Guam often have a very **large number **of** road reflectors**.
 - **East Asian languages** such as Japanese, Chinese, Korean, and even Russian are common to see in the Northern Mariana Islands. NOTE: This is also the case in Guam.
-
-## Regional clues
-
-- The only island with car coverage is the main island of **Saipan**. The islands north of that have no coverage. Tinian and Sinapalu south of Saipan only have **tripod** coverage.
-- **Dense commercial areas** can be found on the southern half of the west coast.
 
 ## Spotlight
 

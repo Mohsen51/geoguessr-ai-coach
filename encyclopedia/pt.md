@@ -3,6 +3,19 @@
 Source: [Plonk It](https://www.plonkit.net/portugal), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-06-20.
 
+## Region-specific clues
+
+- The first three digits of Portuguese landlines make up the **area codes**, which are distributed as seen on the map. Phone codes not starting with a 2 are not regional, and codes starting with 29 will either be the Azores or Madeira. For a complete list of the third digits, see [this page](https://en.wikipedia.org/wiki/Telephone_numbers_in_Portugal#Prefix_list).
+- In the Faro district in the south of Portugal you will very commonly come across decorative chimneys, which will either be round or square shaped with small spire-shaped tops. The round chimneys are a particularly strong clue.
+- Houses in northern Portugal are often made of **square concrete blocks**, which are commonly put together with white mortar. NOTE: Very similar architecture, but typically without the white mortar, is commonly found over the border in [Galicia](https://maps.app.goo.gl/kp1QuJLF1w3t65b59).
+- Open fields sparsely populated with **holm oaks** ([Quercus ilex](https://en.wikipedia.org/wiki/Quercus_ilex)) and **cork oaks** ([Quercus suber](https://en.wikipedia.org/wiki/Quercus_suber)) are very common in the southeast. These species of oaks tend to be on the smaller side, and have a Mediterranean look. While these fields will look quite dry during summer and fall, they will look [much lusher](https://maps.app.goo.gl/N1VwqNrQLgsqpAnm8) during spring.
+- **Olive plantations** are generally more common in the eastern half of the country, particularly in the far northeast and slight southeast. NOTE: The easiest way to tell apart the olive plantations from the oak fields from the last tip is to look at the pattern in which they’re planted. Olive plantations are typically planted in dense rows, while the oaks are planted more sparsely and not in an obvious pattern.
+- Dense **eucalyptus forests** are mostly found in the northwest.
+- Forests, or plantations of** Maritime pines **([Pinus Pinaster](https://en.wikipedia.org/wiki/Pinus_pinaster)) are very common in the northern half of Portugal. You can recognize the tree by its grey bark with red undertones, and fluffy branches that point upwards. Older trees often don’t have any branches in the bottom half of the tree. NOTE: Plantations of this pine are also common in northern Spain, particularly Galicia.
+- In the [Douro wine region](https://en.wikipedia.org/wiki/Douro_DOC), straight east of Porto, you will commonly find **steep terraced vineyards**.
+- **Citrus plantations** are mostly found along the south coast.
+- The islands of Madeira and the Azores are found southwest and west of mainland Portugal respectively. For country streak purposes they are both counted as Portugal. Plonk It has more in-depth guides to Madeira [here](https://www.plonkit.net/madeira) and a guide to the Azores [here](https://www.plonkit.net/azores).
+
 ## Identifying Portugal
 
 - Portuguese plates are long and white, with a blue strip on the left. Most plates have a **yellow strip** on the right, which is unique to Portugal. The yellow strip was discontinued in 2020, so in Generation 4 coverage you may sometimes see plates with just the blue strip.
@@ -26,19 +39,6 @@ Guide updated on plonkit: 2026-06-20.
 - You’ll commonly see **blue or yellow lines** painted around windows and doors, as well as around the edges of walls.
 - Houses made of **decorative mosaic tiles** are somewhat common in Portugal.
 - Portugal has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot.
-
-## Region-specific clues
-
-- The first three digits of Portuguese landlines make up the **area codes**, which are distributed as seen on the map. Phone codes not starting with a 2 are not regional, and codes starting with 29 will either be the Azores or Madeira. For a complete list of the third digits, see [this page](https://en.wikipedia.org/wiki/Telephone_numbers_in_Portugal#Prefix_list).
-- In the Faro district in the south of Portugal you will very commonly come across decorative chimneys, which will either be round or square shaped with small spire-shaped tops. The round chimneys are a particularly strong clue.
-- Houses in northern Portugal are often made of **square concrete blocks**, which are commonly put together with white mortar. NOTE: Very similar architecture, but typically without the white mortar, is commonly found over the border in [Galicia](https://maps.app.goo.gl/kp1QuJLF1w3t65b59).
-- Open fields sparsely populated with **holm oaks** ([Quercus ilex](https://en.wikipedia.org/wiki/Quercus_ilex)) and **cork oaks** ([Quercus suber](https://en.wikipedia.org/wiki/Quercus_suber)) are very common in the southeast. These species of oaks tend to be on the smaller side, and have a Mediterranean look. While these fields will look quite dry during summer and fall, they will look [much lusher](https://maps.app.goo.gl/N1VwqNrQLgsqpAnm8) during spring.
-- **Olive plantations** are generally more common in the eastern half of the country, particularly in the far northeast and slight southeast. NOTE: The easiest way to tell apart the olive plantations from the oak fields from the last tip is to look at the pattern in which they’re planted. Olive plantations are typically planted in dense rows, while the oaks are planted more sparsely and not in an obvious pattern.
-- Dense **eucalyptus forests** are mostly found in the northwest.
-- Forests, or plantations of** Maritime pines **([Pinus Pinaster](https://en.wikipedia.org/wiki/Pinus_pinaster)) are very common in the northern half of Portugal. You can recognize the tree by its grey bark with red undertones, and fluffy branches that point upwards. Older trees often don’t have any branches in the bottom half of the tree. NOTE: Plantations of this pine are also common in northern Spain, particularly Galicia.
-- In the [Douro wine region](https://en.wikipedia.org/wiki/Douro_DOC), straight east of Porto, you will commonly find **steep terraced vineyards**.
-- **Citrus plantations** are mostly found along the south coast.
-- The islands of Madeira and the Azores are found southwest and west of mainland Portugal respectively. For country streak purposes they are both counted as Portugal. Plonk It has more in-depth guides to Madeira [here](https://www.plonkit.net/madeira) and a guide to the Azores [here](https://www.plonkit.net/azores).
 
 ## Spotlight
 

@@ -3,17 +3,17 @@
 Source: [Plonk It](https://www.plonkit.net/cocos-islands), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2023-11-01.
 
-## Identifying Cocos (Keeling) Islands
-
-- The Cocos (Keeling) Islands consist of two coral atolls. It is an Australian territory, so for country streaks purposes, it is counted as Australia.
-- The general landscape consists of **bright white sand**, **many palms** and mowed grass. Cocos Islands is significantly less forested or hilly compared to Christmas Island.
-
 ## Regional clues
 
 - This unique car with a **snorkel** at the front right and the edges of the bed visible is found on West Island.
 - This white car with the **rear edges visible** is found in Bantam. NOTE: The car may be fully blurred. Make sure to look out for other clues before guessing.
 - Bantam Village can be recognized by the **cross-hatched** brick pavement.
 - The Cocos Islands runway can be recognized by it being the widest paved road on the island, with mowed grass on both sides of the runway and this [follow car](https://goo.gl/maps/evWNsAeXZ9ScSxqW9).
+
+## Identifying Cocos (Keeling) Islands
+
+- The Cocos (Keeling) Islands consist of two coral atolls. It is an Australian territory, so for country streaks purposes, it is counted as Australia.
+- The general landscape consists of **bright white sand**, **many palms** and mowed grass. Cocos Islands is significantly less forested or hilly compared to Christmas Island.
 
 ## Spotlight
 

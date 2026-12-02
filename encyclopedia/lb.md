@@ -3,6 +3,14 @@
 Source: [Plonk It](https://www.plonkit.net/lebanon), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-05-27.
 
+## Region-specific clues
+
+- Most of the coverage is concentrated near the west coast, north of Beirut.
+- The region around Zahle has flat agricultural fields, with mountains visible to the northwest.
+- Coverage where **snow **is visible on mountain tops, or on the ground, is found in the northeastern mountains, east of Tripoli.
+- Northern Lebanon is **very flat** and **agricultural**. You might see the mountains to the southeast.
+- A visible black car can be found in and around Zahle.
+
 ## Identifying Lebanon
 
 - Standard Lebanese licence plates are either long with a blue strip on the left, similar to most licence plates in Europe, or **short** with a similar blue strip. Licence plates on taxis are notably **deep red**. You may also find licence plates with [other colours](https://goo.gl/maps/oQN6Fvb8y2GSypoC6).
@@ -12,14 +20,6 @@ Guide updated on plonkit: 2024-05-27.
 - Lebanon has a **Mediterranean landscape**, with a lot of hills and rocky cliffs.
 - Lebanon uses a variety of **metallic mesh poles**, which are sometimes **painted bright yellow**. Generic-looking wooden poles are common too.
 - While several types of architecture can be found on the Lebanese coverage, it is worth mentioning that many buildings are made of **sandstone bricks**. NOTE: These bricks often look very similar to [Jerusalem stone](https://www.google.com/maps/@31.8956347,35.198306,3a,75y,245.85h,124.16t/data=!3m6!1e1!3m4!1s21rJNnw9rW4MmPpgX4NHNw!2e0!7i13312!8i6656?entry=ttu), commonly found in Israel and the West Bank.
-
-## Region-specific clues
-
-- Most of the coverage is concentrated near the west coast, north of Beirut.
-- The region around Zahle has flat agricultural fields, with mountains visible to the northwest.
-- Coverage where **snow **is visible on mountain tops, or on the ground, is found in the northeastern mountains, east of Tripoli.
-- Northern Lebanon is **very flat** and **agricultural**. You might see the mountains to the southeast.
-- A visible black car can be found in and around Zahle.
 
 ## Gen 3 Trekkers
 

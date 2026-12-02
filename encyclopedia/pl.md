@@ -3,6 +3,21 @@
 Source: [Plonk It](https://www.plonkit.net/poland), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-15.
 
+## Regional and voivodeship-specific clues
+
+- **Regional** **roads** have 3-digit road numbers. These numbers often appear in yellow boxes on direction signs. The first digit is usually region-specific, as there is a high level of geographic clustering of these road numbers. There is some overlap between numbers near the margins of the regions. Some exceptions also exist. NOTE: This tip only applies to 3-digit roads. Bigger roads with 2-digit road numbers mostly do not adhere to this geographic pattern.
+- Polish landline phone numbers have 9 digits. The first 2 digits are the **area code**. These area codes are distributed in a sensible manner across the country. Even just learning the first digit of the area codes can greatly narrow down the region. You can click on the infographic to enlarge it. NOTE: Mobile numbers also have 9 digits, but luckily there is no overlap between the first two digits of mobile numbers and landlines.
+- When it comes to Polish place names, the **-owo** ending is mostly limited to the northern half of the country, and the **-ów** ending mostly to the southern half. You may also encounter -ino or -yno, mainly in the northwest, and -ew near the centre of the country. NOTE: A good way to remember this is that Kraków is in the south of Poland, and most other towns ending in -ów are too.
+- While rare, bilingual signs can be found in the highlighted regions. - **Kashubian**, found in the north, is another West Slavic Language, featuring a lot of umlauts and accents. _Wszëtczi lëdze rodzą sã wòlny ë równy w swòji czëstnoce ë swòjich prawach. Mają òni dostóne rozëm ë sëmienié ë nôlégô jima pòstãpòwac wobec drëdzich w dëchù bracënotë._ - **German** is mostly found in the Opole Voivodeship. - **Lithuanian **can be found around Puńsk, near the Lithuanian border. - **Belarusian** is found near the Belarusian border. - **Lemko, **another Cyrillic language, can be found in the southeast.
+- Even though most of Poland is flat, the southern border area is **very hilly**. Some parts even have mountains. NOTE: Some other areas in Poland are somewhat hilly, but the south has by far the most amount of significant elevation.
+- Traditional **wooden houses** are commonly found in the east, mainly in Podlaskie Voivodeship.
+- **Orchards** are mostly concentrated around the towns of Grójec and Sandomierz in southeastern Poland.
+- Electricity poles with **yellow markings** are predominantly found in western and southern Poland. _For more detailed information on Polish utility poles, including the markings and lamps discussed here, see this [document](https://docs.google.com/document/d/1oJxYV55KJpYkST2ZmxXHc9GaNUiOmvyzfXQg_msfvSk/)._
+- **Black pole markings** are most commonly seen in the southeast of the country, as well as some areas in the north.
+- Markings with a **white background** are most commonly found in Podlaskie voivodeship, and can occasionally be seen in Łódź voivodeship and elsewhere.
+- Street lamps mounted **on top** of the pole become more common towards the northeast of the country, with some pockets in the far south.
+- In contrast, lamps attached to the **side** of the pole are rarely found in the northeast.
+
 ## Identifying Poland
 
 - Poland has long **white** plates with the standard European **blue strip** on the left. NOTE: Newer electric vehicles have green plates.
@@ -24,21 +39,6 @@ Guide updated on plonkit: 2026-08-15.
 - Poland is one of the most Catholic countries in Europe. You can often find **Christian shrines** on the side of roads. Blue-white and yellow-white [Polish Catholic flags](https://commons.wikimedia.org/wiki/Category:Catholic_flags_of_Poland) also sometimes appear.
 - A black generation 4 Google car can rarely be found in Poland. NOTE: It can also be found in many other European countries.
 - A white generation 4 Google car can also rarely be found in Poland. NOTE: It can also be found in other European countries.
-
-## Regional and voivodeship-specific clues
-
-- **Regional** **roads** have 3-digit road numbers. These numbers often appear in yellow boxes on direction signs. The first digit is usually region-specific, as there is a high level of geographic clustering of these road numbers. There is some overlap between numbers near the margins of the regions. Some exceptions also exist. NOTE: This tip only applies to 3-digit roads. Bigger roads with 2-digit road numbers mostly do not adhere to this geographic pattern.
-- Polish landline phone numbers have 9 digits. The first 2 digits are the **area code**. These area codes are distributed in a sensible manner across the country. Even just learning the first digit of the area codes can greatly narrow down the region. You can click on the infographic to enlarge it. NOTE: Mobile numbers also have 9 digits, but luckily there is no overlap between the first two digits of mobile numbers and landlines.
-- When it comes to Polish place names, the **-owo** ending is mostly limited to the northern half of the country, and the **-ów** ending mostly to the southern half. You may also encounter -ino or -yno, mainly in the northwest, and -ew near the centre of the country. NOTE: A good way to remember this is that Kraków is in the south of Poland, and most other towns ending in -ów are too.
-- While rare, bilingual signs can be found in the highlighted regions. - **Kashubian**, found in the north, is another West Slavic Language, featuring a lot of umlauts and accents. _Wszëtczi lëdze rodzą sã wòlny ë równy w swòji czëstnoce ë swòjich prawach. Mają òni dostóne rozëm ë sëmienié ë nôlégô jima pòstãpòwac wobec drëdzich w dëchù bracënotë._ - **German** is mostly found in the Opole Voivodeship. - **Lithuanian **can be found around Puńsk, near the Lithuanian border. - **Belarusian** is found near the Belarusian border. - **Lemko, **another Cyrillic language, can be found in the southeast.
-- Even though most of Poland is flat, the southern border area is **very hilly**. Some parts even have mountains. NOTE: Some other areas in Poland are somewhat hilly, but the south has by far the most amount of significant elevation.
-- Traditional **wooden houses** are commonly found in the east, mainly in Podlaskie Voivodeship.
-- **Orchards** are mostly concentrated around the towns of Grójec and Sandomierz in southeastern Poland.
-- Electricity poles with **yellow markings** are predominantly found in western and southern Poland. _For more detailed information on Polish utility poles, including the markings and lamps discussed here, see this [document](https://docs.google.com/document/d/1oJxYV55KJpYkST2ZmxXHc9GaNUiOmvyzfXQg_msfvSk/)._
-- **Black pole markings** are most commonly seen in the southeast of the country, as well as some areas in the north.
-- Markings with a **white background** are most commonly found in Podlaskie voivodeship, and can occasionally be seen in Łódź voivodeship and elsewhere.
-- Street lamps mounted **on top** of the pole become more common towards the northeast of the country, with some pockets in the far south.
-- In contrast, lamps attached to the **side** of the pole are rarely found in the northeast.
 
 ## Spotlight
 

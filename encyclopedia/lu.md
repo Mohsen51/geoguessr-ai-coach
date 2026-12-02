@@ -3,6 +3,12 @@
 Source: [Plonk It](https://www.plonkit.net/luxembourg), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-12-27.
 
+## Regional and canton-specific clues
+
+- **Local road numbers** have three digits. They are geographically clustered by first digit. The first digits range from 1-3. - 1xx is found in the southern half. - 2xx is found in and around the capital. - 3xx is found in the northern half.
+- The north of the country is **hillier **and has an overall higher elevation than the south.
+- **Vineyards** are primarily found in the southeast of the country.
+
 ## Identifying Luxembourg
 
 - Luxembourg uses **long** **yellow** plates with a blue strip on the left. Since Luxembourg is a small country, foreign cars with [white plates](https://goo.gl/maps/5frYTtwZD81cVohD9) are somewhat common. NOTE: There are only a few other European countries that use yellow plates for private vehicles: - The Netherlands has yellow plates front and rear. - The UK has yellow rear plates. - Some pre-2009 French cars have yellow rear plates.
@@ -22,12 +28,6 @@ Guide updated on plonkit: 2025-12-27.
 - **Bus stop signs** are blue and always have this exact design. The bus has six windows. NOTE: Bus stop signs in Belgium and the Netherlands have significantly different designs. For example, the Belgian bus stop sign always has a [yellow signpost](https://goo.gl/maps/HRqx4mPFRvtkV2u2A).
 - Almost all of Luxembourg’s landscape consists of green **rolling hills**, with a patchwork of agriculture and forests. NOTE: If you see a yellow licence plate, and you are not sure what country it belongs to, landscape is often a good clue: almost all of the Netherlands is completely flat.
 - Houses tend to have **dark slate roofs**. Walls and windows tend to be plain and undecorated. Walls are usually painted white, grey, or pastel colours. NOTE: Such architecture can also be found in the surrounding regions in Belgium and France, but is especially prominent in Luxembourg.
-
-## Regional and canton-specific clues
-
-- **Local road numbers** have three digits. They are geographically clustered by first digit. The first digits range from 1-3. - 1xx is found in the southern half. - 2xx is found in and around the capital. - 3xx is found in the northern half.
-- The north of the country is **hillier **and has an overall higher elevation than the south.
-- **Vineyards** are primarily found in the southeast of the country.
 
 ## Spotlight
 

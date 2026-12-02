@@ -3,19 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/senegal), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-24.
 
-## Identifying Senegal
-
-- Senegal is the only African country to use fully **blue** licence plates. A newer version exists in Generation 4 which looks like the standard **European** licence plate which is white with a blue strip on the left.
-- A **silver** or **white** truck cab is visible in the Generation 4 coverage. Several variants of each exist, most of which are region or road specific. The most useful and recognizable ones will be shown in the spotlight section. For a complete overview, see [this document](https://docs.google.com/spreadsheets/d/1JdyJNoOkksLAdGnJ_scA17K1pHV3THHERY-Y05B6rKI/edit#gid=0) by Lupus. In the area around Dakar and Thies you can also find a [black](https://maps.app.goo.gl/M993iFkmA7pFDR2k7) pick up truck. NOTE: The car may sometimes be fully blurred. Make sure to look at the landscape or other clues in the absence of car meta.
-- A Google Car with a visible **roof rack** and the right side mirror is seen in Generation 3 coverage. **Rifts** can also be seen in the sky. NOTE: This specific Google Car with the right side mirror visible is unique to Senegal. Roof racks and rifts however can be seen in various other countries.
-- Senegal drives on the **right**. NOTE: This is mostly useful to distinguish it from Kenya, which drives on the left. The other countries with coverage in Africa that drive on the right are Ghana, Nigeria, Rwanda and Tunisia.
-- Being a former French colony, Senegal uses French infrastructure such as **bollards**, **poles**, **signs** and **road** **lines**.
-- The official and most common language seen in Senegal is French. NOTE: The other sub-Saharan countries with street view coverage use English (Rwanda being a minor exception to this – however landscape should be sufficient to always tell the difference).
-- The road number and the distance to the nearest towns can be seen on these white **kilometre markers** with a red top. NOTE: The town that is the furthest distance away is usually the largest.
-- Most town entry signs in Senegal are white and feature a **thick pink** outline. The town is also written in a bold, black font.
-- These simple **black lamps** with a **solar panel** at the top are commonly seen in Senegal.
-- **Yellow-orange** taxis with **black fenders** can commonly be seen in Senegal.
-
 ## Regional clues
 
 - This is a **coverage map** of Senegal. Most of the coverage is west of Touba, with very few roads apart from main roads covered in the east. _You can click on the image to enlarge it. Alternatively, you can look at the coverage in more detail [on this site](https://sv-map.netlify.app#base=roadmap&cov=official&zoom=8&center=14.549025564638553%2C-14.287719726562502)._
@@ -28,6 +15,19 @@ Guide updated on plonkit: 2026-10-24.
 - **Irrigated rice fields** can sometimes be seen in the region between St Louis and Richard Toll.
 - The silver Generation 4 car with a **long antenna** at the front left can be seen on many roads, but none past the eastern border of Diourbel Region. NOTE: The antenna is visible even if the car is [blurred](https://goo.gl/maps/kPSPK8pH463oWffJ7).
 - The regular Generation 4 **white car** is most commonly found south of The Gambia, but can also be found on the northeastern coast and a small region between Kaolack and Saly.
+
+## Identifying Senegal
+
+- Senegal is the only African country to use fully **blue** licence plates. A newer version exists in Generation 4 which looks like the standard **European** licence plate which is white with a blue strip on the left.
+- A **silver** or **white** truck cab is visible in the Generation 4 coverage. Several variants of each exist, most of which are region or road specific. The most useful and recognizable ones will be shown in the spotlight section. For a complete overview, see [this document](https://docs.google.com/spreadsheets/d/1JdyJNoOkksLAdGnJ_scA17K1pHV3THHERY-Y05B6rKI/edit#gid=0) by Lupus. In the area around Dakar and Thies you can also find a [black](https://maps.app.goo.gl/M993iFkmA7pFDR2k7) pick up truck. NOTE: The car may sometimes be fully blurred. Make sure to look at the landscape or other clues in the absence of car meta.
+- A Google Car with a visible **roof rack** and the right side mirror is seen in Generation 3 coverage. **Rifts** can also be seen in the sky. NOTE: This specific Google Car with the right side mirror visible is unique to Senegal. Roof racks and rifts however can be seen in various other countries.
+- Senegal drives on the **right**. NOTE: This is mostly useful to distinguish it from Kenya, which drives on the left. The other countries with coverage in Africa that drive on the right are Ghana, Nigeria, Rwanda and Tunisia.
+- Being a former French colony, Senegal uses French infrastructure such as **bollards**, **poles**, **signs** and **road** **lines**.
+- The official and most common language seen in Senegal is French. NOTE: The other sub-Saharan countries with street view coverage use English (Rwanda being a minor exception to this – however landscape should be sufficient to always tell the difference).
+- The road number and the distance to the nearest towns can be seen on these white **kilometre markers** with a red top. NOTE: The town that is the furthest distance away is usually the largest.
+- Most town entry signs in Senegal are white and feature a **thick pink** outline. The town is also written in a bold, black font.
+- These simple **black lamps** with a **solar panel** at the top are commonly seen in Senegal.
+- **Yellow-orange** taxis with **black fenders** can commonly be seen in Senegal.
 
 ## Spotlight
 

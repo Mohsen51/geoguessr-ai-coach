@@ -3,6 +3,20 @@
 Source: [Plonk It](https://www.plonkit.net/tunisia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-09.
 
+## Regional and governorate-specific clues
+
+- Coverage is mostly limited to the **east coast**, between Bizerte in the north and Medinine in the south. Most coverage is in bigger towns and on main roads. The biggest towns and the island of Djerba have quite extensive side road coverage.
+- This **light green Toyota** follow car can be found everywhere in the northernmost part of Tunisia. You will never see it south of Hammamet.
+- The **dark green Mazda** is the most common follow car in Tunisia. This becomes apparent if you look at the coverage map, it can be found all the way from Hammamet to Djerba. Aside from the darker colour, it can also be recognized by its military licence plate with a **red strip** on the left.
+- Tunis, the capital of Tunisia, has **a lot of different follow cars**. Most of them can be found all over the city. The light green Toyota can also be spotted here.
+- The city of Kairouan in central-northern Tunisia has this unique follow car, a **white Mitsubishi** with white mirrors. The dark green follow car can also sometimes be spotted following the Mitsubishi. NOTE: Some white follow cars in Tunisia can look similar to the Kairouan car. However, none of them are Mitsubishis.
+- The island of Djerba is the only region of Tunisia where you are usually **not** accompanied by a follow car. Most coverage completely lacks one. While it is rare, this **white Mercedes** and the dark green follow car can be present.
+- The area north of Tunis has a Mediterranean climate with hilly terrain. The region is very agricultural and at the time the coverage was captured, almost all fields laid fallow.
+- The area between Tunis and Hammamet looks similar to the area north of Tunis, but the hills tend to be higher and more vegetated.
+- The large middle region between Hammamet and Gabes is very flat, and more arid. Olive tree plantations are common and the more south you go, the drier the landscape becomes.
+- South of Gabes is where the landscape changes into something more akin to a desert. A lot more rubbish and small white rocks can be found along the roads. Olive tree plantations are still somewhat common. A mountain range far in the distance is often visible to the southwest.
+- The island of Djerba can sometimes have a distinct vibe. There tend to be a lot of palm trees. Whitewashed, traditional buildings with blue doors and windows are common. NOTE: Not all locations on the island will have this distinct vibe. A lack of a follow car is another good way to confirm that you are on Djerba.
+
 ## Identifying Tunisia
 
 - Tunisian licence plates are **black with white text**. NOTE: Military plates feature a small Tunisian flag on the left side of the plate, which is visible on the dark green follow car.
@@ -17,20 +31,6 @@ Guide updated on plonkit: 2026-08-09.
 - **Red and white** striped curbs are common in Tunisia. NOTE: Similar curbs are also common in Israel and Palestine. Make sure to look for additional information!
 - These white concrete markers with a rounded top can be found throughout Tunisia. The top can be red, yellow or green. NOTE: They are very useful for pinpointing your exact location. On either side, they show the distance in **kilometres to the nearest town**. The side facing the road shows the road number, in this case 1.
 - Tunisia has a fairly unique **stop sign** with Arabic and Latin script. NOTE: Similar stop signs can be found in Jordan and the UAE. However, Israel and Palestine use a different unique stop sign with a [hand](https://maps.app.goo.gl/cEbKb3viPzJEHuKS8) instead of text.
-
-## Regional and governorate-specific clues
-
-- Coverage is mostly limited to the **east coast**, between Bizerte in the north and Medinine in the south. Most coverage is in bigger towns and on main roads. The biggest towns and the island of Djerba have quite extensive side road coverage.
-- This **light green Toyota** follow car can be found everywhere in the northernmost part of Tunisia. You will never see it south of Hammamet.
-- The **dark green Mazda** is the most common follow car in Tunisia. This becomes apparent if you look at the coverage map, it can be found all the way from Hammamet to Djerba. Aside from the darker colour, it can also be recognized by its military licence plate with a **red strip** on the left.
-- Tunis, the capital of Tunisia, has **a lot of different follow cars**. Most of them can be found all over the city. The light green Toyota can also be spotted here.
-- The city of Kairouan in central-northern Tunisia has this unique follow car, a **white Mitsubishi** with white mirrors. The dark green follow car can also sometimes be spotted following the Mitsubishi. NOTE: Some white follow cars in Tunisia can look similar to the Kairouan car. However, none of them are Mitsubishis.
-- The island of Djerba is the only region of Tunisia where you are usually **not** accompanied by a follow car. Most coverage completely lacks one. While it is rare, this **white Mercedes** and the dark green follow car can be present.
-- The area north of Tunis has a Mediterranean climate with hilly terrain. The region is very agricultural and at the time the coverage was captured, almost all fields laid fallow.
-- The area between Tunis and Hammamet looks similar to the area north of Tunis, but the hills tend to be higher and more vegetated.
-- The large middle region between Hammamet and Gabes is very flat, and more arid. Olive tree plantations are common and the more south you go, the drier the landscape becomes.
-- South of Gabes is where the landscape changes into something more akin to a desert. A lot more rubbish and small white rocks can be found along the roads. Olive tree plantations are still somewhat common. A mountain range far in the distance is often visible to the southwest.
-- The island of Djerba can sometimes have a distinct vibe. There tend to be a lot of palm trees. Whitewashed, traditional buildings with blue doors and windows are common. NOTE: Not all locations on the island will have this distinct vibe. A lack of a follow car is another good way to confirm that you are on Djerba.
 
 ## Spotlight
 

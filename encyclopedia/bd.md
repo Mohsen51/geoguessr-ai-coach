@@ -3,21 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/bangladesh), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-16.
 
-## Identifying Bangladesh
-
-- Bangladeshi licence plates are either **white**, **black** or **turquoise**. NOTE: The turquoise plate can only be found in Bangladesh.
-- The Bengali script features a continuous **horizontal line** at the top of each word. It has a similar look to [Devanagari](https://en.wikipedia.org/wiki/Devanagari) (Hindi and Nepali), however it can usually be recognised by the many letters featuring triangular shapes. NOTE: Bengali is an official language in Bangladesh and parts of eastern India.
-- In Generation 3 coverage, these three cars can be seen in Bangladesh: the **red mirror with bars**, **classic white** and **striped white** car. NOTE: The classic white car is the only car that is not unique to Bangladesh. Make sure to not mix up the striped white with the Cambodian car, since they look similar.
-- In Generation 4 coverage, two Street View cars can be seen in Bangladesh: a black car and a white car.
-- Bangladesh, as well as a variety of other countries, has received some poor quality coverage, also known as “Shitcam”. The Shitcam car colours are [black](https://www.google.com/maps/@23.6593897,90.4855596,3a,63.7y,83.56h,57.38t/data=!3m6!1e1!3m4!1s1pCZPeT5RHbSzl-lSifVeQ!2e0!7i13312!8i6656?entry=ttu) and [white](https://www.google.com/maps/@23.8892702,90.3897794,3a,63.4y,163.13h,54.23t/data=!3m6!1e1!3m4!1s-PLvXV5yN94xzegYGmO5TQ!2e0!7i13312!8i6656?entry=ttu). NOTE: Sometimes the car colour can be fully obstructed by a [big circular blur](https://www.google.com/maps/@23.6938128,90.5200604,3a,90y,72.06h,50.06t,0.36r/data=!3m6!1e1!3m4!1se3JEcXu6CviGqaDTACJrhw!2e0!7i13312!8i6656?entry=ttu).
-- **Rickshaws** are frequently found all around Bangladesh, especially the green auto rickshaws. NOTE: They are found in other Asian countries as well.
-- Signposts in Bangladesh often have **black-and-white stripes**. NOTE: Within Asia, these posts are also found in Sri Lanka, Bhutan, India, Nepal and Malaysia. Make sure to check other clues before guessing.
-- **Bodies of water** and **agricultural fields** can be often seen beside the streets of Bangladesh.
-- Streets in Bangladesh are often lined by trees, which sometimes have **white paint** on the bottom of their trunks.
-- Bangladesh uses **red-and-white** concrete bollards throughout the whole country. NOTE: They can also be found in a square form instead of a circular form.
-- **Tin roofs** are commonly found in Bangladesh. NOTE: Due to the humid climate, many countries in South and Southeast Asia use tin roofs.
-- The Generation 4 coverage in Bangladesh will often have a **smoky** feel to it.
-
 ## Regional and division-specific clues
 
 - Bangladesh has several distinct roof styles that create an **east/west** divide in the country. The west, particularly the divisions of Rajshahi, Khulna and Dhaka, is dominated by [hip roofs](https://en.wikipedia.org/wiki/Hip_roof) made of sheet metal. The states of Rangpur and Chittagong tend to have mixed roofs.
@@ -46,6 +31,21 @@ Guide updated on plonkit: 2026-07-16.
 - **Shitcam coverage** is only found in and around Dhaka.
 - **Generation 3** coverage with the **white** Street View car can be found in Dhaka, Chattogram as well as on the highway connecting them.
 - **Generation 3** coverage with the **striped **Street View car can be found mostly on yellow roads west of Dhaka.
+
+## Identifying Bangladesh
+
+- Bangladeshi licence plates are either **white**, **black** or **turquoise**. NOTE: The turquoise plate can only be found in Bangladesh.
+- The Bengali script features a continuous **horizontal line** at the top of each word. It has a similar look to [Devanagari](https://en.wikipedia.org/wiki/Devanagari) (Hindi and Nepali), however it can usually be recognised by the many letters featuring triangular shapes. NOTE: Bengali is an official language in Bangladesh and parts of eastern India.
+- In Generation 3 coverage, these three cars can be seen in Bangladesh: the **red mirror with bars**, **classic white** and **striped white** car. NOTE: The classic white car is the only car that is not unique to Bangladesh. Make sure to not mix up the striped white with the Cambodian car, since they look similar.
+- In Generation 4 coverage, two Street View cars can be seen in Bangladesh: a black car and a white car.
+- Bangladesh, as well as a variety of other countries, has received some poor quality coverage, also known as “Shitcam”. The Shitcam car colours are [black](https://www.google.com/maps/@23.6593897,90.4855596,3a,63.7y,83.56h,57.38t/data=!3m6!1e1!3m4!1s1pCZPeT5RHbSzl-lSifVeQ!2e0!7i13312!8i6656?entry=ttu) and [white](https://www.google.com/maps/@23.8892702,90.3897794,3a,63.4y,163.13h,54.23t/data=!3m6!1e1!3m4!1s-PLvXV5yN94xzegYGmO5TQ!2e0!7i13312!8i6656?entry=ttu). NOTE: Sometimes the car colour can be fully obstructed by a [big circular blur](https://www.google.com/maps/@23.6938128,90.5200604,3a,90y,72.06h,50.06t,0.36r/data=!3m6!1e1!3m4!1se3JEcXu6CviGqaDTACJrhw!2e0!7i13312!8i6656?entry=ttu).
+- **Rickshaws** are frequently found all around Bangladesh, especially the green auto rickshaws. NOTE: They are found in other Asian countries as well.
+- Signposts in Bangladesh often have **black-and-white stripes**. NOTE: Within Asia, these posts are also found in Sri Lanka, Bhutan, India, Nepal and Malaysia. Make sure to check other clues before guessing.
+- **Bodies of water** and **agricultural fields** can be often seen beside the streets of Bangladesh.
+- Streets in Bangladesh are often lined by trees, which sometimes have **white paint** on the bottom of their trunks.
+- Bangladesh uses **red-and-white** concrete bollards throughout the whole country. NOTE: They can also be found in a square form instead of a circular form.
+- **Tin roofs** are commonly found in Bangladesh. NOTE: Due to the humid climate, many countries in South and Southeast Asia use tin roofs.
+- The Generation 4 coverage in Bangladesh will often have a **smoky** feel to it.
 
 ## Spotlight
 

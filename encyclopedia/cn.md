@@ -3,18 +3,18 @@
 Source: [Plonk It](https://www.plonkit.net/china), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-02-07.
 
-## Identifying China
-
-- All official coverage in mainland China is taken with a **tripod**. Objects in the image will usually have motion blur, and slightly saturated colours. NOTE: Hong Kong and Macau both have full Google Car coverage. _A separate Plonk It guide to Hong Kong can be found [here](https://www.plonkit.net/hong-kong). The Macau guide can be found [here](https://www.plonkit.net/macau)._
-- Chinese writing consists of often complicated symbols made up of several strokes. On mainland China, you’ll typically find [simplified Chinese](https://en.wikipedia.org/wiki/Simplified_Chinese_characters), where the number of strokes of many symbols have been greatly reduced compared to [traditional Chinese](https://en.wikipedia.org/wiki/Traditional_Chinese_characters). NOTE: Traditional Chinese is widely used in Taiwan, Hong Kong and Macau.
-- Chinese licence plates are **blue** with white text.
-
 ## Region-specific clues
 
 - Coverage in mainland China is limited to several small spots, mainly in or near major urban areas on the east coast. A significant portion of the coverage is considered **hidden**, which is also shown on this map. Hidden means it won’t show up on Google Maps, however you can still access it in the [Map Making App](https://map-making.app/).
 - A significant portion of the coverage was taken **inside museums** and can be found in many cities, however a majority of the covered museums are located in and around Beijing and Shanghai.
 - **Ancient cities** with coverage can be found along the east coast in [Zhoucun](https://goo.gl/maps/HtrBBDFAqr4kmpsi7), northeast of [Xuzhou](https://goo.gl/maps/ZBQ6DJwNq9GaX48v5), in [Yangzhou](https://goo.gl/maps/Jv38RED54kjAMofy9), west of [Jiaxing](https://goo.gl/maps/9ShXFknmEMANdcw67) and west of [Zhangzhou](https://goo.gl/maps/obaDwScAwCNoynGs5).
 - Coverage taken outside in modern **urban areas** can be found in [Beijing](https://goo.gl/maps/6LT8nsRuT7ZzY3t57), [Yangzhou](https://goo.gl/maps/Dka3nyFnF2jdkMAh8), [Shanghai](https://goo.gl/maps/Q3GDwGHXSckc6M7z7), [Shenzhen](https://goo.gl/maps/M6rYq1LDtTUvphnMA) and [Chengdu](https://goo.gl/maps/u334vZ7Q9KAFmYvW9).
+
+## Identifying China
+
+- All official coverage in mainland China is taken with a **tripod**. Objects in the image will usually have motion blur, and slightly saturated colours. NOTE: Hong Kong and Macau both have full Google Car coverage. _A separate Plonk It guide to Hong Kong can be found [here](https://www.plonkit.net/hong-kong). The Macau guide can be found [here](https://www.plonkit.net/macau)._
+- Chinese writing consists of often complicated symbols made up of several strokes. On mainland China, you’ll typically find [simplified Chinese](https://en.wikipedia.org/wiki/Simplified_Chinese_characters), where the number of strokes of many symbols have been greatly reduced compared to [traditional Chinese](https://en.wikipedia.org/wiki/Traditional_Chinese_characters). NOTE: Traditional Chinese is widely used in Taiwan, Hong Kong and Macau.
+- Chinese licence plates are **blue** with white text.
 
 ## Pinpointable coverage
 

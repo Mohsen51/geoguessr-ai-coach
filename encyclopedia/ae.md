@@ -3,6 +3,14 @@
 Source: [Plonk It](https://www.plonkit.net/united-arab-emirates), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-08-06.
 
+## Regional and emirate-specific clues
+
+- Coverage in the UAE is mostly limited to the **Northeastern part** of the country. NOTE: The only car coverage outside of this region exists on Sir Baniyas Island. All other remote coverage was taken by a trekker.
+- The skyline of Dubai is dominated by numerous **skyscrapers**, including the iconic Burj Khalifa.
+- **Mountains** are only found in the far east of the country.
+- You can easily recognise the Northern part of the emirate of Ras al Khaimah thanks to the **light-coloured mountains** visible to the east.
+- If you see **mountains to the west**, and flatness to the east, you are likely near the Gulf of Oman, in the extreme East of the country.
+
 ## Identifying the UAE
 
 - The UAE typically features a flat **desert landscape**.
@@ -18,14 +26,6 @@ Guide updated on plonkit: 2024-08-06.
 - Electricity poles in the UAE are mostly made of **dark brown wood**. The pole tops consist of **three insulators**, symmetrically attached to a **horizontal metal bar**. NOTE: Similar poletops can be found in Oman. Jordanian poletops may look similar, but they are usually made of grey concrete, and the insulators are more spaced out.
 - Although the UAE is a wealthy country, it is not uncommon for residential roads to be **unpaved**.
 - **Rifts** can occasionally be found in the UAE. NOTE: They are most commonly found in Albania, Montenegro and Senegal.
-
-## Regional and emirate-specific clues
-
-- Coverage in the UAE is mostly limited to the **Northeastern part** of the country. NOTE: The only car coverage outside of this region exists on Sir Baniyas Island. All other remote coverage was taken by a trekker.
-- The skyline of Dubai is dominated by numerous **skyscrapers**, including the iconic Burj Khalifa.
-- **Mountains** are only found in the far east of the country.
-- You can easily recognise the Northern part of the emirate of Ras al Khaimah thanks to the **light-coloured mountains** visible to the east.
-- If you see **mountains to the west**, and flatness to the east, you are likely near the Gulf of Oman, in the extreme East of the country.
 
 ## Spotlight
 

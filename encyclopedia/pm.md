@@ -3,6 +3,13 @@
 Source: [Plonk It](https://www.plonkit.net/saint-pierre-and-miquelon), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-04-08.
 
+## Regional clues
+
+- Coverage is fairly limited, being only found in the eastern parts of Saint-Pierre as well as at the northern tip of Miquelon-Langlade.
+- Miquelon-Langlade is a small town in the north of St Pierre. It can be recognized by the houses with timber cladding painted in **bold, vivid colours**. [A shadow of the ATV](https://goo.gl/maps/QKtCCJyEA33ukUTw9) used to cover this town can also be seen.
+- Saint-Pierre is the capital and largest town. The coverage in this town is made with a **sidewalk trekker**. Larger buildings and more cars can be seen, with a more populated feel compared to Miquelon-Langlade.
+- A slightly **hilly, grass**y landscape with boxy houses spaced apart can be seen on Île-aux-Marins.
+
 ## Identifying Saint Pierre and Miquelon
 
 - Saint Pierre and Miquelon, officially the Territorial Collectivity of Saint-Pierre and Miquelon, is an overseas department and region of France, south of Newfoundland in Canada. As such, for country streaks purposes, it is **counted as France**.
@@ -10,13 +17,6 @@ Guide updated on plonkit: 2025-04-08.
 - All coverage was taken with a **Generation 3 trekker camera**.
 - Most houses are made of wooden panels with a **boxy look** and often **vivid colours**.
 - The landscape mainly consists of flat or rolling **grasslands**. The coast will be visible more often than not.
-
-## Regional clues
-
-- Coverage is fairly limited, being only found in the eastern parts of Saint-Pierre as well as at the northern tip of Miquelon-Langlade.
-- Miquelon-Langlade is a small town in the north of St Pierre. It can be recognized by the houses with timber cladding painted in **bold, vivid colours**. [A shadow of the ATV](https://goo.gl/maps/QKtCCJyEA33ukUTw9) used to cover this town can also be seen.
-- Saint-Pierre is the capital and largest town. The coverage in this town is made with a **sidewalk trekker**. Larger buildings and more cars can be seen, with a more populated feel compared to Miquelon-Langlade.
-- A slightly **hilly, grass**y landscape with boxy houses spaced apart can be seen on Île-aux-Marins.
 
 ## Spotlight
 

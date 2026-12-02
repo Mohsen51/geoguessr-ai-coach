@@ -1,24 +1,7 @@
 # Taiwan (tw)
 
 Source: [Plonk It](https://www.plonkit.net/taiwan), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-10-25.
-
-## Identifying Taiwan
-
-- Taiwan uses **Traditional Chinese**. It is one of the most complex scripts visible on street view, with intricate characters that consist of many strokes. NOTE: Hong Kong also uses traditional Chinese characters on signage. !!Japanese uses some Chinese characters (kanji), meaning the script can look somewhat similar. However, Japanese will also have a considerable amount of more simplified looking characters (katakana and hiragana).
-- Poles almost always feature these **black and yellow** diagonal-striped markings that run all the way to the bottom. NOTE: Similar markings can be seen in [South Korea](https://www.google.com/maps/@36.1050385,128.4118405,3a,18.9y,354.87h,62.54t,0.72r/data=!3m6!1e1!3m4!1sfnv3wLOv1V2RQUZuioxNXA!2e0!7i13312!8i6656?entry=ttu). However, the markings are much shorter and do not run all the way to the bottom.
-- Taiwan drives on the **right** side of the road. NOTE: Japan and Hong Kong drive on the left.
-- Roads in Taiwan generally feature **double yellow** middle lines with single white outer lines. Thinner roads sometimes use [single dashed yellow lines](https://www.google.com/maps/@24.190668,120.5867726,3a,42.8y,208.23h,66.98t/data=!3m6!1e1!3m4!1sdNcXxnPJ8NIgkICUleOrEQ!2e0!7i16384!8i8192?entry=ttu) instead.
-- Roads with outside white road lines and **no middle lines** at all are common. In the absence of better clues, this type of road line can be a very good way to identify Taiwan.
-- **Red outer lines** that indicate no parking are common in Taiwan, especially in cities. This is essentially unique to the country.
-- Taiwan uses **black on yellow** chevrons.
-- These **mirrors with orange hoods** are frequently featured in intersections and bends.
-- Taiwan uses these bollards with either two or three **circular reflectors** on a black rectangle. You can also find these **lollipop** looking reflectors on guardrails, similar to the designs found in [Japan](https://goo.gl/maps/JvYoen6Zsh9iptr16).
-- **Concrete drainage ditches** are commonly found on the side of roads.
-- These **distribution transformers** that look like boxes are frequently found in Taiwan, especially in urban areas.They are mostly painted in dark green or grey.
-- Architecture in Taiwan varies in designs, ranging from cramped, multiple-story housing to flat, single-story houses with backyards. Many residential buildings have a very **boxy** look. A lot of walls are covered in **tiles**, usually white. Sheds made out of tin are also featured, commonly painted in a light green colour.
-- In Generation 3 coverage, you can find this **black car with a long antenna** and a red brake light in the middle, similar to the one you can see in Russia.
-- You can also find this Generation 3 car with a **very large blur** that covers the entire car and almost looks like low-cam. Note that this is not the same as low-cam: the camera is still at a normal height, meaning you see the world around you from a normal vantage point.
+Guide updated on plonkit: 2026-11-16.
 
 ## Regional and county-specific clues
 
@@ -68,6 +51,23 @@ Guide updated on plonkit: 2026-10-25.
 - These **bent** sign and chevron holders with two **black and yellow**-striped stickers are only found in Pingtung, Kaohsiung, and Taitung.
 - Distribution transformers **raised** **by a dark green holder** are mostly found in New Taipei City and Keelung City.
 - **Blue outer lines** are almost entirely exclusive to Penghu.
+
+## Identifying Taiwan
+
+- Taiwan uses **Traditional Chinese**. It is one of the most complex scripts visible on street view, with intricate characters that consist of many strokes. NOTE: Hong Kong also uses traditional Chinese characters on signage. !!Japanese uses some Chinese characters (kanji), meaning the script can look somewhat similar. However, Japanese will also have a considerable amount of more simplified looking characters (katakana and hiragana).
+- Poles almost always feature these **black and yellow** diagonal-striped markings that run all the way to the bottom. NOTE: Similar markings can be seen in [South Korea](https://www.google.com/maps/@36.1050385,128.4118405,3a,18.9y,354.87h,62.54t,0.72r/data=!3m6!1e1!3m4!1sfnv3wLOv1V2RQUZuioxNXA!2e0!7i13312!8i6656?entry=ttu). However, the markings are much shorter and do not run all the way to the bottom.
+- Taiwan drives on the **right** side of the road. NOTE: Japan and Hong Kong drive on the left.
+- Roads in Taiwan generally feature **double yellow** middle lines with single white outer lines. Thinner roads sometimes use [single dashed yellow lines](https://www.google.com/maps/@24.190668,120.5867726,3a,42.8y,208.23h,66.98t/data=!3m6!1e1!3m4!1sdNcXxnPJ8NIgkICUleOrEQ!2e0!7i16384!8i8192?entry=ttu) instead.
+- Roads with outside white road lines and **no middle lines** at all are common. In the absence of better clues, this type of road line can be a very good way to identify Taiwan.
+- **Red outer lines** that indicate no parking are common in Taiwan, especially in cities. This is essentially unique to the country.
+- Taiwan uses **black on yellow** chevrons.
+- These **mirrors with orange hoods** are frequently featured in intersections and bends.
+- Taiwan uses these bollards with either two or three **circular reflectors** on a black rectangle. You can also find these **lollipop** looking reflectors on guardrails, similar to the designs found in [Japan](https://goo.gl/maps/JvYoen6Zsh9iptr16).
+- **Concrete drainage ditches** are commonly found on the side of roads.
+- These **distribution transformers** that look like boxes are frequently found in Taiwan, especially in urban areas.They are mostly painted in dark green or grey.
+- Architecture in Taiwan varies in designs, ranging from cramped, multiple-story housing to flat, single-story houses with backyards. Many residential buildings have a very **boxy** look. A lot of walls are covered in **tiles**, usually white. Sheds made out of tin are also featured, commonly painted in a light green colour.
+- In Generation 3 coverage, you can find this **black car with a long antenna** and a red brake light in the middle, similar to the one you can see in Russia.
+- You can also find this Generation 3 car with a **very large blur** that covers the entire car and almost looks like low-cam. Note that this is not the same as low-cam: the camera is still at a normal height, meaning you see the world around you from a normal vantage point.
 
 ## Spotlight
 

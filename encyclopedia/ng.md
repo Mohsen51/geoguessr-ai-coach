@@ -3,17 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/nigeria), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-06-07.
 
-## Identifying Nigeria
-
-- A **visible Street View car **is present in most of the coverage, being a pickup truck with the cab and bed visible. The colour of the cab and other features of it varies. In Generation 3, a **roof rack** is present. You may also find a large blur covering the entire pickup truck.
-- A **police car**, most commonly white or black, can almost always be seen following the Street View car. The follow cars may differ slightly from the ones shown in the image.
-- Nigeria uses short licence plates that appear somewhat **green** through the blur.
-- Most Nigerian poles are made of concrete, have **indents **with a few **horizontal supports**, and are similar to the ones used in Brazil, but do not have holes through them.
-- Roads are not always well-maintained in Nigeria, so roads **without roadlines **or faded roads are common. Potholes, cracked roads and unpaved roads are also relatively common.
-- Most Nigerian houses are **single-storey**, with **steeply pitched roofs** commonly made of metal sheets. Cinder block walls surrounding the houses are also common.
-- **City and state names **are often found on storefronts or banners in Nigeria, so knowing them can be quite useful.
-- Within mainland Africa, Nigeria is currently the only country to have this **low-quality coverage**, known as official ari**, **or “shitcam”. NOTE: Low quality coverage taken between 2023 and 2025 has especially [low quality](https://maps.app.goo.gl/FRmNSTEtGszBkRqEA). Often you can see huge cars through the blur, and this extremely low quality only appears elsewhere in Lebanon.
-
 ## Regional and state-specific clues
 
 - Nigeria is generally a **fairly flat **country with subtle elevation changes throughout. The south is relatively flat apart from some noticeable hills in the southeast, in Enugu state and in the southwest, between Ife and Lokoja. In the north, more prominent hills and mountains are found from Abuja and Jimeta. The largest mountains are found in the east, making up the Mandara mountain range and the Nigeria-Cameroon border. However, due to little coverage, the mountains are rarely visible.
@@ -30,6 +19,17 @@ Guide updated on plonkit: 2026-06-07.
 - The highways that run through the northwestern states of Kebbi, Sokoto, Zamfara, and Katsina can be recognized by an even more **open** and **arid** landscape compared to Niger state. The tree coverage becomes even more sparse, or there may [not be trees at all](https://goo.gl/maps/ProC7u4RUH2HVCz8A). These states are entirely covered by shitcam.
 - A **savannah **landscape combined with **rocky hills** can most commonly be seen in the northeast in the states of Plateau, Bauchi, Gombe, Adamawa, and the north of Taraba. The hills in the **far east and west **of this region are typically [greener](https://goo.gl/maps/Hmbqtpv3fxcGRKuLA)** **and covered in more vegetation compared to the hills toward the middle of the range. NOTE: Around the city of Gombe, hills composed of softer, [clay-like soil](https://maps.app.goo.gl/icUUBKmdGQFN75eP9) can be seen instead.
 - These monolithic mountains with **exposed, weathered rock **are common in and around Abuja.
+
+## Identifying Nigeria
+
+- A **visible Street View car **is present in most of the coverage, being a pickup truck with the cab and bed visible. The colour of the cab and other features of it varies. In Generation 3, a **roof rack** is present. You may also find a large blur covering the entire pickup truck.
+- A **police car**, most commonly white or black, can almost always be seen following the Street View car. The follow cars may differ slightly from the ones shown in the image.
+- Nigeria uses short licence plates that appear somewhat **green** through the blur.
+- Most Nigerian poles are made of concrete, have **indents **with a few **horizontal supports**, and are similar to the ones used in Brazil, but do not have holes through them.
+- Roads are not always well-maintained in Nigeria, so roads **without roadlines **or faded roads are common. Potholes, cracked roads and unpaved roads are also relatively common.
+- Most Nigerian houses are **single-storey**, with **steeply pitched roofs** commonly made of metal sheets. Cinder block walls surrounding the houses are also common.
+- **City and state names **are often found on storefronts or banners in Nigeria, so knowing them can be quite useful.
+- Within mainland Africa, Nigeria is currently the only country to have this **low-quality coverage**, known as official ari**, **or “shitcam”. NOTE: Low quality coverage taken between 2023 and 2025 has especially [low quality](https://maps.app.goo.gl/FRmNSTEtGszBkRqEA). Often you can see huge cars through the blur, and this extremely low quality only appears elsewhere in Lebanon.
 
 ## Spotlight
 

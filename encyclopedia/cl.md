@@ -3,18 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/chile), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-06-03.
 
-## Identifying Chile
-
-- Chilean road lines are either **all white**, or **all yellow**: - All white road lines are most common. Within the Americas, they are a good clue for Chile, though not completely unique. - All yellow road lines are seen in National Parks or areas of high snowfall. Within the Americas, these all yellow road lines are essentially unique to Chile. You will almost **never** see a combination of the two colours, apart from a few rare exceptions. NOTE: It is important to note that Argentina has a decent amount of roads with all white road lines.
-- Chile has a solid **white** Google Car with no antenna in **Generation 3**. There are two variants: - [A plain white car](https://maps.app.goo.gl/1nNGSJYhdk9Th3c9A) (left). - [A white car with a visible black section](https://goo.gl/maps/sk6weUxKpaC7pAvz7) (right). This car is unique to Chile. A blue Google Car can be seen in Generation 4. NOTE: In Generation 3, a plain white Google Car with no antenna can also be seen in Peru and Bolivia.
-- Chile uses square concrete poles with an **indent** on both sides. They are somewhat similar to Brazilian poles, however have fewer horizontal supports in the indent. The upper part typically has small pinholes. Wooden poles are also fairly common.
-- Regular vehicles have **white** licence plates, while commercial and taxi vehicles have **orange** plates. NOTE: Orange plates can also be seen in Ecuador. Brazilian commercial plates are red, but can look similar in some lighting.
-- **Slots** can often be seen at the top of signposts.
-- Chile uses chevrons with a **yellow base **and **black arrows**. NOTE: Argentina uses white with red arrows.
-- Chilean bollards are similar to **Spanish style** bollards, with a white reflector at the front and a yellow-orange reflector at the back. They are not super common.
-- While regular bollards are somewhat rare in Chile, you may sometimes find this **orange**, temporary bollard, with **two white stripes** at the top.
-- Bridges in Chile often have **red painted** fence posts.
-
 ## Region-specific clues
 
 - Shown here is a **Köppen climate map** of Chile. Chile is a long and narrow country that spans more than 4,000 kilometres from north to south, meaning that its climate varies significantly due to latitude. The northern parts of the country, which lie in the tropical zone, are dry and arid, leading to a mild desert climate. In the centre, around the capital, the climate becomes less arid, leading to a temperate mediterranean climate. In the southernmost regions of Chile, which lie in the subantarctic zone, the climate is cold and wet, leading to a cool oceanic climate. _You can click on the image to enlarge it._
@@ -38,6 +26,18 @@ Guide updated on plonkit: 2026-06-03.
 - **Lush green valleys**, with rocky mountains and often overcast coverage, can be seen in southern Los Lagos and northern Aysén.
 - Southern Aysén can be recognised by **autumn coverage**, having orange and red coloured vegetation. Keep in mind that not all coverage in this region will have fall colours.
 - Roadlines with **dotted paint** are common in Los Ríos and Aysén.
+
+## Identifying Chile
+
+- Chilean road lines are either **all white**, or **all yellow**: - All white road lines are most common. Within the Americas, they are a good clue for Chile, though not completely unique. - All yellow road lines are seen in National Parks or areas of high snowfall. Within the Americas, these all yellow road lines are essentially unique to Chile. You will almost **never** see a combination of the two colours, apart from a few rare exceptions. NOTE: It is important to note that Argentina has a decent amount of roads with all white road lines.
+- Chile has a solid **white** Google Car with no antenna in **Generation 3**. There are two variants: - [A plain white car](https://maps.app.goo.gl/1nNGSJYhdk9Th3c9A) (left). - [A white car with a visible black section](https://goo.gl/maps/sk6weUxKpaC7pAvz7) (right). This car is unique to Chile. A blue Google Car can be seen in Generation 4. NOTE: In Generation 3, a plain white Google Car with no antenna can also be seen in Peru and Bolivia.
+- Chile uses square concrete poles with an **indent** on both sides. They are somewhat similar to Brazilian poles, however have fewer horizontal supports in the indent. The upper part typically has small pinholes. Wooden poles are also fairly common.
+- Regular vehicles have **white** licence plates, while commercial and taxi vehicles have **orange** plates. NOTE: Orange plates can also be seen in Ecuador. Brazilian commercial plates are red, but can look similar in some lighting.
+- **Slots** can often be seen at the top of signposts.
+- Chile uses chevrons with a **yellow base **and **black arrows**. NOTE: Argentina uses white with red arrows.
+- Chilean bollards are similar to **Spanish style** bollards, with a white reflector at the front and a yellow-orange reflector at the back. They are not super common.
+- While regular bollards are somewhat rare in Chile, you may sometimes find this **orange**, temporary bollard, with **two white stripes** at the top.
+- Bridges in Chile often have **red painted** fence posts.
 
 ## Spotlight
 

@@ -3,6 +3,20 @@
 Source: [Plonk It](https://www.plonkit.net/belgium), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-11-19.
 
+## Regional and province-specific clues
+
+- Belgium is generally **flat **in the northwest of the country, especially near the coast. The further [south east](https://goo.gl/maps/P9sjaiMA1DEcR4VY9) you go, the **hillier**.
+- Belgium has 3 official languages. - **Dutch **(Flemish), spoken in **Flanders**, the Northern part of Belgium. There is an abundance of letters and combinations like z, w, ee and ij. - **French **(Walloon), spoken in **Wallonia**, the Southern part of Belgium. You can see letters like ç, é, è and à. - **German**, spoken in **Ostbelgien**, a small region in the east of the country. You can see letters like ä, ü, ö and ß.
+- Brussels, the capital of Belgium, is **bilingual**. You will see both French and Dutch on signs.
+- Bus stop signs in Flanders (and Brussels) have a **white rectangle** at the top. In Wallonia they will have a [**yellow top**](https://goo.gl/maps/RXMysmC593bvR99HA).
+- In Flanders (and Brussels), 95% of warning signs have a **thick red outline**, without a white border. Contrarily, you will most often find warning signs with a [**small white outline**](https://goo.gl/maps/UAv4N67VDRvvcSjJ7) in Wallonia. NOTE: The signs found in Flanders are the same as the Spanish ones.
+- Traffic lights held up by **yellow-and-black** poles are unique to Flanders. In contrast, Wallonia and Brussels frequently use a **red-and-white** design.
+- Phone codes in Belgium are very useful to determine the region you are in. They are **9 **digits long. The 1 or 2 number(s) after the leading 0 indicate the area code. 0**X** XXX XX XX (Brussels, Antwerp, Liege, Ghent.) 0**XX** XX XX XX (Other cities.) NOTE: Mobile numbers start with **04 **and are 10 digits long. _You can click on the image to enlarge it._
+- As mentioned before, **municipality names** are often mentioned on street signs, usually in smaller font than the street name. The map shows a selection of recognizable street signs in the bigger cities. NOTE: Of the big cities, **Bruges **(Brugge) is an exception to the rule of signs usually mentioning the municipality name. _You can click on the image to enlarge it._
+- The Ardennes, located in the southeast part of Belgium, have a very distinct landscape. You can see a lot of **steep hills**, dense **forests, **and **valleys**. NOTE: The Ardennes extend partially into France, Luxembourg, and Germany.
+- The coastal plain is extremely flat and consists of so-called **polders**, which are man-made fields at or below sea level, surrounded by many waterways. This landscape is situated near the North Sea coast, as well as near the western part of the border with the Netherlands, particularly around Antwerp. NOTE: This part of Belgium is especially often confused with the Netherlands. Carefully look around for clues to distinguish the two countries if you find yourself in this landscape.
+- Many parts of the Belgian **North Sea coast** are lined by apartment blocks, in a manner that is often derisively referred to as a “wall” of buildings by locals. Near the coast, you will also sometimes be able to spot a [dune landscape](https://goo.gl/maps/oM2uuPVVeUfEZt839), with low bushes, long grass and sandy soil.
+
 ## Identifying Belgium
 
 - Licence plates in Belgium use** red text**. You can recognise this distinct colour even through the blur.
@@ -30,20 +44,6 @@ Guide updated on plonkit: 2025-11-19.
 - After Germany, Belgium is the next country in which you can find the most **blurred houses.**
 - Coverage with a** red car** and a **long antenna **can rarely be seen in Belgium. NOTE: This is much more common in Ukraine.
 - Belgium also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot. NOTE: Most of Western Europe also has smallcam.
-
-## Regional and province-specific clues
-
-- Belgium is generally **flat **in the northwest of the country, especially near the coast. The further [south east](https://goo.gl/maps/P9sjaiMA1DEcR4VY9) you go, the **hillier**.
-- Belgium has 3 official languages. - **Dutch **(Flemish), spoken in **Flanders**, the Northern part of Belgium. There is an abundance of letters and combinations like z, w, ee and ij. - **French **(Walloon), spoken in **Wallonia**, the Southern part of Belgium. You can see letters like ç, é, è and à. - **German**, spoken in **Ostbelgien**, a small region in the east of the country. You can see letters like ä, ü, ö and ß.
-- Brussels, the capital of Belgium, is **bilingual**. You will see both French and Dutch on signs.
-- Bus stop signs in Flanders (and Brussels) have a **white rectangle** at the top. In Wallonia they will have a [**yellow top**](https://goo.gl/maps/RXMysmC593bvR99HA).
-- In Flanders (and Brussels), 95% of warning signs have a **thick red outline**, without a white border. Contrarily, you will most often find warning signs with a [**small white outline**](https://goo.gl/maps/UAv4N67VDRvvcSjJ7) in Wallonia. NOTE: The signs found in Flanders are the same as the Spanish ones.
-- Traffic lights held up by **yellow-and-black** poles are unique to Flanders. In contrast, Wallonia and Brussels frequently use a **red-and-white** design.
-- Phone codes in Belgium are very useful to determine the region you are in. They are **9 **digits long. The 1 or 2 number(s) after the leading 0 indicate the area code. 0**X** XXX XX XX (Brussels, Antwerp, Liege, Ghent.) 0**XX** XX XX XX (Other cities.) NOTE: Mobile numbers start with **04 **and are 10 digits long. _You can click on the image to enlarge it._
-- As mentioned before, **municipality names** are often mentioned on street signs, usually in smaller font than the street name. The map shows a selection of recognizable street signs in the bigger cities. NOTE: Of the big cities, **Bruges **(Brugge) is an exception to the rule of signs usually mentioning the municipality name. _You can click on the image to enlarge it._
-- The Ardennes, located in the southeast part of Belgium, have a very distinct landscape. You can see a lot of **steep hills**, dense **forests, **and **valleys**. NOTE: The Ardennes extend partially into France, Luxembourg, and Germany.
-- The coastal plain is extremely flat and consists of so-called **polders**, which are man-made fields at or below sea level, surrounded by many waterways. This landscape is situated near the North Sea coast, as well as near the western part of the border with the Netherlands, particularly around Antwerp. NOTE: This part of Belgium is especially often confused with the Netherlands. Carefully look around for clues to distinguish the two countries if you find yourself in this landscape.
-- Many parts of the Belgian **North Sea coast** are lined by apartment blocks, in a manner that is often derisively referred to as a “wall” of buildings by locals. Near the coast, you will also sometimes be able to spot a [dune landscape](https://goo.gl/maps/oM2uuPVVeUfEZt839), with low bushes, long grass and sandy soil.
 
 ## Spotlight
 

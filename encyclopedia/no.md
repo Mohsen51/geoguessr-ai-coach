@@ -3,6 +3,32 @@
 Source: [Plonk It](https://www.plonkit.net/norway), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-06-18.
 
+## Region-specific clues
+
+- The first digit of Norwegian road numbers are region dependent. Note that there are some exceptions among single and two-digit roads. There are also a small number of roads beginning with a 9: [Road 9](https://www.google.com/maps/@59.1490125,7.5378803,3a,90y,335.95h,90t/data=!3m6!1e1!3m4!1sm_i-7msFFg-8An7jMJ5ngQ!2e0!7i16384!8i8192), going north of Kristiansand, and a couple of [two-digit roads](https://www.google.com/maps/@69.4423175,25.0443757,3a,90y,259.81h,90t/data=!3m6!1e1!3m4!1sFvaSuyx1SNMphpL0enMWzw!2e0!7i16384!8i8192) in the far north. NOTE: Regional roads starting with “Fv” do not follow this pattern.
+- Bilingual signs with **Sámi** can be found in several northern areas in Norway. While the Sámi languages are very different from Norwegian, the best way to recognize them are the letters Á, Đ and the use of several vowels in a row, something which is uncommon in Norwegian. Note that not all signs in these areas will be bilingual.
+- This species of fern ([Pteridium aquilinum](https://en.wikipedia.org/wiki/Pteridium_aquilinum), also known as bracken) which typically has a fairly tall stem and many wide leaves branching out, is mostly found in the south of Norway. Beware that [other species](https://www.google.com/maps/@69.9525234,19.5216485,3a,22.3y,336.64h,81.92t/data=!3m7!1e1!3m5!1sRk-ap8hooI0Aq3KJMmq_Jg!2e0!5s20180801T000000!7i16384!8i8192?entry=ttu) of ferns can be found further north.
+- **Spruces** are mainly found in the southern half of the country, particularly in the southeast and around Trondheim.
+- **Pines** are most common in coastal and far inland areas in the southern half of the country.
+- **Oaks** are mainly found in the far south of Norway.
+- **Maples** are mainly found in the south, particularly by the farmlands around Oslo.
+- **Brightly coloured moss** is common to find in the area between Lillehammer and Oppdal.
+- Large farmlands are mainly found in **three areas**, the southeast, the area surrounding Trondheim, and south of Stavanger. _The following clues will explain how to differentiate between the three._
+- The largest concentration of farmland is found in the southeast, in the general vicinity of Oslo. The area is **much flatter** than most of the country, and it is common to get a rolling landscape with smooth, round forested hills in the distance. The area southeast of Oslo is particularly flat.
+- The farmlands surrounding Trondheim are generally **very hilly**, and the hills are typically both steeper and more uneven than in the southeast.
+- Similarly to the southeast, the farmland south of Stavanger is flatter than most of the country. However, the fields look more **vast** and open, and it is very common to see **rock walls** made of large, round rocks. Furthermore, rather than crops, most fields will only contain grass.
+- While fjords can be found along most of the Norwegian coast, **deep fjords** surrounded by **tall mountains** are most common between Bergen and Trondheim.
+- Distinct, **sharp, rocky** mountains with few trees can be seen on the Lofoten Archipelago.
+- The northeast of Norway can typically be recognized by a somewhat **rolling landscape**, rather than tall mountains, and vegetation mainly consisting of very **small birches** combined with patched grass.
+- Barren highlands, with **no trees or bushes**, and often with rocky mountains along the road, are mostly found in the southwest.
+- **Exposed rock**, often spotted with small coastal pines and bushes, are mainly found on the south coast.
+- **Coastal grasslands** with little to no other vegetation and only somewhat low, distant mountains can be found by coastal roads in the far north.
+- While completely **white wooden houses** can be found in the entire country, they’re especially common on the southern coast, where you’ll commonly see entire villages made up of them.
+- **Black snow poles** are most commonly found between Bergen and Trondheim.
+- Small, **wide black pole plates**, with a single line of letters and digits, can be found in southeastern Norway.
+- **Rusty guardrails** are almost exclusively found in coastal regions, and particularly on the southern half of the west coast.
+- **Svalbard** is an unincorporated archipelago within the Norwegian Kingdom. A separate Plonk It guide to Svalbard can be found [here](https://www.plonkit.net/svalbard).
+
 ## Identifying Norway
 
 - Norway is a very mountainous country, with many fjords along most of the coast. NOTE: Finland and Denmark are both mostly flat, while Sweden has a mixture of flat, hilly and mountainous areas.
@@ -31,32 +57,6 @@ Guide updated on plonkit: 2026-06-18.
 - Lamps attached to wooden poles in Norway are normally mounted to the pole with a **thick single bolting**. NOTE: Sweden and Finland use [double bolting](https://maps.app.goo.gl/JHaTnCsGhkTjLMXJA).
 - Traditional houses in Norway commonly have **grass covered roofs**. NOTE: This is far less common in Sweden and Finland.
 - Norway has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot. NOTE: Most of Northern Europe also has smallcam.
-
-## Region-specific clues
-
-- The first digit of Norwegian road numbers are region dependent. Note that there are some exceptions among single and two-digit roads. There are also a small number of roads beginning with a 9: [Road 9](https://www.google.com/maps/@59.1490125,7.5378803,3a,90y,335.95h,90t/data=!3m6!1e1!3m4!1sm_i-7msFFg-8An7jMJ5ngQ!2e0!7i16384!8i8192), going north of Kristiansand, and a couple of [two-digit roads](https://www.google.com/maps/@69.4423175,25.0443757,3a,90y,259.81h,90t/data=!3m6!1e1!3m4!1sFvaSuyx1SNMphpL0enMWzw!2e0!7i16384!8i8192) in the far north. NOTE: Regional roads starting with “Fv” do not follow this pattern.
-- Bilingual signs with **Sámi** can be found in several northern areas in Norway. While the Sámi languages are very different from Norwegian, the best way to recognize them are the letters Á, Đ and the use of several vowels in a row, something which is uncommon in Norwegian. Note that not all signs in these areas will be bilingual.
-- This species of fern ([Pteridium aquilinum](https://en.wikipedia.org/wiki/Pteridium_aquilinum), also known as bracken) which typically has a fairly tall stem and many wide leaves branching out, is mostly found in the south of Norway. Beware that [other species](https://www.google.com/maps/@69.9525234,19.5216485,3a,22.3y,336.64h,81.92t/data=!3m7!1e1!3m5!1sRk-ap8hooI0Aq3KJMmq_Jg!2e0!5s20180801T000000!7i16384!8i8192?entry=ttu) of ferns can be found further north.
-- **Spruces** are mainly found in the southern half of the country, particularly in the southeast and around Trondheim.
-- **Pines** are most common in coastal and far inland areas in the southern half of the country.
-- **Oaks** are mainly found in the far south of Norway.
-- **Maples** are mainly found in the south, particularly by the farmlands around Oslo.
-- **Brightly coloured moss** is common to find in the area between Lillehammer and Oppdal.
-- Large farmlands are mainly found in **three areas**, the southeast, the area surrounding Trondheim, and south of Stavanger. _The following clues will explain how to differentiate between the three._
-- The largest concentration of farmland is found in the southeast, in the general vicinity of Oslo. The area is **much flatter** than most of the country, and it is common to get a rolling landscape with smooth, round forested hills in the distance. The area southeast of Oslo is particularly flat.
-- The farmlands surrounding Trondheim are generally **very hilly**, and the hills are typically both steeper and more uneven than in the southeast.
-- Similarly to the southeast, the farmland south of Stavanger is flatter than most of the country. However, the fields look more **vast** and open, and it is very common to see **rock walls** made of large, round rocks. Furthermore, rather than crops, most fields will only contain grass.
-- While fjords can be found along most of the Norwegian coast, **deep fjords** surrounded by **tall mountains** are most common between Bergen and Trondheim.
-- Distinct, **sharp, rocky** mountains with few trees can be seen on the Lofoten Archipelago.
-- The northeast of Norway can typically be recognized by a somewhat **rolling landscape**, rather than tall mountains, and vegetation mainly consisting of very **small birches** combined with patched grass.
-- Barren highlands, with **no trees or bushes**, and often with rocky mountains along the road, are mostly found in the southwest.
-- **Exposed rock**, often spotted with small coastal pines and bushes, are mainly found on the south coast.
-- **Coastal grasslands** with little to no other vegetation and only somewhat low, distant mountains can be found by coastal roads in the far north.
-- While completely **white wooden houses** can be found in the entire country, they’re especially common on the southern coast, where you’ll commonly see entire villages made up of them.
-- **Black snow poles** are most commonly found between Bergen and Trondheim.
-- Small, **wide black pole plates**, with a single line of letters and digits, can be found in southeastern Norway.
-- **Rusty guardrails** are almost exclusively found in coastal regions, and particularly on the southern half of the west coast.
-- **Svalbard** is an unincorporated archipelago within the Norwegian Kingdom. A separate Plonk It guide to Svalbard can be found [here](https://www.plonkit.net/svalbard).
 
 ## Spotlight
 

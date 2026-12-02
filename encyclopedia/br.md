@@ -1,28 +1,7 @@
 # Brazil (br)
 
 Source: [Plonk It](https://www.plonkit.net/brazil), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-10-31.
-
-## Identifying Brazil
-
-- Licence plates in Brazil were **white **until 2018. Now, a **white plate with a blue stripe** on top is used. Red is still used for commercial vehicles.
-- **Portuguese **is spoken in Brazil, as opposed to most Latin American countries which speak Spanish. Compared to Spanish, some essential differences are that Portuguese uses -ão rather than -ón, -ch/-lh instead of -ll and -nh instead of -ñ.
-- Soil in most of Brazil is distinctly **red**. It can range from a [light pink](https://goo.gl/maps/n8fe3fywheFqKCTPA) around Mato Grosso to a deep maroon near the Paraná river. The soil is usually not red in the North East, or in the majority of Rio Grande do Sul, however. NOTE: Parts of Paraguay and the nearby Argentine province of Misiones have deep red soil, as well a handful of other regions around the world.
-- The most common poles in Brazil have some resemblance to a **ladder **in the bottom portion. They are rectangular, have long segments running through the bottom, and small holes near the top. NOTE: Paraguay uses similar poles.
-- Most Brazilian road signs have the backs painted **black**. NOTE: This is also common in Paraguay.
-- **Blue road markers** with the road number and kilometre can be seen on the sides of roads.
-- Brazil uses **yellow **on **black **chevrons, as opposed to most of South America, which use black on yellow chevrons.
-- Roads in Brazil will usually feature **double yellow** middle lines, with white outer lines. Roads can occasionally have a [single dashed yellow line](https://goo.gl/maps/c8XDntyn1zgp9gah9).
-- There are frequently **white painted kerbs** on Brazilian roads.
-- Many houses throughout Brazil have **orange tiled roofs**.
-- It is fairly common to see **transparent satellite dishes**, which within Latin America is generally unique to Brazil.
-- **Blue Fortlev water tanks **are often seen on Brazilian roofs.
-
-### Car meta
-
-- In Generation 3 coverage, you can see two different cars: - A white car with a [**stubby antenna**](https://goo.gl/maps/NhuDAxCVQ9TjhSUF7). There is a diagonal coil wrapped around the antenna. - A white car with [**no antenna**](https://goo.gl/maps/nKHjWrdrmbWcUULn6). The car’s colour is not always visible, meaning you will often see either just the stubby antenna, or no hints of the car at all. The stubby antenna with a diagonal coil can also be found in Ecuador, Colombia, and Mexico.
-- The Generation 4 cars you can find in Brazil have a visible front, and have one of the following three colour patterns: - [**Blue**](https://goo.gl/maps/cX9hiLoFAWmSxYLp8) - [**White with a blue stripe**](https://goo.gl/maps/8m72fEE5hMYAQKF27) - [**White**](https://goo.gl/maps/fkcFJmPtRwACz2Jv7)
-- Brazil also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. NOTE: Brazil, Peru, Uruguay and Argentina are the only South American countries with smallcam.
+Guide updated on plonkit: 2026-11-30.
 
 ## Regional and state-specific clues
 
@@ -53,7 +32,7 @@ Guide updated on plonkit: 2026-10-31.
 
 ### Agriculture
 
-- **Eucalyptus Grandis**, when fully grown, is a very tall tree with plantations all over Brazil. You can find them in both large and very small plantations., as well as randomly growing anywhere. You can see them all over the south, but there are some large plantations in Amapá too.
+- **Eucalyptus Grandis**, when fully grown, is a very tall tree with plantations all over Brazil. You can find them in both large and very small plantations, as well as randomly growing anywhere. You can see them all over the south, but there are some large plantations in Amapá too.
 - **Sugarcane plantations** are by far most common in the state of São Paulo, and are common in Paraná, Mato Grosso do Sul, and in the coastal north eastern states.
 - **Soybeans** appear as small, leafy soil grown plants. They are most commonly grown in Mato Grosso, Paraná, and Goiás.
 - **Coffee beans** are by far the most common in Minas Gerais, but also can be found in Espírito Santo and northeastern São Paulo.
@@ -112,6 +91,27 @@ Guide updated on plonkit: 2026-10-31.
 - Many roads in Piauí have **red gravel **on the side of the road. The gravel can appear spread [above the tarmac shoulder](https://maps.app.goo.gl/A3k1mmWsApnmRQpU9) or on roads with curbs. NOTE: This can appear elsewhere. Use with caution.
 - In all Generation 4 coverage in Amapá, the front right of the camera is **smudged**. In addition, all Generation 4 coverage in Amapá features the white car with the blue stripe.
 - These spheres on top of utility poles are **João-de-Barro nests**. They are common across the south of Brazil.
+
+## Identifying Brazil
+
+- Licence plates in Brazil were **white **until 2018. Now, a **white plate with a blue stripe** on top is used. Red is still used for commercial vehicles.
+- **Portuguese **is spoken in Brazil, as opposed to most Latin American countries which speak Spanish. Compared to Spanish, some essential differences are that Portuguese uses -ão rather than -ón, -ch/-lh instead of -ll and -nh instead of -ñ.
+- Soil in most of Brazil is distinctly **red**. It can range from a [light pink](https://goo.gl/maps/n8fe3fywheFqKCTPA) around Mato Grosso to a deep maroon near the Paraná river. The soil is usually not red in the North East, or in the majority of Rio Grande do Sul, however. NOTE: Parts of Paraguay and the nearby Argentine province of Misiones have deep red soil, as well a handful of other regions around the world.
+- The most common poles in Brazil have some resemblance to a **ladder **in the bottom portion. They are rectangular, have long segments running through the bottom, and small holes near the top. NOTE: Paraguay uses similar poles.
+- Most Brazilian road signs have the backs painted **black**. NOTE: This is also common in Paraguay.
+- **Blue road markers** with the road number and kilometre can be seen on the sides of roads.
+- Brazil uses **yellow **on **black **chevrons, as opposed to most of South America, which use black on yellow chevrons.
+- Roads in Brazil will usually feature **double yellow** middle lines, with white outer lines. Roads can occasionally have a [single dashed yellow line](https://goo.gl/maps/c8XDntyn1zgp9gah9).
+- There are frequently **white painted kerbs** on Brazilian roads.
+- Many houses throughout Brazil have **orange tiled roofs**.
+- It is fairly common to see **transparent satellite dishes**, which within Latin America is generally unique to Brazil.
+- **Blue Fortlev water tanks **are often seen on Brazilian roofs.
+
+### Car meta
+
+- In Generation 3 coverage, you can see two different cars: - A white car with a [**stubby antenna**](https://goo.gl/maps/NhuDAxCVQ9TjhSUF7). There is a diagonal coil wrapped around the antenna. - A white car with [**no antenna**](https://goo.gl/maps/nKHjWrdrmbWcUULn6). The car’s colour is not always visible, meaning you will often see either just the stubby antenna, or no hints of the car at all. The stubby antenna with a diagonal coil can also be found in Ecuador, Colombia, and Mexico.
+- The Generation 4 cars you can find in Brazil have a visible front, and have one of the following three colour patterns: - [**Blue**](https://goo.gl/maps/cX9hiLoFAWmSxYLp8) - [**White with a blue stripe**](https://goo.gl/maps/8m72fEE5hMYAQKF27) - [**White**](https://goo.gl/maps/fkcFJmPtRwACz2Jv7)
+- Brazil also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. NOTE: Brazil, Peru, Uruguay and Argentina are the only South American countries with smallcam.
 
 ## Spotlight
 

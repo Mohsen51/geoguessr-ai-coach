@@ -3,20 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/indonesia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-15.
 
-## Identifying Indonesia
-
-- Indonesian licence plates are black with white letters. The letters usually appear as **three white sections** through the blur. Commercial vehicles use yellow licence plates. Plates in newer coverage can be [white](https://maps.app.goo.gl/41BknjygGkkbi1CJ6) too. NOTE: Malaysian licence plates are also black, but generally have two white sections.
-- Indonesia drives on the **left**. NOTE: Malaysia drives on the left, while the Philippines drives on the right.
-- Indonesia uses **white or yellow** centre lines. Outer lines will always be white. The centre lines will be solid or dashed. In Generation 3 coverage, yellow centre lines are more rare, as Indonesia only recently started using this colour for its road lines. NOTE: Malaysian road lines are always all white.
-- Poles in Indonesia are typically round and made out of either [**steel**](https://goo.gl/maps/rnii3wodNEqzH2FDA)** **or **concrete**. Many of the steel poles are painted black, and also feature the **Indonesian flag colours on them**. The pole tops are usually either [even](https://goo.gl/maps/rnii3wodNEqzH2FDA) or [uneven](https://goo.gl/maps/jA77LfkLbiz5AbK37), depending on the region. _You can learn more about regional poles in the region-guessing section._
-- Indonesia commonly uses these **black-and-white** square or circular bollards, as well as these **yellow-and-black** ones, which can also have a red reflector. Other designs can also be found. NOTE: [UK-style bollards](https://maps.app.goo.gl/YP74qg3Qj8Ugogus9) are mostly found in Kalimantan.
-- Usually yellow waystones that are angled towards the road, and have a cutout close to the top are unique to Indonesia. They include shorthand for three cities or towns, with the biggest one being on the top in the cutout section. NOTE: Waystones in the Philippines are perpendicular to the road and have the text facing away from the road.
-- Indonesian can look very similar to Malaysian, however Indonesian has been influenced by **Dutch**, and Malaysian by English. These small changes in spelling may help differentiate the two. An example is the word television in English, which translates to ‘televisi’ in Indonesian, similar to the Dutch word ‘televisie.’ In Malaysian, it translates to ‘televisyen’, more similar to English.
-- You can find these rows of red and white **banners **all around Indonesia. Sometimes, [more colourful flags](https://goo.gl/maps/iFwjZBmEWCbEcbvU9) can be found.
-- **Cigarette **ads can be found all over Indonesia, usually with a black or red colour scheme and around a price of 18,000 Rp. Keep an eye out for **illustrated graphic pictures**, and the word **‘PERINGATAN’**.
-- Motorcycles in Indonesia have **front** licence plates, as opposed to other south-east Asian countries which do not.
-- The official Indonesian currency is the Rupiah **(Rp)**.
-
 ## Regional and province-specific clues
 
 - Coverage in Indonesia is fairly limited. Notably, there is no coverage on Papua or adjacent islands, and coverage is sparse in areas such as Kalimantan, Aceh, Central Sulawesi and North Maluku.
@@ -72,6 +58,20 @@ Guide updated on plonkit: 2026-08-15.
 - Indonesia is religiously a **Muslim **majority country, so seeing churches, and other Christian signs, is a good clue for these regions.
 - **Generation 3 antenna** coverage is most commonly found on Java, but can very rarely be seen on Bali in and around Denpasar. It is most commonly seen in East Java, as most of the antenna coverage in the west has been overwritten by Generation 4.
 - Black Generation 3 coverage can be found almost everywhere in Indonesia, but is most common in **Sulawesi**.
+
+## Identifying Indonesia
+
+- Indonesian licence plates are black with white letters. The letters usually appear as **three white sections** through the blur. Commercial vehicles use yellow licence plates. Plates in newer coverage can be [white](https://maps.app.goo.gl/41BknjygGkkbi1CJ6) too. NOTE: Malaysian licence plates are also black, but generally have two white sections.
+- Indonesia drives on the **left**. NOTE: Malaysia drives on the left, while the Philippines drives on the right.
+- Indonesia uses **white or yellow** centre lines. Outer lines will always be white. The centre lines will be solid or dashed. In Generation 3 coverage, yellow centre lines are more rare, as Indonesia only recently started using this colour for its road lines. NOTE: Malaysian road lines are always all white.
+- Poles in Indonesia are typically round and made out of either [**steel**](https://goo.gl/maps/rnii3wodNEqzH2FDA)** **or **concrete**. Many of the steel poles are painted black, and also feature the **Indonesian flag colours on them**. The pole tops are usually either [even](https://goo.gl/maps/rnii3wodNEqzH2FDA) or [uneven](https://goo.gl/maps/jA77LfkLbiz5AbK37), depending on the region. _You can learn more about regional poles in the region-guessing section._
+- Indonesia commonly uses these **black-and-white** square or circular bollards, as well as these **yellow-and-black** ones, which can also have a red reflector. Other designs can also be found. NOTE: [UK-style bollards](https://maps.app.goo.gl/YP74qg3Qj8Ugogus9) are mostly found in Kalimantan.
+- Usually yellow waystones that are angled towards the road, and have a cutout close to the top are unique to Indonesia. They include shorthand for three cities or towns, with the biggest one being on the top in the cutout section. NOTE: Waystones in the Philippines are perpendicular to the road and have the text facing away from the road.
+- Indonesian can look very similar to Malaysian, however Indonesian has been influenced by **Dutch**, and Malaysian by English. These small changes in spelling may help differentiate the two. An example is the word television in English, which translates to ‘televisi’ in Indonesian, similar to the Dutch word ‘televisie.’ In Malaysian, it translates to ‘televisyen’, more similar to English.
+- You can find these rows of red and white **banners **all around Indonesia. Sometimes, [more colourful flags](https://goo.gl/maps/iFwjZBmEWCbEcbvU9) can be found.
+- **Cigarette **ads can be found all over Indonesia, usually with a black or red colour scheme and around a price of 18,000 Rp. Keep an eye out for **illustrated graphic pictures**, and the word **‘PERINGATAN’**.
+- Motorcycles in Indonesia have **front** licence plates, as opposed to other south-east Asian countries which do not.
+- The official Indonesian currency is the Rupiah **(Rp)**.
 
 ## Spotlight
 

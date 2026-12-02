@@ -3,6 +3,19 @@
 Source: [Plonk It](https://www.plonkit.net/hong-kong), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-17.
 
+## Regional clues
+
+- A **double-decker** tram line runs along the north of Hong Kong Island. A full map of the route can be seen [here](https://www.travelchinaguide.com/images/map/hongkong/ding-ding-tram.jpg). NOTE: Make sure not to mistake this tram for the red MTR railway line, which has some sections above ground.
+- The northwestern part of the New Territories is served by a distinct **light rail system**. It can be recognised by its green-and-orange platforms, single-level train cars and the fact that the tracks are separated from the street.
+- Mong Kok and the surrounding districts in Kowloon can be recognized by the crowded, **busy, gridded streets**, with apartment blocks situated above the shops. NOTE: These buildings are usually older, which means there will be a lack of glass walls (as opposed to parts of Hong Kong Island which feature more [glass](https://goo.gl/maps/hJJikEY7wqW8bii48)).
+- The north-western area near the Mainland China border is mostly flat and features a patchwork of waterlogged** rice paddies**. The Shenzhen skyline is visible in the distance, to your north.
+- The Central District can be recognized by the large concentration of modern **skyscrapers**. The district feels quite busy, affluent and well-kept, with lots of [luxury brand](https://goo.gl/maps/rxYtmjfiUfxNwYLf6) stores and ads.
+- You can use these two **skyscrapers** to determine whether you are on the Kowloon or Hong Kong Island side. The [IFC](https://goo.gl/maps/XaaCZMXmjhrr7h218) is on the Hong Kong Island side and the [ICC](https://goo.gl/maps/my7YFP77nUDga9MD7) is on the Kowloon side. The ICC has straighter edges and looks more like a cuboid, while the IFC is rounder. The IFC will also have noticeable vertical window frames, while the ICC has none.
+- Mid-Levels is a residential district that is easily recognized by the non-identical tall modern apartments and **hilliness**.
+- The residential district of Quarry Bay has a lot of identical **white and brown** apartment blocks, and tall glass office buildings.
+- Chek Lap Kok Island and the Boundary Crossing Facilities can be recognized by the various large scale **construction **works going on in the area. From the outside, it can be identified by the many [**bridges**](https://goo.gl/maps/vXzoCBzixfWrvgTH6)** **that connect other parts of Hong Kong to the two islands.
+- The residential district of Caribbean Coast and Tung Chung has **identical **apartment blocks that face the same direction, almost like a “wall” of buildings. There are a lot of planted palm trees in between and on the side of roads.
+
 ## Identifying Hong Kong
 
 - Hong Kong is located in Southern China, sharing a border with the Guangdong province. It is a Chinese **Special Administrative Region**, so for country streaks purposes, it is counted as part of China. _You can click on the image to enlarge it._
@@ -27,19 +40,6 @@ Guide updated on plonkit: 2026-07-17.
 - Hong Kong taxis come in two variants: sedans or station wagons, with the **sedans **most commonly seen. They can be easily identified by their silver roofs, green stickers on the front and rear bumper, and the taxi sign on the roof. Red taxis are most common on Hong Kong Island and Kowloon, green taxis in the New Territories in the northern region and blue taxis on Lantau Island and Chek Lap Kok. Keep in mind, Hong Kong is a small city and taxis travel all around it.
 - Buses in Hong Kong are mostly **double-decker**, with various colour schemes and adverts on the side. Single-decker versions do exist, but are less common. Smaller minibuses can also be seen, with a green or red roof. NOTE: Place names are sometimes visible on the front of the buses, which can be useful for region guessing. Double-decker buses are also somewhat common in Singapore, but these will often have a recognizable light green colour scheme.
 - **Boxy **houses that are a few storeys high are a common sight in small villages, mostly to the north of Hong Kong.
-
-## Regional clues
-
-- A **double-decker** tram line runs along the north of Hong Kong Island. A full map of the route can be seen [here](https://www.travelchinaguide.com/images/map/hongkong/ding-ding-tram.jpg). NOTE: Make sure not to mistake this tram for the red MTR railway line, which has some sections above ground.
-- The northwestern part of the New Territories is served by a distinct **light rail system**. It can be recognised by its green-and-orange platforms, single-level train cars and the fact that the tracks are separated from the street.
-- Mong Kok and the surrounding districts in Kowloon can be recognized by the crowded, **busy, gridded streets**, with apartment blocks situated above the shops. NOTE: These buildings are usually older, which means there will be a lack of glass walls (as opposed to parts of Hong Kong Island which feature more [glass](https://goo.gl/maps/hJJikEY7wqW8bii48)).
-- The north-western area near the Mainland China border is mostly flat and features a patchwork of waterlogged** rice paddies**. The Shenzhen skyline is visible in the distance, to your north.
-- The Central District can be recognized by the large concentration of modern **skyscrapers**. The district feels quite busy, affluent and well-kept, with lots of [luxury brand](https://goo.gl/maps/rxYtmjfiUfxNwYLf6) stores and ads.
-- You can use these two **skyscrapers** to determine whether you are on the Kowloon or Hong Kong Island side. The [IFC](https://goo.gl/maps/XaaCZMXmjhrr7h218) is on the Hong Kong Island side and the [ICC](https://goo.gl/maps/my7YFP77nUDga9MD7) is on the Kowloon side. The ICC has straighter edges and looks more like a cuboid, while the IFC is rounder. The IFC will also have noticeable vertical window frames, while the ICC has none.
-- Mid-Levels is a residential district that is easily recognized by the non-identical tall modern apartments and **hilliness**.
-- The residential district of Quarry Bay has a lot of identical **white and brown** apartment blocks, and tall glass office buildings.
-- Chek Lap Kok Island and the Boundary Crossing Facilities can be recognized by the various large scale **construction **works going on in the area. From the outside, it can be identified by the many [**bridges**](https://goo.gl/maps/vXzoCBzixfWrvgTH6)** **that connect other parts of Hong Kong to the two islands.
-- The residential district of Caribbean Coast and Tung Chung has **identical **apartment blocks that face the same direction, almost like a “wall” of buildings. There are a lot of planted palm trees in between and on the side of roads.
 
 ## Spotlight
 

@@ -3,19 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/mongolia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-03-02.
 
-## Identifying Mongolia
-
-- Mongolian licence plates are mostly white with a hint of **red** on the left side from the [Soyombo symbol](https://en.wikipedia.org/wiki/Soyombo_symbol).
-- Mongolia primarily uses **Cyrillic **script, though [Latin](https://www.google.com/maps/@47.912178,106.980081,3a,17.5y,297.7h,98.09t/data=!3m4!1e1!3m2!1s5Bf-6kOlFPU1X7Sd37ewaw!2e0) and [traditional Mongolian](https://www.google.com/maps/@49.0335237,111.6546939,2a,63.5y,344.76h,97.65t/data=!3m6!1e1!3m4!1s3xuVpyvGy0UEgWOxX2rmTA!2e0!7i13312!8i6656?entry=ttu) script can also occasionally be seen. Mongolian Cyrillic contains the letters **Ɵ** and **Ү**,** **which do not exist in the Russian alphabet. Additionally, the use of **double vowels**,** **such as aa, ƟƟ or ЭЭ, is common in Mongolian. NOTE: The letters **Ɵ** and **Ү **also exist in the Kyrgyz and Kazakh languages.
-- Mongolia very often has a visible Street View car as all of Mongolian coverage was driven with a large pickup truck. The truck can have several features such as a **tent **on top, **red** **side-view mirrors**, a **snorkel,** and **roof-racks.** All of these can be of help in identifying Mongolia.
-- Mongolia can typically be identified by the **steppe biomes** found across the country. While some forested areas are found in Mongolia, most of the country features empty grasslands or deserts with a characteristic **lack of trees**. It is not uncommon to find rugged, rocky or rolling hills as well as rivers and lakes across Mongolia.
-- Mongolia uniquely features white **bowling-pin shaped bollards** with two red stripes around the top.
-- Mongolian infrastructure has clear Russian influence. Wooden poles with supporting stone blocks, [white lamp posts](https://www.google.com/maps/@46.677839,113.270184,3a,64.1y,330.3h,92.79t/data=!3m4!1e1!3m2!1sAv0lfNtDl5QLj3rxCnkYzA!2e0), and [three-striped** **pedestrian crossing signs](https://www.google.com/maps/@50.2393538,106.2025013,2a,60y,95.51h,75.52t/data=!3m6!1e1!3m4!1sXUNd4wtT71dkoiStvdsI-Q!2e0!7i13312!8i6656?entry=ttu) are common to see. Unique to Mongolia is the** **[**“ЗОГС”**](https://www.google.com/maps/@50.2286946,106.2131419,2a,15y,73.91h,86.02t/data=!3m6!1e1!3m4!1sDbSJ2KjqHFeQw_Vx-Muhyg!2e0!7i13312!8i6656?entry=ttu)** stop sign**. NOTE: Each town has unique lamp post designs, so learning them can be quite useful.
-- Mongolian neighbourhoods are very frequently separated by **dirt alleys **and wooden fences.
-- White, round **yurts** are the traditional dwelling of nomadic families in Mongolia, and are often seen all around the country.
-- It is very common to see** **large **herds of animals** in Mongolia, including horses, yaks, cows, sheep, goats, and camels.
-- Decorated piles of stones, known as **[ovoos](https://en.wikipedia.org/wiki/Ovoo)**, are used as ceremonial markers or shrines throughout Mongolia and are common to see.
-
 ## Region-specific clues
 
 
@@ -75,6 +62,19 @@ Guide updated on plonkit: 2026-03-02.
 - The tent with the **lower strap in a clump **covers most of central-southern Mongolia, along the road from Ulaanbaatar to Altai.
 - The tent with **4 straps** covers most of central-northern Mongolia.
 - You can find a tent with an **open zipper** in central Mongolia, near the town of Khorgo.
+
+## Identifying Mongolia
+
+- Mongolian licence plates are mostly white with a hint of **red** on the left side from the [Soyombo symbol](https://en.wikipedia.org/wiki/Soyombo_symbol).
+- Mongolia primarily uses **Cyrillic **script, though [Latin](https://www.google.com/maps/@47.912178,106.980081,3a,17.5y,297.7h,98.09t/data=!3m4!1e1!3m2!1s5Bf-6kOlFPU1X7Sd37ewaw!2e0) and [traditional Mongolian](https://www.google.com/maps/@49.0335237,111.6546939,2a,63.5y,344.76h,97.65t/data=!3m6!1e1!3m4!1s3xuVpyvGy0UEgWOxX2rmTA!2e0!7i13312!8i6656?entry=ttu) script can also occasionally be seen. Mongolian Cyrillic contains the letters **Ɵ** and **Ү**,** **which do not exist in the Russian alphabet. Additionally, the use of **double vowels**,** **such as aa, ƟƟ or ЭЭ, is common in Mongolian. NOTE: The letters **Ɵ** and **Ү **also exist in the Kyrgyz and Kazakh languages.
+- Mongolia very often has a visible Street View car as all of Mongolian coverage was driven with a large pickup truck. The truck can have several features such as a **tent **on top, **red** **side-view mirrors**, a **snorkel,** and **roof-racks.** All of these can be of help in identifying Mongolia.
+- Mongolia can typically be identified by the **steppe biomes** found across the country. While some forested areas are found in Mongolia, most of the country features empty grasslands or deserts with a characteristic **lack of trees**. It is not uncommon to find rugged, rocky or rolling hills as well as rivers and lakes across Mongolia.
+- Mongolia uniquely features white **bowling-pin shaped bollards** with two red stripes around the top.
+- Mongolian infrastructure has clear Russian influence. Wooden poles with supporting stone blocks, [white lamp posts](https://www.google.com/maps/@46.677839,113.270184,3a,64.1y,330.3h,92.79t/data=!3m4!1e1!3m2!1sAv0lfNtDl5QLj3rxCnkYzA!2e0), and [three-striped** **pedestrian crossing signs](https://www.google.com/maps/@50.2393538,106.2025013,2a,60y,95.51h,75.52t/data=!3m6!1e1!3m4!1sXUNd4wtT71dkoiStvdsI-Q!2e0!7i13312!8i6656?entry=ttu) are common to see. Unique to Mongolia is the** **[**“ЗОГС”**](https://www.google.com/maps/@50.2286946,106.2131419,2a,15y,73.91h,86.02t/data=!3m6!1e1!3m4!1sDbSJ2KjqHFeQw_Vx-Muhyg!2e0!7i13312!8i6656?entry=ttu)** stop sign**. NOTE: Each town has unique lamp post designs, so learning them can be quite useful.
+- Mongolian neighbourhoods are very frequently separated by **dirt alleys **and wooden fences.
+- White, round **yurts** are the traditional dwelling of nomadic families in Mongolia, and are often seen all around the country.
+- It is very common to see** **large **herds of animals** in Mongolia, including horses, yaks, cows, sheep, goats, and camels.
+- Decorated piles of stones, known as **[ovoos](https://en.wikipedia.org/wiki/Ovoo)**, are used as ceremonial markers or shrines throughout Mongolia and are common to see.
 
 ## Spotlight
 

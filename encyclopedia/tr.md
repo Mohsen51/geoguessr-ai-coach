@@ -3,31 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/turkey), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-09-15.
 
-## Identifying Turkey
-
-- Turkey uses the same licence plates as most of Europe: they are long and white, with a **blue strip** on the left.
-- The Turkish language has a fairly unique look. It uses the following special characters: - Ç ç and Ş ş with a [cedilla](https://en.wikipedia.org/wiki/Cedilla) (“hook” below the letter). - Ö ö and Ü ü with an [umlaut](https://en.wikipedia.org/wiki/Umlaut_(diacritic)) (two dots). - Ğ ğ with a [breve](https://en.wikipedia.org/wiki/Breve). - Dotless I ı. This letter in particular is noteworthy, as it is essentially unique to Turkish. In case you are confused: this is similar to the letter i, but without a dot when written in lowercase. - Capital İ with a dot.
-- Turkish **bollards** have a simple design: rectangular, plain white, and with a red reflector on the front. They are thin when seen from the side. There is a rare [yellow](https://maps.app.goo.gl/TDsyYaBcT9Hpmbpk9) version, seen in some areas with high snowfall. NOTE: Romania has similar bollards. However, bollards are relatively rare in Romania.
-- The colour of Turkish road lines is somewhat inconsistent. Most roads simply have white road lines. However, it is not uncommon to see yellow road lines. These roads can have [fully yellow lines](https://goo.gl/maps/NDYQg17SRma1M8VY9), or a [combination of yellow and white lines](https://goo.gl/maps/kVzg32BeNHnxXNhb8).
-- Many roads have pavement with a grainy “**salt and pepper**” texture.
-- **Divided highways** are extremely common, especially compared to other Mediterranean countries.
-- Turkish chevrons are typically **red on white**. Beware that there are some other [regional variants](https://goo.gl/maps/c53U4ydsoRYVxGhk9). Usually, the tip of the arrow does not touch the edge of the chevron. Some chevrons have a [neon yellow border](https://goo.gl/maps/h52NSmYxDJA77zVD8).
-- On intersections, you can often find this distinctive **black and yellow** chevron, with multiple arrows that point upward.
-- Sometimes, you can see these **narrow chevrons** that have a red and white colour scheme. NOTE: Almost identical chevrons can be found in [South Africa](https://www.google.com/maps/@-31.9255787,26.9327084,3a,15y,260.14h,77.09t/data=!3m7!1e1!3m5!1safeEbQeUOh2C-t3z0hfx6Q!2e0!5s20230401T000000!7i16384!8i8192?entry=ttu).
-- Direction signs use a very distinct font that can often be recognised by the noticeably **wide letter spaces**.
-- Snow poles usually feature a colour sequence of black-orange-black-white from top to bottom, with small red reflectors.
-- Stop signs have the word “**DUR**” written on them. This is unique to Turkey.
-- Turkey uses both main types of guardrails: - A-type guardrails, which have **rounded** edges. - B-type guardrails, which have **square** edges. While most Mediterranean countries use the A-type, B-type can help solve some tough 50-50s. Furthermore, seeing [both types](https://www.google.com/maps/@38.7634071,36.9889726,3a,75y,279.13h,72.18t/data=!3m6!1e1!3m4!1s-lWzgc6PumTFgOVCosSYkQ!2e0!7i16384!8i8192?entry=ttu) will exclude all southern European and Middle Eastern countries, other than Montenegro and Israel & the West Bank. For a full overview of which guardrails are found in which European country, see [this infographic](/images/turkey/europeguardrail.png).
-- Metal poles, either in the shape of a **ladder** or with a **mesh** pattern, are extremely common in Turkey.
-- In the **Generation 3** coverage, the Google car **never has an antenna**.
-- The **Generation 4** coverage in Turkey typically features a **white Google car**. Usually, only a tiny sliver of the back of the car is visible. The car can have a short antenna, or [no antenna](https://goo.gl/maps/cDZNhkcAjdTX5zw89) at all.
-- A **grey pickup truck** can be found in some Generation 4 coverage. NOTE: Similar pickup trucks can also be found in a few other countries. Most relevantly in [Georgia](https://maps.app.goo.gl/x7eAbxAkPQHsJFEZ8) but it is also found in [Senegal](https://maps.app.goo.gl/qVLNzZSjP3uTWXcg8), [Rwanda](https://maps.app.goo.gl/XAwvwbthLQEbbY1n8), [Kenya](https://maps.app.goo.gl/ggiEBc94DWL7BQwp7), [Ghana ](https://maps.app.goo.gl/LN64SQFrKaRJLLoaA)and [Paraguay](https://maps.app.goo.gl/Yyuyeus81T3fYH9k8).
-- Turkey also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot.
-- The Turkish landscape ranges from arid in the [southeast](https://goo.gl/maps/LjNc6hYmCyfbay51A) to a Mediterranean landscape in the [southwest](https://goo.gl/maps/gEzXWMtN6TYYx4GG7). In the [north](https://goo.gl/maps/odAj9owBhLGwSmBH7) you will often find a more forested and lush landscape. The most typical landscape is semi-arid, either rolling or flat, with vast agricultural fields, containing very limited vegetation other than crops. Beware that Turkey is a very naturally diverse country with many landscapes that are not mentioned in this tip.
-- Tall and somewhat square **apartment blocks** are very common in Turkey.
-- Turkey is a Muslim-majority country, and as such mosques can be found in most towns. In particular, tall [**minarets**](https://en.wikipedia.org/wiki/Minaret) are extremely common and a good clue for the country.
-- **Brick pavement** is very common in urban areas, and the bricks will typically have the shape shown in the image.
-
 ## Region-specific clues
 
 - Turkish **area codes** follow a fairly easy to learn pattern and can be very useful to get the general region. Most notably, the first digit of area codes are ordered from 2 in the west to 4 in the east. NOTE: Phone codes starting with 5 are not regional.
@@ -61,6 +36,31 @@ Guide updated on plonkit: 2026-09-15.
 - Street signs in the Ankara Province are blue with a small **round top**. Similar street signs can very rarely be found in [Giresun](https://goo.gl/maps/aVtMnDJsqJ1ms4jf6). Beware that some [newer street signs](https://www.google.com/maps/@39.9941773,32.8704415,3a,15y,27.52h,88.69t/data=!3m7!1e1!3m5!1sHNDiTJyKaZv36GFlgPI6wg!2e0!5s20221101T000000!7i16384!8i8192?entry=ttu) are red.
 - Street signs in the Izmir Province are dark blue, noticeably **bulge outwards** and very commonly have the **emblem** of Izmir in white at the top of the sign.
 - If you find yourself surrounded by **greenhouses**, you are likely to be along the south coast west of Adana.
+
+## Identifying Turkey
+
+- Turkey uses the same licence plates as most of Europe: they are long and white, with a **blue strip** on the left.
+- The Turkish language has a fairly unique look. It uses the following special characters: - Ç ç and Ş ş with a [cedilla](https://en.wikipedia.org/wiki/Cedilla) (“hook” below the letter). - Ö ö and Ü ü with an [umlaut](https://en.wikipedia.org/wiki/Umlaut_(diacritic)) (two dots). - Ğ ğ with a [breve](https://en.wikipedia.org/wiki/Breve). - Dotless I ı. This letter in particular is noteworthy, as it is essentially unique to Turkish. In case you are confused: this is similar to the letter i, but without a dot when written in lowercase. - Capital İ with a dot.
+- Turkish **bollards** have a simple design: rectangular, plain white, and with a red reflector on the front. They are thin when seen from the side. There is a rare [yellow](https://maps.app.goo.gl/TDsyYaBcT9Hpmbpk9) version, seen in some areas with high snowfall. NOTE: Romania has similar bollards. However, bollards are relatively rare in Romania.
+- The colour of Turkish road lines is somewhat inconsistent. Most roads simply have white road lines. However, it is not uncommon to see yellow road lines. These roads can have [fully yellow lines](https://goo.gl/maps/NDYQg17SRma1M8VY9), or a [combination of yellow and white lines](https://goo.gl/maps/kVzg32BeNHnxXNhb8).
+- Many roads have pavement with a grainy “**salt and pepper**” texture.
+- **Divided highways** are extremely common, especially compared to other Mediterranean countries.
+- Turkish chevrons are typically **red on white**. Beware that there are some other [regional variants](https://goo.gl/maps/c53U4ydsoRYVxGhk9). Usually, the tip of the arrow does not touch the edge of the chevron. Some chevrons have a [neon yellow border](https://goo.gl/maps/h52NSmYxDJA77zVD8).
+- On intersections, you can often find this distinctive **black and yellow** chevron, with multiple arrows that point upward.
+- Sometimes, you can see these **narrow chevrons** that have a red and white colour scheme. NOTE: Almost identical chevrons can be found in [South Africa](https://www.google.com/maps/@-31.9255787,26.9327084,3a,15y,260.14h,77.09t/data=!3m7!1e1!3m5!1safeEbQeUOh2C-t3z0hfx6Q!2e0!5s20230401T000000!7i16384!8i8192?entry=ttu).
+- Direction signs use a very distinct font that can often be recognised by the noticeably **wide letter spaces**.
+- Snow poles usually feature a colour sequence of black-orange-black-white from top to bottom, with small red reflectors.
+- Stop signs have the word “**DUR**” written on them. This is unique to Turkey.
+- Turkey uses both main types of guardrails: - A-type guardrails, which have **rounded** edges. - B-type guardrails, which have **square** edges. While most Mediterranean countries use the A-type, B-type can help solve some tough 50-50s. Furthermore, seeing [both types](https://www.google.com/maps/@38.7634071,36.9889726,3a,75y,279.13h,72.18t/data=!3m6!1e1!3m4!1s-lWzgc6PumTFgOVCosSYkQ!2e0!7i16384!8i8192?entry=ttu) will exclude all southern European and Middle Eastern countries, other than Montenegro and Israel & the West Bank. For a full overview of which guardrails are found in which European country, see [this infographic](/images/turkey/europeguardrail.png).
+- Metal poles, either in the shape of a **ladder** or with a **mesh** pattern, are extremely common in Turkey.
+- In the **Generation 3** coverage, the Google car **never has an antenna**.
+- The **Generation 4** coverage in Turkey typically features a **white Google car**. Usually, only a tiny sliver of the back of the car is visible. The car can have a short antenna, or [no antenna](https://goo.gl/maps/cDZNhkcAjdTX5zw89) at all.
+- A **grey pickup truck** can be found in some Generation 4 coverage. NOTE: Similar pickup trucks can also be found in a few other countries. Most relevantly in [Georgia](https://maps.app.goo.gl/x7eAbxAkPQHsJFEZ8) but it is also found in [Senegal](https://maps.app.goo.gl/qVLNzZSjP3uTWXcg8), [Rwanda](https://maps.app.goo.gl/XAwvwbthLQEbbY1n8), [Kenya](https://maps.app.goo.gl/ggiEBc94DWL7BQwp7), [Ghana ](https://maps.app.goo.gl/LN64SQFrKaRJLLoaA)and [Paraguay](https://maps.app.goo.gl/Yyuyeus81T3fYH9k8).
+- Turkey also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot.
+- The Turkish landscape ranges from arid in the [southeast](https://goo.gl/maps/LjNc6hYmCyfbay51A) to a Mediterranean landscape in the [southwest](https://goo.gl/maps/gEzXWMtN6TYYx4GG7). In the [north](https://goo.gl/maps/odAj9owBhLGwSmBH7) you will often find a more forested and lush landscape. The most typical landscape is semi-arid, either rolling or flat, with vast agricultural fields, containing very limited vegetation other than crops. Beware that Turkey is a very naturally diverse country with many landscapes that are not mentioned in this tip.
+- Tall and somewhat square **apartment blocks** are very common in Turkey.
+- Turkey is a Muslim-majority country, and as such mosques can be found in most towns. In particular, tall [**minarets**](https://en.wikipedia.org/wiki/Minaret) are extremely common and a good clue for the country.
+- **Brick pavement** is very common in urban areas, and the bricks will typically have the shape shown in the image.
 
 ## Spotlight
 

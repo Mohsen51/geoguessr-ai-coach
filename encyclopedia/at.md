@@ -3,6 +3,24 @@
 Source: [Plonk It](https://www.plonkit.net/austria), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-10.
 
+## Regional and state-specific clues
+
+- **Elevation** is very important when region-guessing Austria based on landscape alone. The central and western parts of Austria are the most mountainous. The flatter areas are found in the east, mostly near the borders. Note that “flat” is a relative concept in Austria: even in the flat areas, rolling hills are still common.
+- A map of Austrian **A-roads **can be seen here, following the general trend of increasing in number from east to west. _You can click the image to enlarge it._
+- Austrian **B-roads**, indicated by white text inside of a blue rectangle, also follow the general trend of increasing in number from east to west. An important exception to this are roads 222-230, which are located inside the state of Vienna. _You can click the image to enlarge it._
+- Each Austrian state has its own **unique flag**, shown in the image. _You can click the image to enlarge it._
+- Each Austrian state has its own **unique **bus company, the logo of which can be seen on the side of buses. _You can click the image to enlarge it._
+- Bus stops consisting of **neon-yellow poles** are found in Vorarlberg.
+- These **yellow and white stripes** around poles and signposts are found in Vorarlberg.
+- **White kilometre markers** can be found in Vorarlberg as well as on a road in [western Salzburg](https://maps.app.goo.gl/sDKDbQ2Czn1zkd59A).
+- A large **white** **painted square** in the middle of the road can be found next to kilometre markers in Salzburg.
+- **Green** “[Güterweg](https://de.wikipedia.org/wiki/G%C3%BCterweg)” signs are found in Burgenland.
+- **White** “Güterweg” signs with a **black outline** are mainly found in Upper Austria.
+- In Lower Austria, you may find signs with **yellow and blue sign borders**, corresponding to the [flag of the region](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_Lower_Austria_%28state%29.svg/2560px-Flag_of_Lower_Austria_%28state%29.svg.png).
+- **Vineyards** are limited to the far eastern part of the country. You can find a very precise map [here](https://vineyards.com/photos/maps/Austria%20Wine%20Map.png). Notably, there are a lot of vineyards close to Vienna and around Lake Neusiedl.
+- The **highest parts of the Alps** are found in the west and central parts of the country. The tallest mountains are found in the panhandle of Austria, on the Italian border. These mountains can be recognized by their generally sharper peak and [grander appearance](https://www.google.com/maps/@47.1389055,10.2855153,3a,75y,66.33h,92.53t/data=!3m7!1e1!3m5!1sTDJ_tFCAlBIH4nUIgmkiMw!2e0!5s20200901T000000!7i16384!8i8192?entry=ttu).
+- This unique **tin foil antenna** can be found in western** **Austria, mostly near the Swiss border. NOTE: This antenna is unique to Austria.
+
 ## Identifying Austria
 
 - Austria has long, **white** licence plates with the standard **blue EU strip** on the left. NOTE: Italian plates have two blue strips, on both sides of the plate. Italian plates also tend to be noticeably shorter. Swiss plates are long and white, but lack the blue strip.
@@ -25,24 +43,6 @@ Guide updated on plonkit: 2026-07-10.
 - “No Stopping” and “No Waiting” signs in Austria will often have the words “Anfang” or “Ende” (meaning “beginning” and “end”) written on, or below, them.
 - These simple dead-end signs with a **white upside down T** are mostly unique to Austria. Most countries in Europe use [this sign](https://maps.app.goo.gl/cB2CMCs6fQTNTZPQ8). NOTE: Older coverage in Switzerland can be seen using [this design](https://maps.app.goo.gl/yv3PkLHesS63WCYD7) as well.
 - These **yellow **natural gas poles, which resemble snow poles, are unique to Austria.
-
-## Regional and state-specific clues
-
-- **Elevation** is very important when region-guessing Austria based on landscape alone. The central and western parts of Austria are the most mountainous. The flatter areas are found in the east, mostly near the borders. Note that “flat” is a relative concept in Austria: even in the flat areas, rolling hills are still common.
-- A map of Austrian **A-roads **can be seen here, following the general trend of increasing in number from east to west. _You can click the image to enlarge it._
-- Austrian **B-roads**, indicated by white text inside of a blue rectangle, also follow the general trend of increasing in number from east to west. An important exception to this are roads 222-230, which are located inside the state of Vienna. _You can click the image to enlarge it._
-- Each Austrian state has its own **unique flag**, shown in the image. _You can click the image to enlarge it._
-- Each Austrian state has its own **unique **bus company, the logo of which can be seen on the side of buses. _You can click the image to enlarge it._
-- Bus stops consisting of **neon-yellow poles** are found in Vorarlberg.
-- These **yellow and white stripes** around poles and signposts are found in Vorarlberg.
-- **White kilometre markers** can be found in Vorarlberg as well as on a road in [western Salzburg](https://maps.app.goo.gl/sDKDbQ2Czn1zkd59A).
-- A large **white** **painted square** in the middle of the road can be found next to kilometre markers in Salzburg.
-- **Green** “[Güterweg](https://de.wikipedia.org/wiki/G%C3%BCterweg)” signs are found in Burgenland.
-- **White** “Güterweg” signs with a **black outline** are mainly found in Upper Austria.
-- In Lower Austria, you may find signs with **yellow and blue sign borders**, corresponding to the [flag of the region](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_Lower_Austria_%28state%29.svg/2560px-Flag_of_Lower_Austria_%28state%29.svg.png).
-- **Vineyards** are limited to the far eastern part of the country. You can find a very precise map [here](https://vineyards.com/photos/maps/Austria%20Wine%20Map.png). Notably, there are a lot of vineyards close to Vienna and around Lake Neusiedl.
-- The **highest parts of the Alps** are found in the west and central parts of the country. The tallest mountains are found in the panhandle of Austria, on the Italian border. These mountains can be recognized by their generally sharper peak and [grander appearance](https://www.google.com/maps/@47.1389055,10.2855153,3a,75y,66.33h,92.53t/data=!3m7!1e1!3m5!1sTDJ_tFCAlBIH4nUIgmkiMw!2e0!5s20200901T000000!7i16384!8i8192?entry=ttu).
-- This unique **tin foil antenna** can be found in western** **Austria, mostly near the Swiss border. NOTE: This antenna is unique to Austria.
 
 ## Spotlight
 

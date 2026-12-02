@@ -3,6 +3,28 @@
 Source: [Plonk It](https://www.plonkit.net/finland), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-08.
 
+## Regional clues
+
+- Finnish regional roads have 3- or 4-digit road numbers. The **first digit** of those road numbers is **region-specific**. These regions are distributed in a rough south-to-north order, starting from 1 in the south to 9 in the north. These road numbers often appear on direction signs. Learning the regions can help with cutting down on scanning time for 5k’s, or give you a rough region to plonk in during quick no move games. NOTE: Major roads with 2-digit road numbers do not adhere to this geographic pattern.
+- Snow poles which have **2 long reflectors** can be found on bigger roads in Lapland. NOTE: They can only be found in coverage from 2023 onward.
+- Finland has a lot of farmlands, but the majority of them are concentrated near the west and south coast.
+- **Wind turbines** are most commonly found along the **west coast** of Finland, with some exceptions.
+- **Small, stunted trees** with spindly, thin trunks are common in northern Finland.
+- **Generation 3 snow coverage **is only found in far northwestern Lapland. NOTE: Be careful: this tip is specifically about regular Generation 3 coverage. Generation 2, 4, and trekker snow coverage can be found elsewhere.
+- The **Swedish language** is common in some coastal areas in the south and the west. In these areas, bilingual Swedish or Finnish texts are common. If you see Swedish language in a Finnish setting, do not guess inland.
+- The [**Sámi languages**](https://en.wikipedia.org/wiki/S%C3%A1mi_languages) are spoken in the far north of Finland. In this region, you can sometimes find bilingual signs with place names in both Finnish and Sámi. Unlike Finnish, its alphabet uses the letter **c**.
+- This slightly **tilted, long antenna** can be found in southwestern Finland. NOTE: Do not mix it up with the straight long antenna.
+- Generation 3 coverage with **no antenna** at all can be found in south-central Finland.
+
+### Åland Islands
+
+- **Åland** is a group of islands off the southwestern coast. It is an autonomous, mostly self-governing region of Finland with its own flag. Though it has a special status, for country streaks purposes it is still counted as part of Finland. NOTE: Åland has no Generation 4 coverage.
+- Åland is **monolingually Swedish**. If you see only Swedish, and no Finnish language, but you suspect that you are in Finland, consider the Åland Islands.
+- Åland roads have two unique aspects that separate them from the rest of Finland: their pavement tends to have a **red tint**, and they have **dashed** outside road lines that resemble those found in Sweden.
+- Licence plates on Åland are white with blue text, making them appear almost completely white on Street View. They are noticeably quite **short** and **lack** the European blue strip on the left side.
+- Some pedestrian signs on Åland have **four stripes**, with the exact same design found in Sweden. Beware that many pedestrian signs will still be the typical Finnish design.
+- Bus stops on Åland include a **white plate** with 4 numbers. Some also include this semicircle sign on top. NOTE: Some bus stops in Mariehamn do not follow this rule.
+
 ## Identifying Finland
 
 - Finland has shorter than normal **white** plates with the standard European **blue strip** on the left. NOTE: Åland has small, [fully white plates](https://goo.gl/maps/UoGQEzJqUPbe5bWX7) with blue lettering.
@@ -28,28 +50,6 @@ Guide updated on plonkit: 2026-08-08.
 - **K-Market** and **S-Market** are two Finnish supermarket chains with recognizable logos. Both chains operate only in Finland. K-Market is sometimes known as K-Supermarket or K-Citymarket.
 - Google used a weird, low-quality camera in Finland. This camera is known as the **official Ari** (or “Shitcam”). It has a wide circular car blur, and can be distinguished from Generation 2 by its lack of a sky halo and often somewhat brownish colours. A good map will not usually include this coverage, but it is good to be aware of its existence, in order to not be caught off-guard by it. NOTE: Within Europe, Finland and Spain are the countries that have the most coverage with this camera. This camera should not be confused with unofficial coverage, which is also common in Finland.
 - Finland also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot. NOTE: All of Northern Europe also has smallcam.
-
-## Regional clues
-
-- Finnish regional roads have 3- or 4-digit road numbers. The **first digit** of those road numbers is **region-specific**. These regions are distributed in a rough south-to-north order, starting from 1 in the south to 9 in the north. These road numbers often appear on direction signs. Learning the regions can help with cutting down on scanning time for 5k’s, or give you a rough region to plonk in during quick no move games. NOTE: Major roads with 2-digit road numbers do not adhere to this geographic pattern.
-- Snow poles which have **2 long reflectors** can be found on bigger roads in Lapland. NOTE: They can only be found in coverage from 2023 onward.
-- Finland has a lot of farmlands, but the majority of them are concentrated near the west and south coast.
-- **Wind turbines** are most commonly found along the **west coast** of Finland, with some exceptions.
-- **Small, stunted trees** with spindly, thin trunks are common in northern Finland.
-- **Generation 3 snow coverage **is only found in far northwestern Lapland. NOTE: Be careful: this tip is specifically about regular Generation 3 coverage. Generation 2, 4, and trekker snow coverage can be found elsewhere.
-- The **Swedish language** is common in some coastal areas in the south and the west. In these areas, bilingual Swedish or Finnish texts are common. If you see Swedish language in a Finnish setting, do not guess inland.
-- The [**Sámi languages**](https://en.wikipedia.org/wiki/S%C3%A1mi_languages) are spoken in the far north of Finland. In this region, you can sometimes find bilingual signs with place names in both Finnish and Sámi. Unlike Finnish, its alphabet uses the letter **c**.
-- This slightly **tilted, long antenna** can be found in southwestern Finland. NOTE: Do not mix it up with the straight long antenna.
-- Generation 3 coverage with **no antenna** at all can be found in south-central Finland.
-
-### Åland Islands
-
-- **Åland** is a group of islands off the southwestern coast. It is an autonomous, mostly self-governing region of Finland with its own flag. Though it has a special status, for country streaks purposes it is still counted as part of Finland. NOTE: Åland has no Generation 4 coverage.
-- Åland is **monolingually Swedish**. If you see only Swedish, and no Finnish language, but you suspect that you are in Finland, consider the Åland Islands.
-- Åland roads have two unique aspects that separate them from the rest of Finland: their pavement tends to have a **red tint**, and they have **dashed** outside road lines that resemble those found in Sweden.
-- Licence plates on Åland are white with blue text, making them appear almost completely white on Street View. They are noticeably quite **short** and **lack** the European blue strip on the left side.
-- Some pedestrian signs on Åland have **four stripes**, with the exact same design found in Sweden. Beware that many pedestrian signs will still be the typical Finnish design.
-- Bus stops on Åland include a **white plate** with 4 numbers. Some also include this semicircle sign on top. NOTE: Some bus stops in Mariehamn do not follow this rule.
 
 ## Spotlight
 

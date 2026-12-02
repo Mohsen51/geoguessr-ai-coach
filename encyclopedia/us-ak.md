@@ -3,16 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/alaska), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-29.
 
-## Identifying Alaska
-
-- The most common and recognisable Alaskan licence plate is **all yellow**. In Generation 4 coverage you can also get a plate with a large orange circle in the middle. Since 2022, Alaska no longer requires front plates.
-- The Alaskan highway shield has an image of the **Big Dipper constellation** on the bottom left.
-- Trees in Alaska are generally **thinner** and have less broad leaves than those seen in the other 49 states.
-- On a lot of the Alaskan coverage you will be able to see tall, **snow covered mountains**.
-- In most of the US, Generation 2 is rare. However, Alaska has a fair amount of **Generation 2 coverage**.
-- Alaska has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front, with the front of the white car being very visible. The blur can also be fully transparent.
-- Alaska is the only state in the US where **shitcam** **coverage **is prevalent. This coverage is lower resolution with more faded colours, compared to other camera generations. Also, a large blur can be seen at the bottom of the page.
-
 ## Region-specific clues
 
 - **Generation 4** coverage in Alaska is concentrated around the city of **Anchorage**.
@@ -23,6 +13,16 @@ Guide updated on plonkit: 2026-10-29.
 - **Aspen trees** ([Populus tremuloides](https://en.wikipedia.org/wiki/Populus_tremuloides)) can be found in lower elevation areas of interior and south-central regions of Alaska. These trees have white bark and rounded leaves.
 - Due to Alaska’s very cold climate; **agricultural fields** are mainly found in the south of the state, mostly in the Matanuska Valley and Kenai Peninsula.
 - The **Alaskan pipeline** which is usually visible from main roads, can be seen at these points. This is an easy way to identify Alaska as there are no similar pipelines in the rest of the US.
+
+## Identifying Alaska
+
+- The most common and recognisable Alaskan licence plate is **all yellow**. In Generation 4 coverage you can also get a plate with a large orange circle in the middle. Since 2022, Alaska no longer requires front plates.
+- The Alaskan highway shield has an image of the **Big Dipper constellation** on the bottom left.
+- Trees in Alaska are generally **thinner** and have less broad leaves than those seen in the other 49 states.
+- On a lot of the Alaskan coverage you will be able to see tall, **snow covered mountains**.
+- In most of the US, Generation 2 is rare. However, Alaska has a fair amount of **Generation 2 coverage**.
+- Alaska has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front, with the front of the white car being very visible. The blur can also be fully transparent.
+- Alaska is the only state in the US where **shitcam** **coverage **is prevalent. This coverage is lower resolution with more faded colours, compared to other camera generations. Also, a large blur can be seen at the bottom of the page.
 
 ## Spotlight
 
