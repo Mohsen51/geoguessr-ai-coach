@@ -1,7 +1,7 @@
 # Uganda (ug)
 
 Source: [Plonk It](https://www.plonkit.net/uganda), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-09-12.
+Guide updated on plonkit: 2026-12-23.
 
 ## Identifying Uganda
 
@@ -35,7 +35,7 @@ Guide updated on plonkit: 2026-09-12.
 - The national park is located near the Kenyan border and has two stretches of paths covered, the first of which is in a **forest **with a fairly steep slope heading upwards to the east. The dirt typically has a very dark red colour.
 - The eastern stretch of path covered is easily recognized by its small **palm-like** trees on an open hilly field and a man following the photographer, who is dressed in green and holding a **rifle**.
 - Queen Elizabeth National Park, north of Lake Edward, is one of the only places in Uganda where you will commonly see dirt which is **not red**. Instead, the dirt will typically be either **brown **or **greyish**.
-- On top of the brown dirt, the national park also contains **large cacti** with many branches going almost straight upwards, resembling the shape of trees.
+- On top of the brown dirt, the national park also contains **large cacti** with many branches going almost straight upwards, resembling the shape of trees. NOTE: This plant can appear elsewhere in Uganda. However, this plant is extremely common in Queen Elizabeth and you can often see multiple of this plant in view.
 - On the northern coverage, it is common to see large, **water-filled craters**. Similar craters cannot be found elsewhere in the country.
 - The **only paved road** with coverage outside Kampala can be found here. The pavement almost entirely lacks the red tinge which is typical for most roads in the country. The road has white, solid outer lines and a yellow middle line. A power line runs parallel to the road, to your east. To your north, you will be able to see hills.
 - **Katwe village** is the only significant settlement outside of Kampala with Street View coverage. NOTE: Much smaller villages, safari lodges and single houses with coverage can be found elsewhere.

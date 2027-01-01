@@ -3,6 +3,12 @@
 Source: [Plonk It](https://www.plonkit.net/andorra), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2023-07-13.
 
+## Regional and parish-specific clues
+
+- **Andorra la Vella** is a capital city surrounded by high mountains, making it recognisable. NOTE: It is the highest European capital with an altitude of 1023 metres.
+- In the capital Andorra la Vella you can often see the **Caldea tower** and the **sky wheel**.
+- **Pas de la Casa**, a touristy city in eastern Andorra, can be easily recognized by the plethora of shops and hotels. As it is located at an altitude of 2080 metres, there are no trees visible on the mountains surrounding it.
+
 ## Identifying Andorra
 
 - Andorran licence plates have an **orange dot** on the left side and can be regularly found throughout the country. NOTE: Within Europe, this plate is unique to Andorra.
@@ -18,12 +24,6 @@ Guide updated on plonkit: 2023-07-13.
 - **Yellow** and **turquoise-green** traffic cones are used in the whole country.
 - Pedestrian signs** **have **8 stripes**. NOTE: Spain is the only other European country that has pedestrian signs with 8 stripes.
 - Andorra has a lot of Generation 2 **snow trekkers**, especially on ski resorts. NOTE: Other countries have snow trekkers as well, but Andorra has the highest amount for its size.
-
-## Regional and parish-specific clues
-
-- **Andorra la Vella** is a capital city surrounded by high mountains, making it recognisable. NOTE: It is the highest European capital with an altitude of 1023 metres.
-- In the capital Andorra la Vella you can often see the **Caldea tower** and the **sky wheel**.
-- **Pas de la Casa**, a touristy city in eastern Andorra, can be easily recognized by the plethora of shops and hotels. As it is located at an altitude of 2080 metres, there are no trees visible on the mountains surrounding it.
 
 ## Community documents
 

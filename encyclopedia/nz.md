@@ -3,21 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/new-zealand), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-08-02.
 
-## Identifying New Zealand
-
-- Bollards in New Zealand have a **red strip** which wraps around the top of the bollard. This strip wraps the whole way around the back and part of the front. The front or back of the bollard often contains a [**thin yellow**** **](https://goo.gl/maps/DLQi1D8i9rwS1hTA9)**or white reflector**. NOTE: These bollards are unique to New Zealand.
-- New Zealand uses **white** licence plates with **black text**, which appears mostly white through the blur. NOTE: Some vehicles have custom licence plates which make the sides of the licence plate appear blue or black.
-- The most common pole type found in New Zealand is made of concrete and has **one long indent** which runs most of the way up the pole. Most concrete poles have small **silver **possum guards. Circular [wooden poles](https://maps.app.goo.gl/e4UYn9u6VSd4wSE36) can also be found, but are less common. You can also see concrete [holey poles](https://maps.app.goo.gl/e3uB7rNoVtCMmrzz8) in New Zealand.
-- **Give-way signs** in New Zealand have a white border and red text. NOTE: Australia’s give-way signs use black text.
-- New Zealand intersections often use give-way triangles **painted** on the road. NOTE: Australia does not use this design.
-- The majority of directional and warning signs in New Zealand are held up by **white posts**. Warning signs are [**diamond-shaped**](https://goo.gl/maps/Yc1aJRudbLkktBBQ8) and painted **yellow**.
-- New Zealand often uses **blue street signs **with white text, particularly in rural areas. While street signs of other colours can be often seen, blue is by far the most common. NOTE: Australia almost never has blue street signs.
-- New Zealand normally uses [**white outer**](https://goo.gl/maps/MqhaDyWhXhWWMwfSA)** road lines**. [Yellow dashed outer](https://goo.gl/maps/iwDpkjx7uvAhDnGm9) road lines can be seen in populated areas. Roads with [no outer lines](https://goo.gl/maps/8LJUn5zfzXnHXmZa8) can be seen on smaller roads. Inner lines are either a single dashed white line or unbroken double **yellow **lines. NOTE: Australia does not have yellow inside lines, apart from regions with snow.
-- New Zealand uses **black-on-yellow** chevrons with a thin black border. [White on black](https://goo.gl/maps/mQzY6iFbA9iufm6N7) chevrons are very rarely used. NOTE: Australia’s chevrons have the same colours, but do not have the border.
-- New Zealand uses **green directional signs. **If the sign is on a state highway, the highway number will always be shown in a **red crest**. NOTE: Brown signs indicate the direction to landmarks, which can be useful when pinpointing.
-- Bridge markers can be found on most paved roads in New Zealand. If the sign is on a state highway, the highway number will always be shown in a **red crest** on a white marker. The yellow marker indicates the name of the river or bridge. NOTE: Some bridge markers indicate very small streams or culverdens which can be hard to find.
-- It is very common to see ferns growing in forested areas in New Zealand.
-
 ## Regional clues
 
 - Two-digit state highway numbers follow a sequential pattern from North to South, making them easy to find. Single digit highways run through large parts of the country, but are easy to remember due to the small number of them. NOTE: Bollards can sometimes have [highway numbers](https://maps.app.goo.gl/HgbJ1hmxCHsPfi6z7) written on them. _You can click on the image to enlarge it._
@@ -72,6 +57,21 @@ Guide updated on plonkit: 2026-08-02.
 
 - This car with a **white and blue** front is mostly found on the North Island. It can occasionally be found In Canterbury and Marlborough, on the South Island.
 - This Street View car features a **white-blue-white** pattern which is **blurred **out, and is mainly found on the South Island or around and north of Auckland.
+
+## Identifying New Zealand
+
+- Bollards in New Zealand have a **red strip** which wraps around the top of the bollard. This strip wraps the whole way around the back and part of the front. The front or back of the bollard often contains a [**thin yellow**** **](https://goo.gl/maps/DLQi1D8i9rwS1hTA9)**or white reflector**. NOTE: These bollards are unique to New Zealand.
+- New Zealand uses **white** licence plates with **black text**, which appears mostly white through the blur. NOTE: Some vehicles have custom licence plates which make the sides of the licence plate appear blue or black.
+- The most common pole type found in New Zealand is made of concrete and has **one long indent** which runs most of the way up the pole. Most concrete poles have small **silver **possum guards. Circular [wooden poles](https://maps.app.goo.gl/e4UYn9u6VSd4wSE36) can also be found, but are less common. You can also see concrete [holey poles](https://maps.app.goo.gl/e3uB7rNoVtCMmrzz8) in New Zealand.
+- **Give-way signs** in New Zealand have a white border and red text. NOTE: Australia’s give-way signs use black text.
+- New Zealand intersections often use give-way triangles **painted** on the road. NOTE: Australia does not use this design.
+- The majority of directional and warning signs in New Zealand are held up by **white posts**. Warning signs are [**diamond-shaped**](https://goo.gl/maps/Yc1aJRudbLkktBBQ8) and painted **yellow**.
+- New Zealand often uses **blue street signs **with white text, particularly in rural areas. While street signs of other colours can be often seen, blue is by far the most common. NOTE: Australia almost never has blue street signs.
+- New Zealand normally uses [**white outer**](https://goo.gl/maps/MqhaDyWhXhWWMwfSA)** road lines**. [Yellow dashed outer](https://goo.gl/maps/iwDpkjx7uvAhDnGm9) road lines can be seen in populated areas. Roads with [no outer lines](https://goo.gl/maps/8LJUn5zfzXnHXmZa8) can be seen on smaller roads. Inner lines are either a single dashed white line or unbroken double **yellow **lines. NOTE: Australia does not have yellow inside lines, apart from regions with snow.
+- New Zealand uses **black-on-yellow** chevrons with a thin black border. [White on black](https://goo.gl/maps/mQzY6iFbA9iufm6N7) chevrons are very rarely used. NOTE: Australia’s chevrons have the same colours, but do not have the border.
+- New Zealand uses **green directional signs. **If the sign is on a state highway, the highway number will always be shown in a **red crest**. NOTE: Brown signs indicate the direction to landmarks, which can be useful when pinpointing.
+- Bridge markers can be found on most paved roads in New Zealand. If the sign is on a state highway, the highway number will always be shown in a **red crest** on a white marker. The yellow marker indicates the name of the river or bridge. NOTE: Some bridge markers indicate very small streams or culverdens which can be hard to find.
+- It is very common to see ferns growing in forested areas in New Zealand.
 
 ## Spotlight
 

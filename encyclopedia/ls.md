@@ -3,6 +3,12 @@
 Source: [Plonk It](https://www.plonkit.net/lesotho), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-04.
 
+## Regional/district-specific clues
+
+- Coverage in Lesotho is **very sparse**, particularly in the southeastern half, where it’s mostly limited to yellow roads. All urban coverage is found in the northwest.
+- Lesotho can be roughly divided into two regions, based on landscape: flat and mountainous. In the **flat region**, the road itself runs through a mostly flat or hilly landscape. “Flat” is a bit of a misnomer, as you will usually still see tabletop-like mountains around you. However they will usually be significantly further away from the road, giving you a more clear line of sight. This “flat” part is the region with the most coverage, settlements and agriculture.
+- Conversely, in the **mountainous part**, the road will usually be directly on the side of the mountain, instead of slightly away from it. The mountains are often large, closer to the road, and covered in green grass. Coverage in the mountainous part of Lesotho is very sparse: there are only 6 main roads (and a couple of very small off-roads) with coverage, meaning that you can learn each road by heart if you feel so inclined.
+
 ## Identifying Lesotho
 
 - All coverage in Lesotho is **Generation 3**. In almost all locations, the back of a **white** Google car without an antenna is visible. NOTE: Among southern African countries, Eswatini, Botswana and South Africa also have the same white car in Generation 3 coverage. While Botswana and Eswatini only have Generation 3 coverage, South Africa also has Generation 2 and Generation 4 coverage. In addition, Generation 3 coverage is somewhat rare in South Africa.
@@ -16,12 +22,6 @@ Guide updated on plonkit: 2026-07-04.
 - Grasslands in Lesotho primarily consist of **short grass**. NOTE: This is mostly useful to distinguish Lesotho from Eswatini, which famously has a lot of tall grass.
 - Many people in Lesotho wear **traditional clothing**. Most recognizably, a lot of people can be seen wearing a [Basotho woollen blanket](https://en.wikipedia.org/wiki/Basotho_blanket).
 - Lesotho is a very rural society. You will often see a lot of **free-roaming livestock** on Lesotho’s roads: most commonly cows, but also horses, donkeys, and other farm animals.
-
-## Regional/district-specific clues
-
-- Coverage in Lesotho is **very sparse**, particularly in the southeastern half, where it’s mostly limited to yellow roads. All urban coverage is found in the northwest.
-- Lesotho can be roughly divided into two regions, based on landscape: flat and mountainous. In the **flat region**, the road itself runs through a mostly flat or hilly landscape. “Flat” is a bit of a misnomer, as you will usually still see tabletop-like mountains around you. However they will usually be significantly further away from the road, giving you a more clear line of sight. This “flat” part is the region with the most coverage, settlements and agriculture.
-- Conversely, in the **mountainous part**, the road will usually be directly on the side of the mountain, instead of slightly away from it. The mountains are often large, closer to the road, and covered in green grass. Coverage in the mountainous part of Lesotho is very sparse: there are only 6 main roads (and a couple of very small off-roads) with coverage, meaning that you can learn each road by heart if you feel so inclined.
 
 ## Spotlight
 

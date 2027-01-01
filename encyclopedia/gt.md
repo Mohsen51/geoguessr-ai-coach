@@ -3,16 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/guatemala), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-05-02.
 
-## Identifying Guatemala
-
-- Guatemala has short licence plates, which when blurred will typically have either a blue tinge, or a hint of green on the left side.
-- This **grey** Street View car with a visible roof rack and side mirrors can be seen on all car coverage in Guatemala. NOTE: The only other tropical country with a similar car is [Laos](https://maps.app.goo.gl/uMGhM4Th1yi9GsaT9). The car used in the [Dominican Republic](https://goo.gl/maps/Hjv6G6xFYJm1F38i6) may look similar, but has thick black stripes on the bars and the mirrors are not visible.
-- Guatemala is a **tropical country**, and is mainly covered by rainforests.
-- Guatemalan architecture mainly consists of pastel painted stone houses, commonly with rusted sheet metal roofs. It is also somewhat common for buildings to be made out of exposed white brick.
-- Similarly to Mexico, Guatemalan roads generally have solid white outer lines with a **single yellow middle line**. Road lines in Guatemala are generally significantly **thinner** than in [Mexico](https://www.google.com/maps/@15.684137,-92.0520015,3a,67.2y,89.22h,61.96t/data=!3m6!1e1!3m4!1sAWSMGxU5u0okOM9sg-Ah0g!2e0!7i16384!8i8192?entry=ttu).
-- Like Mexico, Panama and Costa Rica, Guatemala uses the word “**ALTO**” on stop signs.
-- In Guatemala you will very commonly see poles painted with either **pink**, **green** or a combination of the two.
-
 ## Region-specific clues
 
 - Guatemala has a fairly **low amount of coverage**, particularly in the north. Here you can see which roads are covered.
@@ -29,6 +19,16 @@ Guide updated on plonkit: 2026-05-02.
 - These regions in the south and northeast also have the backwards facing bar. The difference here is that the bottom right bar is **missing** the **thin black cap**, which is present in the other regions.
 - Phone numbers starting with a **2** are unique to Guatemala City.
 - Similarly, phone numbers starting with a **6** are unique to the Guatemala Department. NOTE: Phone numbers starting with 7 are found anywhere except for Guatemala Department, and phones starting with 3, 4 or 5 can be found anywhere in the country.
+
+## Identifying Guatemala
+
+- Guatemala has short licence plates, which when blurred will typically have either a blue tinge, or a hint of green on the left side.
+- This **grey** Street View car with a visible roof rack and side mirrors can be seen on all car coverage in Guatemala. NOTE: The only other tropical country with a similar car is [Laos](https://maps.app.goo.gl/uMGhM4Th1yi9GsaT9). The car used in the [Dominican Republic](https://goo.gl/maps/Hjv6G6xFYJm1F38i6) may look similar, but has thick black stripes on the bars and the mirrors are not visible.
+- Guatemala is a **tropical country**, and is mainly covered by rainforests.
+- Guatemalan architecture mainly consists of pastel painted stone houses, commonly with rusted sheet metal roofs. It is also somewhat common for buildings to be made out of exposed white brick.
+- Similarly to Mexico, Guatemalan roads generally have solid white outer lines with a **single yellow middle line**. Road lines in Guatemala are generally significantly **thinner** than in [Mexico](https://www.google.com/maps/@15.684137,-92.0520015,3a,67.2y,89.22h,61.96t/data=!3m6!1e1!3m4!1sAWSMGxU5u0okOM9sg-Ah0g!2e0!7i16384!8i8192?entry=ttu).
+- Like Mexico, Panama and Costa Rica, Guatemala uses the word “**ALTO**” on stop signs.
+- In Guatemala you will very commonly see poles painted with either **pink**, **green** or a combination of the two.
 
 ## Spotlight
 

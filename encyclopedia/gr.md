@@ -3,6 +3,18 @@
 Source: [Plonk It](https://www.plonkit.net/greece), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-12-31.
 
+## Regional clues
+
+- Greece is a country with many small islands, some with coverage and some without. Furthermore, while mainland Greece and Crete have all three camera generations, this will not be true for most islands. _You can click on the image to enlarge it._
+- Greek **area codes** will always begin with a 2, followed by 1-3 digits determining the area. NOTE: If the third digit is 1, you will be in the largest city of the region, and if the third digit is 9, you will be in the area surrounding that city.
+- The largest **flat agricultural valleys** in Greece are found close to Thessaloniki and Larissa, but smaller flat valleys, where the mountains generally appear closer, can be found in several other areas in the north and centre of the country.
+- The **tallest** Greek mountains are found in the western half of the country, and contain most of the country’s high-altitude mountain roads with coverage.
+- One of the most well-known types of Greek architecture; houses with completely **white walls, blue doors** **and shutters**, is mainly found on the small central Cyclade islands.
+- On many of the central islands you can find a very **barren landscape**, with small bushes and no trees in sight. This tends to be more common on the smaller islands with coverage.
+- **Olive plantations** are found in coastal areas, particularly on Crete and southern Peloponnese.
+- **Citrus plantations** are mainly found in coastal areas, particularly on southern Peloponnese.
+- On Crete, you may find this unique car antenna, with a **slight bulge** at the tip.
+
 ## Identifying Greece
 
 - Greek licence plates are either **all white** or have the **standard European design**, with a blue strip on the left side. Taxis have yellow licence plates.
@@ -26,18 +38,6 @@ Guide updated on plonkit: 2025-12-31.
 - **Red dirt** is very common in Greece. NOTE: Albania also has a lot of red dirt.
 - Greece has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. The blur can also be fully transparent, making it harder to spot.
 - Greece has a lot of **Generation 3 winter and fall** coverage, which tends to look somewhat bleak and depressing.
-
-## Regional clues
-
-- Greece is a country with many small islands, some with coverage and some without. Furthermore, while mainland Greece and Crete have all three camera generations, this will not be true for most islands. _You can click on the image to enlarge it._
-- Greek **area codes** will always begin with a 2, followed by 1-3 digits determining the area. NOTE: If the third digit is 1, you will be in the largest city of the region, and if the third digit is 9, you will be in the area surrounding that city.
-- The largest **flat agricultural valleys** in Greece are found close to Thessaloniki and Larissa, but smaller flat valleys, where the mountains generally appear closer, can be found in several other areas in the north and centre of the country.
-- The **tallest** Greek mountains are found in the western half of the country, and contain most of the country’s high-altitude mountain roads with coverage.
-- One of the most well-known types of Greek architecture; houses with completely **white walls, blue doors** **and shutters**, is mainly found on the small central Cyclade islands.
-- On many of the central islands you can find a very **barren landscape**, with small bushes and no trees in sight. This tends to be more common on the smaller islands with coverage.
-- **Olive plantations** are found in coastal areas, particularly on Crete and southern Peloponnese.
-- **Citrus plantations** are mainly found in coastal areas, particularly on southern Peloponnese.
-- On Crete, you may find this unique car antenna, with a **slight bulge** at the tip.
 
 ## Spotlight
 

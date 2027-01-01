@@ -3,6 +3,10 @@
 Source: [Plonk It](https://www.plonkit.net/bermuda), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2023-11-01.
 
+## Regional clues
+
+- Hamilton is by far the largest town on Bermuda, and as such, the downtown area is distinct due to its many large, densely built **multi-floor buildings**.
+
 ## Identifying Bermuda
 
 - Bermuda is a British overseas territory, located north of the Caribbean sea. As such, it is counted as **the United Kingdom** for country streaks purposes.
@@ -15,10 +19,6 @@ Guide updated on plonkit: 2023-11-01.
 - Most buildings on Bermuda are single family stone houses painted in **pastel colours**. They will almost always have **completely white roofs**.
 - **Palms** are very commonly found on Bermuda.
 - On Bermuda you will never be far away from the ocean, and the water will very often look **distinctly light blue**.
-
-## Regional clues
-
-- Hamilton is by far the largest town on Bermuda, and as such, the downtown area is distinct due to its many large, densely built **multi-floor buildings**.
 
 ## Spotlight
 

@@ -3,6 +3,11 @@
 Source: [Plonk It](https://www.plonkit.net/albania), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-05.
 
+## Regional and county-specific clues
+
+- There are two types of car and camera meta in generation 3 Albania: - Coverage where the Google car has a long antenna and you can see rifts in the sky. - Coverage where the Google car has a short antenna and there are no rifts visible. _You can click on the image to enlarge it. You can also use [this Maps layer](https://www.google.com/maps/d/u/0/viewer?ll=41.11823444009704%2C20.361213161801423&mid=1y5ixAA3bq5FNQrDNfpzSF5Hv80K-BkM&z=8) to look at the coverage in more detail (credits to icraig1205)._
+- Albania is generally a very mountainous country. This map shows the elevation and relief. - Low-lying areas are mostly concentrated in the west, around Shkodër, Tirana and Vlorë. This part of the country is characterised by agricultural flatlands and low, undulating hills. Note that the highland plateau around Korçë in the southeast is also very flat. - The highest mountains can be found in the far north and the far south. In places, these mountains can have an almost alpine look. _You can click on the image to enlarge it._
+
 ## Identifying Albania
 
 - Albanian licence plates either have **blue strips** on both sides or a single **red strip** on the left side. NOTE: Albania is the only European country with red on the left side of the licence plate. Furthermore, Italian licence plates also have blue strips on both sides, however Italian front plates are distinctly shorter.
@@ -23,11 +28,6 @@ Guide updated on plonkit: 2026-07-05.
 - You will see a lot of **cylinder-shaped water tanks** on the roofs of buildings. NOTE: This is less common in Montenegro. Some parts of Turkey also have a lot of similar-looking water tanks.
 - Albania has a lot of **Italian-style buildings**: pastel colours, orange tiled roofs, and blocky shapes with lots of balconies.
 - **Mercedes** is the most popular car brand in Albania, by quite a margin. The specific style of sedan pictured here is particularly common.
-
-## Regional and county-specific clues
-
-- There are two types of car and camera meta in generation 3 Albania: - Coverage where the Google car has a long antenna and you can see rifts in the sky. - Coverage where the Google car has a short antenna and there are no rifts visible. _You can click on the image to enlarge it. You can also use [this Maps layer](https://www.google.com/maps/d/u/0/viewer?ll=41.11823444009704%2C20.361213161801423&mid=1y5ixAA3bq5FNQrDNfpzSF5Hv80K-BkM&z=8) to look at the coverage in more detail (credits to icraig1205)._
-- Albania is generally a very mountainous country. This map shows the elevation and relief. - Low-lying areas are mostly concentrated in the west, around Shkodër, Tirana and Vlorë. This part of the country is characterised by agricultural flatlands and low, undulating hills. Note that the highland plateau around Korçë in the southeast is also very flat. - The highest mountains can be found in the far north and the far south. In places, these mountains can have an almost alpine look. _You can click on the image to enlarge it._
 
 ## Spotlight
 

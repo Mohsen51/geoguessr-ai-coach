@@ -3,6 +3,13 @@
 Source: [Plonk It](https://www.plonkit.net/madeira), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-12-11.
 
+## Regional clues
+
+- The majority of banana plantations are found in the south.
+- The centre-west of the island is home to an **elevated plateau**. It can be recognized by the unusual flatness, misty coverage, and the presence of wind turbines.
+- The road east of the plateau can be recognized by its unique mountain formations and the black-and-yellow guardrail on the side of the road.
+- The eastern tip of the island is very arid with little to no vegetation.
+
 ## Identifying Madeira
 
 - Since Madeira is an autonomous region of Portugal, you will often come across various types of Portuguese infrastructure, such as poles and chevrons.
@@ -26,13 +33,6 @@ Guide updated on plonkit: 2025-12-11.
 - Signposts on Madeira are often striped. NOTE: These are also seen on the Azores.
 - You can sometimes find **free roaming cows** on high-altitude roads on the island, as well as warning signs for those cows. The cows will typically be brown with white spots, contrary to the Azores, where the cows will typically be [black and white](https://maps.app.goo.gl/vsM6TJ2DnHi1vKEG7).
 - Google used a weird, low-quality camera on Madeira, commonly known as the official Ari (or "shitcam"). It has a wide circular car blur and makes the image appear rather gloomy. On Madeira, you will often see the unblurred back of a **white** car. A good map will usually not include this coverage, but it is good to be aware of its existence, in order not to be caught off-guard.
-
-## Regional clues
-
-- The majority of banana plantations are found in the south.
-- The centre-west of the island is home to an **elevated plateau**. It can be recognized by the unusual flatness, misty coverage, and the presence of wind turbines.
-- The road east of the plateau can be recognized by its unique mountain formations and the black-and-yellow guardrail on the side of the road.
-- The eastern tip of the island is very arid with little to no vegetation.
 
 ## Spotlight
 

@@ -3,6 +3,17 @@
 Source: [Plonk It](https://www.plonkit.net/hungary), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-12-27.
 
+## Regional and county-specific clues
+
+- Hungarian phone numbers consist of either 8 or 10 digits. If the number has 8 digits, the first and second digit is the **area code**. And if the number has 10 digits, the third and fourth digit is the area code. The only exception is Budapest, where only the first or third digit, being a 1, respectively is the area code. NOTE: Area codes whose second digit is 0 or 1 are not region specific.
+- The first digit of Hungarian **numbered roads** are ordered in a circle, centred around Budapest. Remembering this system should make it quite easy to find any numbered road.
+- Many Hungarian town names use **local prefixes**, the most common of which are shown in this infographic. Note that some rare exceptions exist. _You can click on the image to enlarge it._
+- If you see a street sign with a **thick metal frame** around it, you are very likely to be in the **western** parts of the country.
+- If you see a **blue** or **green** street sign shaped like an **arrow**, attached to a utility pole or street light, you are likely to be in the county of Szabolcs-Szatmár-Bereg. NOTE: Blue arrow-shaped street signs can also be found in [Dunakeszi](https://www.google.com/maps/@47.6290186,19.1549932,3a,29.7y,151.87h,90.55t/data=!3m6!1e1!3m4!1se_1iRMK0jnxi0R13E9x-8A!2e0!7i16384!8i8192), north of Budapest. However, those are attached to blue sign posts.
+- While the southeastern parts of Hungary are extremely flat, with almost no noticeable hills, the northern and western parts mainly consist of **forested hills and mountains**. The tallest mountains are found in the north, while the southwestern mountains are generally slightly lower.
+- Lake Balaton is one of the largest lakes on mainland Europe, and the **only large lake** visible on street view in Hungary. The area surrounding the lake is moderately hilly, fairly built up and a big tourist destination, with a much higher density of small hotels than almost anywhere else in the country.
+- Unlike most of the Hungarian plains, which is almost entirely cultivated land, the Puszta, centred around Hortobágy National Park, mainly consists of barren and wet, natural grasslands.
+
 ## Identifying Hungary
 
 - Hungary uses **long white** standard European licence plates. Taxi licence plates are **yellow.** In July of 2022, Hungary switched to this new character format, which contains the coat of arms. NOTE: Newer electric vehicles have green plates.
@@ -23,17 +34,6 @@ Guide updated on plonkit: 2025-12-27.
 - The majority of Generation 3 coverage in Hungary was taken **during winter**, resulting in very grey, dead looking coverage. NOTE: This is also common in the Czech Republic and Bulgaria.
 - Hungarian houses are typically made of stone, painted in a light colour and almost always with **red tiled roofs**. Suburban houses are typically only one storeyed, while more central houses may be taller. Houses in town and city centres are often fairly old but well-kept.
 - While Hungarian road lines are all-white, lines on **bicycle lanes** are typically **yellow**.
-
-## Regional and county-specific clues
-
-- Hungarian phone numbers consist of either 8 or 10 digits. If the number has 8 digits, the first and second digit is the **area code**. And if the number has 10 digits, the third and fourth digit is the area code. The only exception is Budapest, where only the first or third digit, being a 1, respectively is the area code. NOTE: Area codes whose second digit is 0 or 1 are not region specific.
-- The first digit of Hungarian **numbered roads** are ordered in a circle, centred around Budapest. Remembering this system should make it quite easy to find any numbered road.
-- Many Hungarian town names use **local prefixes**, the most common of which are shown in this infographic. Note that some rare exceptions exist. _You can click on the image to enlarge it._
-- If you see a street sign with a **thick metal frame** around it, you are very likely to be in the **western** parts of the country.
-- If you see a **blue** or **green** street sign shaped like an **arrow**, attached to a utility pole or street light, you are likely to be in the county of Szabolcs-Szatmár-Bereg. NOTE: Blue arrow-shaped street signs can also be found in [Dunakeszi](https://www.google.com/maps/@47.6290186,19.1549932,3a,29.7y,151.87h,90.55t/data=!3m6!1e1!3m4!1se_1iRMK0jnxi0R13E9x-8A!2e0!7i16384!8i8192), north of Budapest. However, those are attached to blue sign posts.
-- While the southeastern parts of Hungary are extremely flat, with almost no noticeable hills, the northern and western parts mainly consist of **forested hills and mountains**. The tallest mountains are found in the north, while the southwestern mountains are generally slightly lower.
-- Lake Balaton is one of the largest lakes on mainland Europe, and the **only large lake** visible on street view in Hungary. The area surrounding the lake is moderately hilly, fairly built up and a big tourist destination, with a much higher density of small hotels than almost anywhere else in the country.
-- Unlike most of the Hungarian plains, which is almost entirely cultivated land, the Puszta, centred around Hortobágy National Park, mainly consists of barren and wet, natural grasslands.
 
 ## Spotlight
 

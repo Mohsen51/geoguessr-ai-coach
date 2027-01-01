@@ -3,6 +3,15 @@
 Source: [Plonk It](https://www.plonkit.net/montenegro), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-05.
 
+## Regional and municipality-specific clues
+
+- Although rifts are common in generation 3 Montenegro coverage, coastal rounds **will almost never **have them. By the coast, there will be a [short antenna](https://goo.gl/maps/d7Fvp2NzZw37CxyFA) with no rifts. There will be a [long antenna](https://goo.gl/maps/Zpu6fUJ5o3LkTtxZ6) with rifts inland. NOTE: An exception to this is the area around the coastal villages of Utjeha and Dobra Voda.
+- Green, **agricultural valleys** with deforested hills to make way for farmland are most commonly seen in the north.
+- The Bay of Kotor has a **touristy and populated** feel to it, with many people dressed in swimwear. A distinct [steep, rocky ridge](https://goo.gl/maps/Sj5ENoJMcprLyLzWA) can also be seen.
+- **Dry mountains** with a lack of trees are seen around Podgorica, and to the south of it. Vineyards are also commonly seen in this region.
+- **Pine forests** can be found in the north and a small area north of Nikšić, but most commonly in the **east**.
+- Durmitor National Park can be recognized by a distinct landscape consisting of **grassy, treeless mountains** with a high-altitude feel. The town of [Žabljak](https://goo.gl/maps/ityFp93bD3WQweCq5) is situated in this national park, and can be recognized by the landscape but also by the [unique](https://goo.gl/maps/1dyUEW1YaCgDS1SU9) [architecture](https://goo.gl/maps/wQFbfwF88LLTbie77).
+
 ## Identifying Montenegro
 
 - Montenegro uses the standard European plate with a blue strip, and the Montenegro coat of arms on a **red circle**. The red circle is visible through the blur. NOTE: The white section of Albanian licence plates do not have a red circle.
@@ -14,15 +23,6 @@ Guide updated on plonkit: 2026-07-05.
 - Montenegro is the only Balkan country where you’ll commonly see both [A-type](https://goo.gl/maps/fZCnn3jPH4By45ph7) and [B-type](https://goo.gl/maps/w9hnQsjxxJS2TbT1A) guardrails. NOTE: For a good overview of European guardrails, see [this infographic](/images/montenegro/europeguardrail.png).
 - Montenegro uses simple **round concrete** or wooden poles.
 - ‘**Rifts**’ can uncommonly be seen in Montenegrin generation 3 coverage, due to poor stitching. NOTE: Rifts are also common in Albania, and can rarely be seen in various other countries.
-
-## Regional and municipality-specific clues
-
-- Although rifts are common in generation 3 Montenegro coverage, coastal rounds **will almost never **have them. By the coast, there will be a [short antenna](https://goo.gl/maps/d7Fvp2NzZw37CxyFA) with no rifts. There will be a [long antenna](https://goo.gl/maps/Zpu6fUJ5o3LkTtxZ6) with rifts inland. NOTE: An exception to this is the area around the coastal villages of Utjeha and Dobra Voda.
-- Green, **agricultural valleys** with deforested hills to make way for farmland are most commonly seen in the north.
-- The Bay of Kotor has a **touristy and populated** feel to it, with many people dressed in swimwear. A distinct [steep, rocky ridge](https://goo.gl/maps/Sj5ENoJMcprLyLzWA) can also be seen.
-- **Dry mountains** with a lack of trees are seen around Podgorica, and to the south of it. Vineyards are also commonly seen in this region.
-- **Pine forests** can be found in the north and a small area north of Nikšić, but most commonly in the **east**.
-- Durmitor National Park can be recognized by a distinct landscape consisting of **grassy, treeless mountains** with a high-altitude feel. The town of [Žabljak](https://goo.gl/maps/ityFp93bD3WQweCq5) is situated in this national park, and can be recognized by the landscape but also by the [unique](https://goo.gl/maps/1dyUEW1YaCgDS1SU9) [architecture](https://goo.gl/maps/wQFbfwF88LLTbie77).
 
 ## Spotlight
 

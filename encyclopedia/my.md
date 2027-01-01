@@ -1,22 +1,7 @@
 # Malaysia (my)
 
 Source: [Plonk It](https://www.plonkit.net/malaysia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-08-27.
-
-## Identifying Malaysia
-
-- Malaysian licence plates are **black** and generally have **two** white sections. These are visible even when blurred. NOTE: Indonesian licence plates can also be black, but they will have **three** white sections.
-- Malaysia frequently uses **double white** centre lines on its two-lane roads. It is the only Southeast Asian country to do so.
-- These **thick yellow bars** are also almost exclusive to Malaysia. NOTE: You can very rarely see similar patterns in [Hong Kong](https://maps.app.goo.gl/PSUAhJVM8bCQUhH36) and the [United Kingdom](https://maps.app.goo.gl/BKn4346rfTwJj3L26).
-- Electricity poles in Malaysia often have **black** or **white** stickers on them. Sometimes you will also find red-and-white or red-and-blue stripes below the black sticker.
-- **BERHENTI** stop signs and **BERI LALUAN** yield signs are both unique to Malaysia.
-- Malaysian bollards will often have the colours **black**, **white**, **grey** and **red**. Here are three examples of typical Malaysian bollards. NOTE: There can be multiple varieties of these bollards, but the layout is mostly the same.
-- This is a typical Malaysian directional sign. **Hexagonal yellow **highway shields** **are unique to Malaysia.
-- Malaysian kilometre markers have a unique **white-and-blue **colour scheme. Note that the hexagon shields are often visible.
-- The **Malay language** uses the Latin script. It is very closely related to Indonesian. These two languages are practically indistinguishable for people who do not speak either.
-- In contrast to neighbouring Indonesia, **Chinese characters** are often seen in Malaysia. In fact, 24.6% of the Malaysian population is of Chinese descent.
-- Signposts in Malaysia almost always have **black-and-white** **stripes**. NOTE: Within Asia, these posts are also found in Sri Lanka, Bhutan, India, Nepal and Bangladesh. Make sure to check other clues before guessing.
-- **Black-and-white **curbs are commonly found in Malaysia. NOTE: Many other countries in Asia can also have black-and-white curbs.
+Guide updated on plonkit: 2026-12-06.
 
 ## Regional and state-specific clues
 
@@ -37,7 +22,22 @@ Guide updated on plonkit: 2026-08-27.
 - **Yellow street name signs** with a black outline are specific to the state of Johor. NOTE: This **arrow-shaped** street sign, regardless of its colour, is exclusive to Malaysia. NOTE: Yellow signs are also found in southern [Negeri Sembilan](https://maps.app.goo.gl/HG89SePzMd5WWheo6), however only the tip of the arrow will be black.
 - **Green** street signs that form an arrow shape and have a **yellow hexagonal symbol **with the letters** JKR** on the left side are found in Sabah.
 - Assuming you are on Borneo: the state of Sabah is **very mountainous**, and much of the coverage is on mountain roads like this one. NOTE: Sarawak generally has flatter roads. Even if you see mountains, they will usually be at a [distance](https://goo.gl/maps/5VrnWWJCBfNgREaP7).
-- These **isolated rock formations**, rising abruptly from an otherwise flat landscape, can be found near the Thai border in Perlis state.
+- These **isolated karst formations**, rising abruptly from an otherwise flat landscape, can be found near the Thai border in Perlis state.
+
+## Identifying Malaysia
+
+- Malaysian licence plates are **black** and generally have **two** white sections. These are visible even when blurred. NOTE: Indonesian licence plates can also be black, but they will have **three** white sections.
+- Malaysia frequently uses **double white** centre lines on its two-lane roads. It is the only Southeast Asian country to do so.
+- These **thick yellow bars** are also almost exclusive to Malaysia. NOTE: You can very rarely see similar patterns in [Hong Kong](https://maps.app.goo.gl/PSUAhJVM8bCQUhH36) and the [United Kingdom](https://maps.app.goo.gl/BKn4346rfTwJj3L26).
+- Electricity poles in Malaysia often have **black** or **white** stickers on them. Sometimes you will also find red-and-white or red-and-blue stripes below the black sticker.
+- **BERHENTI** stop signs and **BERI LALUAN** yield signs are both unique to Malaysia.
+- Malaysian bollards will often have the colours **black**, **white**, **grey** and **red**. Here are three examples of typical Malaysian bollards. NOTE: There can be multiple varieties of these bollards, but the layout is mostly the same.
+- This is a typical Malaysian directional sign. **Hexagonal yellow **highway shields** **are unique to Malaysia.
+- Malaysian kilometre markers have a unique **white-and-blue **colour scheme. Note that the hexagon shields are often visible.
+- The **Malay language** uses the Latin script. It is very closely related to Indonesian. These two languages are practically indistinguishable for people who do not speak either.
+- In contrast to neighbouring Indonesia, **Chinese characters** are often seen in Malaysia. In fact, 24.6% of the Malaysian population is of Chinese descent.
+- Signposts in Malaysia almost always have **black-and-white** **stripes**. NOTE: Within Asia, these posts are also found in Sri Lanka, Bhutan, India, Nepal and Bangladesh. Make sure to check other clues before guessing.
+- **Black-and-white **curbs are commonly found in Malaysia. NOTE: Many other countries in Asia can also have black-and-white curbs.
 
 ## Spotlight
 

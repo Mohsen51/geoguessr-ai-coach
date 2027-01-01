@@ -1,26 +1,7 @@
 # Costa Rica (cr)
 
 Source: [Plonk It](https://www.plonkit.net/costa-rica), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-06-20.
-
-## Identifying Costa Rica
-
-- Costa Rica’s Generation 4 imagery was captured using a large **white pickup truck**. In many locations, it is either fully or partially visible, but can occasionally be entirely blurred out. There is an antenna attached to the front of the car. NOTE: The Panamanian truck is almost always [fully blurred out](https://maps.app.goo.gl/SXjYfDTrfFwZTWLs8). The truck used in [Ecuador](https://maps.app.goo.gl/dSweUPGTkgTasq9B7) does not have an antenna.
-- Costa Rican licence plates are typically short and white with **blue text**, giving them a light blue tint through the blur.
-- Costa Rica is a mostly** lush tropical country**, with rolling hills, agricultural lowlands, peaky volcanoes running through the centre of the country, as well as dense rainforests dotted around.
-- Costa Rican architecture is less colonial than that of Panama. Few houses have proper tiled roofs, with dark red sheet metal or dark red plastic tiles being more common. Buildings typically have **pastel-coloured concrete walls** and are usually either a low **single-family** house or **boxy two-storey** structure. They are often heavily guarded with **fences **and **barred windows**, to the point that it can be hard to even see a building on many streets.
-- Like in most of Latin America, **Spanish** is the official language of Costa Rica. NOTE: In Brazil, they speak Portuguese.
-- Like in Mexico, Panama and Guatemala, Costa Rican stop signs display the word **“ALTO”**. NOTE: Stop signs in [Panama](https://goo.gl/maps/LaAjCE36HSZziiCg8) use a thicker font. Furthermore, in the rest of Spanish Latin America they say “PARE”.
-- Red taxis are the standard in Costa Rica. NOTE: Panama uses yellow taxis.
-- Costa Rica uses **long silver insulators**. NOTE: Panama uses a variety of insulators, some of which are also [long silver insulators](https://maps.app.goo.gl/fVdRraxxpbLSgzWdA), they also use [short silver](https://maps.app.goo.gl/15arUFZ8Zi7XbEii7), [long black](https://maps.app.goo.gl/Ch37q5EZoLi7Xe9z9), [UFO](https://maps.app.goo.gl/GbzUD5YTpd9RXAb27) and [white mushroom](https://maps.app.goo.gl/2fAxTEEveNTe6Pdd9) insulators. Additionally, Brazil can have long silver insulators. Lastly, Ecuador uses UFO and mushroom insulators.
-- One of the most common pole tops is an even crossbar with uneven insulators, meaning there is one on one side and two on the other. Additionally, the crossbar is further down on the pole than usual. NOTE: 2 on 1 insulator poles with a low crossbar can also be found in Panama. However, poles in Costa Rica usually feature support bars, while this is much more rare on [Panamanian poles.](https://maps.app.goo.gl/nUBSxGGYTvWqCygu8)
-- Poles that have a single insulator attached to the side at the top of the pole are commonly found in Costa Rica.
-- Utility poles in Costa Rica feature a lamp with a blue dot on the top, similarly to other Latin American countries like Panama, Colombia and Brazil.
-- Also common is this thin metal crossbar that is bent 90 degrees to form an L-shape. NOTE: Also commonly found in Panama, Colombia and Ecuador. However, poles with crossbars are generally not as common in Panama as they are in Costa Rica.
-- Many road signs have a distinct **cross **on the back. This is most common on diamond-shaped warning signs, while others are mostly attached regularly. NOTE: Signs in Colombia almost always have a cross at the back, but they use white signposts.
-- The equivalent of a bollard in Costa Rica would be these vertical **orange boards** with **3 black circles** on them.
-- Electricity counters in Costa Rica are circular and often have a big metal box alongside them. NOTE: Circular counters may be found in other North American countries, most notably Mexico.
-- Imperial beer ads with its** black eagle mascot** are a common sight in Costa Rica.
+Guide updated on plonkit: 2026-12-29.
 
 ## Regional and province-specific clues
 
@@ -33,7 +14,7 @@ Guide updated on plonkit: 2026-06-20.
 - Poles are sometimes marked with large [black](https://maps.app.goo.gl/VcCnYBtpTctWDzPj8) or [white](https://maps.app.goo.gl/BLrafkVmtcoLRzqMA) stickers, containing multiple lines of text. The **first digit **of the topmost number is province-specific. _For more specific information, please see this research _[document](https://docs.google.com/presentation/d/1v0JPX6oGBOsDQ8x68jGbO3LpWcwU9UcNn9GV3bcwW1M/edit?slide=id.g3790a800eb2_0_129#slide=id.g3790a800eb2_0_129)_ created by L’Heureux Traité._
 - Asymmetrical pole tops with one insulator on one side of the pole and two on the other are found in and around San José. NOTE: Fully asymmetrical pole tops with all insulators on one side of the pole can be found all across the country.
 - Pole attachments consisting of numbers made out of wires are found in central Alajuela and over the border in Heredia province.
-- **White pole plates** with black lettering are specific to the Greater Metropolitan Area. They are usually attached to the pole using metal bands, although these may sometimes be [missing](https://maps.app.goo.gl/QbxrouQ556tLVWo29).
+- **White pole plates** with black lettering are specific to the Greater San José Metropolitan Area. They are usually attached to the pole using metal bands, although these may sometimes be [missing](https://maps.app.goo.gl/QbxrouQ556tLVWo29).
 - Usually blue lettering forming a P-XXXXX code with or without the accompanying white background can be found in western Cartago province.
 - Small black stickers with a **QR code** on the bottom can be seen around Corralillo, south of San José.
 - Yellow pole paint that is** tall** and has **3 sections** with numbers is mainly found in Puntarenas and southern Alajuela provinces.
@@ -66,6 +47,25 @@ Guide updated on plonkit: 2026-06-20.
 - Larger irrigation canals exist in the area south of Bagaces and Cañas in Guanacaste province.
 - Houses on stilts are mostly found on the northeastern coast.
 - The antenna can occasionally be seen **folded down**, predominantly in the north and northeast of the country.
+
+## Identifying Costa Rica
+
+- Costa Rica’s Generation 4 imagery was captured using a large **white pickup truck**. In many locations, it is either fully or partially visible, but can occasionally be entirely blurred out. There is an antenna attached to the front of the car. NOTE: The Panamanian truck is almost always [fully blurred out](https://maps.app.goo.gl/SXjYfDTrfFwZTWLs8). The truck used in [Ecuador](https://maps.app.goo.gl/dSweUPGTkgTasq9B7) does not have an antenna.
+- Costa Rican licence plates are typically short and white with **blue text**, giving them a light blue tint through the blur.
+- Costa Rica is a mostly** lush tropical country**, with rolling hills, agricultural lowlands, peaky volcanoes running through the centre of the country, as well as dense rainforests dotted around.
+- Costa Rican architecture is less colonial than that of Panama. Few houses have proper tiled roofs, with dark red sheet metal or dark red plastic tiles being more common. Buildings typically have **pastel-coloured concrete walls** and are usually either a low **single-family** house or **boxy two-storey** structure. They are often heavily guarded with **fences **and **barred windows**, to the point that it can be hard to even see a building on many streets.
+- Like in most of Latin America, **Spanish** is the official language of Costa Rica. NOTE: In Brazil, they speak Portuguese.
+- Like in Mexico, Panama and Guatemala, Costa Rican stop signs display the word **“ALTO”**. NOTE: Stop signs in [Panama](https://goo.gl/maps/LaAjCE36HSZziiCg8) use a thicker font. Furthermore, in the rest of Spanish Latin America they say “PARE”.
+- Red taxis are the standard in Costa Rica. NOTE: Panama uses yellow taxis.
+- Costa Rica uses **long silver insulators**. NOTE: Panama uses a variety of insulators, some of which are also [long silver insulators](https://maps.app.goo.gl/fVdRraxxpbLSgzWdA), they also use [short silver](https://maps.app.goo.gl/15arUFZ8Zi7XbEii7), [long black](https://maps.app.goo.gl/Ch37q5EZoLi7Xe9z9), [UFO](https://maps.app.goo.gl/GbzUD5YTpd9RXAb27) and [white mushroom](https://maps.app.goo.gl/2fAxTEEveNTe6Pdd9) insulators. Additionally, Brazil can have long silver insulators. Lastly, Ecuador uses UFO and mushroom insulators.
+- One of the most common pole tops is an even crossbar with uneven insulators, meaning there is one on one side and two on the other. Additionally, the crossbar is further down on the pole than usual. NOTE: 2 on 1 insulator poles with a low crossbar can also be found in Panama. However, poles in Costa Rica usually feature support bars, while this is much more rare on [Panamanian poles.](https://maps.app.goo.gl/nUBSxGGYTvWqCygu8)
+- Poles that have a single insulator attached to the side at the top of the pole are commonly found in Costa Rica.
+- Utility poles in Costa Rica feature a lamp with a blue dot on the top, similarly to other Latin American countries like Panama, Colombia and Brazil.
+- Also common is this thin metal crossbar that is bent 90 degrees to form an L-shape. NOTE: Also commonly found in Panama, Colombia and Ecuador. However, poles with crossbars are generally not as common in Panama as they are in Costa Rica.
+- Many road signs have a distinct **cross **on the back. This is most common on diamond-shaped warning signs, while others are mostly attached regularly. NOTE: Signs in Colombia almost always have a cross at the back, but they use white signposts.
+- The equivalent of a bollard in Costa Rica would be these vertical **orange boards** with **3 black circles** on them.
+- Electricity counters in Costa Rica are circular and often have a big metal box alongside them. NOTE: Circular counters may be found in other North American countries, most notably Mexico.
+- Imperial beer ads with its** black eagle mascot** are a common sight in Costa Rica.
 
 ## Spotlight
 

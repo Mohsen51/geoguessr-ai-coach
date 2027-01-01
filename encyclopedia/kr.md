@@ -3,6 +3,15 @@
 Source: [Plonk It](https://www.plonkit.net/south-korea), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-30.
 
+## Region-specific clues
+
+- South Korea has fairly limited and **very spotty coverage**. Other than large highways, most of the coverage is concentrated in and around major cities.
+- **Area codes** in South Korea increase to the south, from 02 in the north, to 064 on Jeju. It is also notable that Seoul has the only two-digit area code in the country.
+- **Generation 2** coverage is almost exclusively found in Seoul and Busan. It can also be found on a couple of highways outside the cities, however almost all of that coverage has been overwritten.
+- A **small camera** can be seen mounted above the brake light on the Street View car on coverage northeast of Seoul and around Pohang.
+- Jeju is a **volcanic island** with a lot of dark volcanic dirt, where you can also often see volcanoes in the distance.
+- Jeju also has a lot of **rock walls**, made of **dark** volcanic rocks.
+
 ## Identifying South Korea
 
 - South Korea uses a variety of different licence plates. - Pre-2006 plates are short and **green**. These will still show up in the street view coverage. - Post-2006 plates are **white** for private vehicles, and **yellow** for commercial vehicles. These can be long and short.
@@ -24,15 +33,6 @@ Guide updated on plonkit: 2026-10-30.
 - The South Korean landscape is predominantly **mountainous**. It is very rare to not see at least some hills or mountains in the distance. Even in the flat areas, you can almost always see elevation on the horizon.
 - **Red brick** is a very common building material in South Korea.
 - Many buildings have **traditional tiled roofs** like these. These often have decorative elements on the corners, and tend to have sides that curve slightly upwards. Blue roofs are quite common.
-
-## Region-specific clues
-
-- South Korea has fairly limited and **very spotty coverage**. Other than large highways, most of the coverage is concentrated in and around major cities.
-- **Area codes** in South Korea increase to the south, from 02 in the north, to 064 on Jeju. It is also notable that Seoul has the only two-digit area code in the country.
-- **Generation 2** coverage is almost exclusively found in Seoul and Busan. It can also be found on a couple of highways outside the cities, however almost all of that coverage has been overwritten.
-- A **small camera** can be seen mounted above the brake light on the Street View car on coverage northeast of Seoul and around Pohang.
-- Jeju is a **volcanic island** with a lot of dark volcanic dirt, where you can also often see volcanoes in the distance.
-- Jeju also has a lot of **rock walls**, made of **dark** volcanic rocks.
 
 ## Spotlight
 

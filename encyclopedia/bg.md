@@ -3,6 +3,19 @@
 Source: [Plonk It](https://www.plonkit.net/bulgaria), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-18.
 
+## Region-specific clues
+
+- The Balkan mountains cut across Bulgaria and divide the country in two distinct halves. North of them, you will find a mostly flat area that goes all the way to the border with Romania. The Rhodope Mountains start close to Sofia and run South-East into Greece. In them you will find the highest peaks of Bulgaria. Between both mountain ranges you will find the second biggest flat area of Bulgaria. The westernmost part of the country usually features many small valleys surrounded by hills and small mountains.
+- Area codes in Bulgaria are one of the best clues to regionguess urban rounds. Conveniently, they are ordered by first digit, so just learning the first digit can yield high results with little effort. Numbers between parentheses in the map are area codes from a neighbouring province that frequently spill into that one. Codes next to a small dot represent area codes unique to the province capital.
+- The towering mountains of Pirin and Rila National Parks can be recognised by the tall pyramid-shaped peaks, and can be seen from a few different vantage points in Blagoevgrad, Kyustendil and Sofia Provinces.
+- Wind turbines are most common in Dobrich Province, and usually towards the coast.
+- Buildings with features similar to Alpine architecture, such as **white walls** with **brown wooden details** are commonly found in and around the Smoljan region in the south.
+- Locations with an invisible Generation 4 Street View car can be found along the North and West borders of Bulgaria, as well as the northern half of the coast.
+- A **red** Generation 4 Street View car is mostly found in central and southeastern Bulgaria. This car can be found with and [without](https://goo.gl/maps/JUqTZr8YLVTmX22U9) an antenna.
+- Generation 3 coverage with a piece of **tape** on a **short antenna** can be commonly found in the eastern part of Bulgaria. NOTE: Tape antennas can very rarely appear in other provinces, the only provinces where it’s never found are Vratsa, Montana, Pazardzhik and Smolyan.
+- Generation 3 locations with a **taped long antenna **and visible white car can be found in Stara Zagora, and rarely a few small roads in Plovdiv and Burgas. NOTE: This combination of car and antenna can be found more commonly in other European countries as well. Make sure to use other clues.
+- This antenna with unpeeled tape at the top, resulting in a bulkier antenna tip, can be found in the Varna Province. Coverage with this antenna is exclusively in March, resulting in a dead winter look.
+
 ## Identifying Bulgaria
 
 - Bulgarian licence plates have the typical European design, with the blue strip on the left.
@@ -23,19 +36,6 @@ Guide updated on plonkit: 2026-07-18.
 - Bulgaria generally has fairly **poor-quality roads**, with many small cracks and occasionally potholes.
 - Most houses in Bulgaria have orange tiled roofs, with distinct **patches of **[**mortar**](https://en.wikipedia.org/wiki/Mortar_(masonry)) along the corner tiles. Famously, Bulgarian roofs often seem **poorly constructed**: the roof tiles and mortar tend to be uneven, especially when compared to other European countries.
 - Metallic trash bins with this shape are very common in Bulgaria. NOTE: This style of bin is also common in Turkey and other balkan countries such as Serbia, Albania and North Macedonia.
-
-## Region-specific clues
-
-- The Balkan mountains cut across Bulgaria and divide the country in two distinct halves. North of them, you will find a mostly flat area that goes all the way to the border with Romania. The Rhodope Mountains start close to Sofia and run South-East into Greece. In them you will find the highest peaks of Bulgaria. Between both mountain ranges you will find the second biggest flat area of Bulgaria. The westernmost part of the country usually features many small valleys surrounded by hills and small mountains.
-- Area codes in Bulgaria are one of the best clues to regionguess urban rounds. Conveniently, they are ordered by first digit, so just learning the first digit can yield high results with little effort. Numbers between parentheses in the map are area codes from a neighbouring province that frequently spill into that one. Codes next to a small dot represent area codes unique to the province capital.
-- The towering mountains of Pirin and Rila National Parks can be recognised by the tall pyramid-shaped peaks, and can be seen from a few different vantage points in Blagoevgrad, Kyustendil and Sofia Provinces.
-- Wind turbines are most common in Dobrich Province, and usually towards the coast.
-- Buildings with features similar to Alpine architecture, such as **white walls** with **brown wooden details** are commonly found in and around the Smoljan region in the south.
-- Locations with an invisible Generation 4 Street View car can be found along the North and West borders of Bulgaria, as well as the northern half of the coast.
-- A **red** Generation 4 Street View car is mostly found in central and southeastern Bulgaria. This car can be found with and [without](https://goo.gl/maps/JUqTZr8YLVTmX22U9) an antenna.
-- Generation 3 coverage with a piece of **tape** on a **short antenna** can be commonly found in the eastern part of Bulgaria. NOTE: Tape antennas can very rarely appear in other provinces, the only provinces where it’s never found are Vratsa, Montana, Pazardzhik and Smolyan.
-- Generation 3 locations with a **taped long antenna **and visible white car can be found in Stara Zagora, and rarely a few small roads in Plovdiv and Burgas. NOTE: This combination of car and antenna can be found more commonly in other European countries as well. Make sure to use other clues.
-- This antenna with unpeeled tape at the top, resulting in a bulkier antenna tip, can be found in the Varna Province. Coverage with this antenna is exclusively in March, resulting in a dead winter look.
 
 ## Spotlight
 
