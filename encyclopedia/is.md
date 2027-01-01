@@ -3,22 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/iceland), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-30.
 
-## Identifying Iceland
-
-- The Generation 4 coverage was captured with **red** and **white** pickup trucks, which have been well blurred.
-- The Generation 3 Google car in Iceland is a **white** **car** with a **long antenna**.
-- Icelandic licence plates are **fully white with blue characters**. Unlike most of Europe, the plates do not feature a blue strip on the left. It can be hard to see the blue of the characters through the blur of the plates.
-- Iceland has unique **yellow bollards **with a white reflector. These bollards are extremely common and can be found throughout the country on almost every section of rural road.
-- Iceland often looks **barren and treeless**. Most regions have a dark grey soil consisting mostly of volcanic rocks. NOTE: Due to the lack of trees, the landscape in Iceland does not look like anywhere else in Northern Europe.
-- Iceland is a very **geologically active** country, where plate tectonics and volcanic processes have shaped the landscape. As a result, many regions are rugged, mountainous and a sight to behold. In addition, strange and bewildering landscapes can be found all over, such as geothermal lakes, lava fields, rift valleys, and towering rock formations.
-- The road direction signs of Iceland are **yellow**. They usually have a white inset box that shows the road numbers. If the inset box has a dashed border, the number listed refers to a nearby road, not the road you are currently on. NOTE: Direction signs for very local destinations, such as farmsteads, typically have different background colours: blue or white.
-- Icelandic pedestrian signs feature **four stripes** and often have a **slight yellow tint**. NOTE: Iceland is the only European country that uses pedestrian signs with a yellow background.
-- The Icelandic language contains a couple of **unique letters**. These are some of the most recognizable ones: ð þ and æ. Vowels can have the following accents: á é í ó ö ú ý. The uppercase version of ð is Ð. NOTE: ð is also found in the Faroese language. æ is found in Danish, Norwegian and Faroese.
-- Iceland’s street signs use a white background and black text. They often have a **thin metal rim** and are attached to lampposts or traffic lights.
-- Iceland has **all-white** road lines. Outside lines, if present, can be either solid or, more rarely, dashed lines. NOTE: Iceland has no yellow road lines. If you see yellow road lines in a Nordic environment, consider Norway or Finland.
-- Icelandic chevrons are **black with yellow arrows**. NOTE: Norway and Finland have similarly coloured chevrons. Sweden, on the other hand, has unique blue and yellow chevrons.
-- Just like Sweden and Finland, Icelandic signs feature a **yellow background**.
-
 ## Regional and county-specific clues
 
 - Iceland is rather sparsely covered. The southwest region has the densest coverage. Only a few interior roads are covered. _You can click on the image to enlarge it. Alternatively, you can look at the coverage in more detail [on this site](https://sv-map.netlify.app#base=roadmap&cov=official&zoom=7&center=65.0373021778563%2C-18.04504783126836)._
@@ -40,6 +24,22 @@ Guide updated on plonkit: 2026-07-30.
 ### Car Meta
 
 - Iceland can be split in half depending on the colour of the pickup truck, with red being found in the southwest, and white being found in the northeast.
+
+## Identifying Iceland
+
+- The Generation 4 coverage was captured with **red** and **white** pickup trucks, which have been well blurred.
+- The Generation 3 Google car in Iceland is a **white** **car** with a **long antenna**.
+- Icelandic licence plates are **fully white with blue characters**. Unlike most of Europe, the plates do not feature a blue strip on the left. It can be hard to see the blue of the characters through the blur of the plates.
+- Iceland has unique **yellow bollards **with a white reflector. These bollards are extremely common and can be found throughout the country on almost every section of rural road.
+- Iceland often looks **barren and treeless**. Most regions have a dark grey soil consisting mostly of volcanic rocks. NOTE: Due to the lack of trees, the landscape in Iceland does not look like anywhere else in Northern Europe.
+- Iceland is a very **geologically active** country, where plate tectonics and volcanic processes have shaped the landscape. As a result, many regions are rugged, mountainous and a sight to behold. In addition, strange and bewildering landscapes can be found all over, such as geothermal lakes, lava fields, rift valleys, and towering rock formations.
+- The road direction signs of Iceland are **yellow**. They usually have a white inset box that shows the road numbers. If the inset box has a dashed border, the number listed refers to a nearby road, not the road you are currently on. NOTE: Direction signs for very local destinations, such as farmsteads, typically have different background colours: blue or white.
+- Icelandic pedestrian signs feature **four stripes** and often have a **slight yellow tint**. NOTE: Iceland is the only European country that uses pedestrian signs with a yellow background.
+- The Icelandic language contains a couple of **unique letters**. These are some of the most recognizable ones: ð þ and æ. Vowels can have the following accents: á é í ó ö ú ý. The uppercase version of ð is Ð. NOTE: ð is also found in the Faroese language. æ is found in Danish, Norwegian and Faroese.
+- Iceland’s street signs use a white background and black text. They often have a **thin metal rim** and are attached to lampposts or traffic lights.
+- Iceland has **all-white** road lines. Outside lines, if present, can be either solid or, more rarely, dashed lines. NOTE: Iceland has no yellow road lines. If you see yellow road lines in a Nordic environment, consider Norway or Finland.
+- Icelandic chevrons are **black with yellow arrows**. NOTE: Norway and Finland have similarly coloured chevrons. Sweden, on the other hand, has unique blue and yellow chevrons.
+- Just like Sweden and Finland, Icelandic signs feature a **yellow background**.
 
 ## Spotlight
 

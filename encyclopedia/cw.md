@@ -3,6 +3,10 @@
 Source: [Plonk It](https://www.plonkit.net/curacao), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-09.
 
+## Regional  clues
+
+- The western half of Curaçao is characterised by a semi-arid **rural** **landscape** with green, but dry hills. Houses are spread apart, with the roads in the west quite narrow in width.
+
 ## Identifying Curaçao
 
 - Curaçao is a constituent country in the Kingdom of the Netherlands located north of western Venezuela in the Caribbean Sea. As such, for country streaks purposes, it is counted as the Netherlands.
@@ -14,10 +18,6 @@ Guide updated on plonkit: 2026-10-09.
 - Blue street signs attached to the top of **yellow signposts** are common in Curaçao.
 - **White and black** striped traffic light posts can be seen in urban areas.
 - Wooden poles with **three horizontal**, **alternating** insulators are common. NOTE: These poletops can also be found in Brazil, South Africa, and Eswatini.
-
-## Regional  clues
-
-- The western half of Curaçao is characterised by a semi-arid **rural** **landscape** with green, but dry hills. Houses are spread apart, with the roads in the west quite narrow in width.
 
 ## Spotlight
 

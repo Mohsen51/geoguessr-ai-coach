@@ -3,6 +3,14 @@
 Source: [Plonk It](https://www.plonkit.net/eswatini), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-29.
 
+## Regional clues
+
+- Montane grasslands with **long golden grass** and a mountainous landscape are typical of Western Eswatini. NOTE: Long grass can be found in almost all areas of Eswatini. This clue refers specifically to the pristine golden colour most commonly seen in the Western highlands.
+- **Pine tree plantations** are found in select areas in the West of the country. NOTE: Similar plantations can also be found in South Africa.
+- This distinct region in the central South of the country, mostly along the MR9, can be recognized by the dark, overwhelming **greenness** and **tall wooded mountains**. NOTE: If you are struggling to see why this is unique, try comparing this to other areas of the country, which are more “golden” and light-coloured.
+- You can recognise this region in the east of the country thanks to the **unusual flatness** and the mountains often visible in the distance.
+- **Sugar cane **is grown in several areas along the Eastern border.
+
 ## Identifying Eswatini
 
 - Eswatini’s landscape is known for its **green, wooded hills** and **tall golden grass**. NOTE: In contrast, Lesotho’s mountains are typically barren, and long grass is not a common sight there.
@@ -12,14 +20,6 @@ Guide updated on plonkit: 2026-10-29.
 - All of Eswatini was covered by a **white** Google car without an antenna. NOTE: Within Africa, this car can also be found in South Africa, Lesotho and Botswana.
 - Licence plates in Eswatini are **long** and **green at the bottom**. NOTE: These may look similar to certain South African plates. Make sure to refer to other clues before guessing.
 - **Concrete bus shelters** are a common sight on roads in Eswatini.
-
-## Regional clues
-
-- Montane grasslands with **long golden grass** and a mountainous landscape are typical of Western Eswatini. NOTE: Long grass can be found in almost all areas of Eswatini. This clue refers specifically to the pristine golden colour most commonly seen in the Western highlands.
-- **Pine tree plantations** are found in select areas in the West of the country. NOTE: Similar plantations can also be found in South Africa.
-- This distinct region in the central South of the country, mostly along the MR9, can be recognized by the dark, overwhelming **greenness** and **tall wooded mountains**. NOTE: If you are struggling to see why this is unique, try comparing this to other areas of the country, which are more “golden” and light-coloured.
-- You can recognise this region in the east of the country thanks to the **unusual flatness** and the mountains often visible in the distance.
-- **Sugar cane **is grown in several areas along the Eastern border.
 
 ## Spotlight
 

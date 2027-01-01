@@ -3,18 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/jordan), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-08-06.
 
-## Identifying Jordan
-
-- Coverage in Jordan was taken by a **black** Google car, without a red brake light. NOTE: Jordan is the only Middle Eastern country where a black Google car without an antenna or a red brake light can be found.
-- Jordanian licence plates are **white** and can be long or short. Commercial transport vehicles, such as taxis, have a distinctive **green strip** on the left. NOTE: In the Middle East, the green strip is only found in Jordan. The UAE also uses long white plates. Israel however only uses yellow licence plates. In Palestine, both white domestic and yellow Israeli plates are common.
-- The official language used in Jordan is **Arabic** and can be identified by its lines and dots. NOTE: Unlike the UAE, Jordan does not have English writing on most commercial signs. This can be helpful to distinguish the two countries.
-- Roads in Jordan typically feature **yellow outside** and **white middle **lines. NOTE: Other Middle Eastern countries such as the UAE and Israel can also have these road lines. Make sure to check other clues before guessing.
-- Jordanian chevrons are **white with red arrows**. NOTE: You can use chevrons to distinguish between Jordan and Israel: the Israeli chevrons are black with white arrows.
-- These are three common electricity poles that you will find in Jordan. Rounded concrete poles have either a **diagonal support** or consist of three horizontal **Y pole tops.** You may additionally see thin, two support metal poles with three vertical coils.
-- Jordan is a **very arid** country, with limited vegetation and a lot of almost completely lifeless desert. The lushest parts will still only have the look of an [arid Mediterranean landscape](https://maps.app.goo.gl/zvmGEnAftHUVwb6N9).
-- Most buildings in Jordan are made of **bright sandstone bricks** and have flat roofs. NOTE: Similar sandstone bricks are also common in [Jerusalem](https://maps.app.goo.gl/asRSSgsgJHajzb9N6) and in [the West Bank](https://maps.app.goo.gl/MSSFNKXV4ux3cFhq8).
-- On occasion, the road quality in Jordan is reflective of its age. Roads are well travelled and can be in poor condition. The heat has caused the asphalt to buckle, creating **warped cracks** in the road. NOTE: In general, the road quality as a whole tends to be worse than Israel.
-
 ## Regional and governorate-specific clues
 
 - Jordan only has Street View coverage in the **far** **western part** of the country. Coverage is limited to bigger towns and main roads in this area. NOTE: Coverage ends just north of Jerash. Even though Irbid is the second largest city of Jordan, it has zero official coverage. In the south, coverage extends all the way to the coastal town of Aqaba, but not south of it.
@@ -28,6 +16,18 @@ Guide updated on plonkit: 2024-08-06.
 - This arid rolling hill valley is located near the almost dried out river of Wadi al Hasa on Highway 35. The rock is **rounded and smooth,** with a single lane highway running through the center.
 - For a large majority of Highway 80 and its turns, this **divided valley road** is surrounded by **large, rigid mountains.** When turning onto the stretch of road leading to Aqaba, the mountains level off. NOTE: The road direction of Highway 80 is east to west, as opposed to Highway 15, which runs north to south.
 - This long stretch of **jagged mountains** can be found on the eastern to southern side of Aqaba.
+
+## Identifying Jordan
+
+- Coverage in Jordan was taken by a **black** Google car, without a red brake light. NOTE: Jordan is the only Middle Eastern country where a black Google car without an antenna or a red brake light can be found.
+- Jordanian licence plates are **white** and can be long or short. Commercial transport vehicles, such as taxis, have a distinctive **green strip** on the left. NOTE: In the Middle East, the green strip is only found in Jordan. The UAE also uses long white plates. Israel however only uses yellow licence plates. In Palestine, both white domestic and yellow Israeli plates are common.
+- The official language used in Jordan is **Arabic** and can be identified by its lines and dots. NOTE: Unlike the UAE, Jordan does not have English writing on most commercial signs. This can be helpful to distinguish the two countries.
+- Roads in Jordan typically feature **yellow outside** and **white middle **lines. NOTE: Other Middle Eastern countries such as the UAE and Israel can also have these road lines. Make sure to check other clues before guessing.
+- Jordanian chevrons are **white with red arrows**. NOTE: You can use chevrons to distinguish between Jordan and Israel: the Israeli chevrons are black with white arrows.
+- These are three common electricity poles that you will find in Jordan. Rounded concrete poles have either a **diagonal support** or consist of three horizontal **Y pole tops.** You may additionally see thin, two support metal poles with three vertical coils.
+- Jordan is a **very arid** country, with limited vegetation and a lot of almost completely lifeless desert. The lushest parts will still only have the look of an [arid Mediterranean landscape](https://maps.app.goo.gl/zvmGEnAftHUVwb6N9).
+- Most buildings in Jordan are made of **bright sandstone bricks** and have flat roofs. NOTE: Similar sandstone bricks are also common in [Jerusalem](https://maps.app.goo.gl/asRSSgsgJHajzb9N6) and in [the West Bank](https://maps.app.goo.gl/MSSFNKXV4ux3cFhq8).
+- On occasion, the road quality in Jordan is reflective of its age. Roads are well travelled and can be in poor condition. The heat has caused the asphalt to buckle, creating **warped cracks** in the road. NOTE: In general, the road quality as a whole tends to be worse than Israel.
 
 ## Spotlight
 

@@ -3,6 +3,11 @@
 Source: [Plonk It](https://www.plonkit.net/macau), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-02-07.
 
+## Regional clues
+
+- **Dense** apartment buildings with gridded, **narrow streets** and cars parked on both sides can be found in this region in the northern half of Macau.
+- A **hilly,** **rural** region of Macau can be found in the south. Roads are narrow, winding up hills with trees on both sides. A helpful clue are the lamp posts, which are commonly seen. When this area appears in a world map, it can be confusing to newer players, as there are very few language or architecture clues available. The washed out early Generation 2 coverage can help with identifying it as being located in Macau.
+
 ## Identifying Macau
 
 - Macau is a **Special Administrative Region of China**, so for country streaks purposes, it is counted as China.
@@ -12,11 +17,6 @@ Guide updated on plonkit: 2024-02-07.
 - Due to Macau’s history as a Portuguese colony, **Portuguese language** can commonly be seen, especially on storefronts, along with Chinese.
 - These **white** street signs with a **blue border** around the Chinese and Portuguese text are unique to Macau.
 - **Gambling** is legal in Macau and its biggest source of revenue (50% of its GDP). As a result, you will see a lot of casinos and advertisements for gambling. The casinos often have very extravagant, kitsch designs. Due to how old the Generation 2 is, many newer casinos can be seen [under construction](https://goo.gl/maps/sQsjXjEBhpx79hV77).
-
-## Regional clues
-
-- **Dense** apartment buildings with gridded, **narrow streets** and cars parked on both sides can be found in this region in the northern half of Macau.
-- A **hilly,** **rural** region of Macau can be found in the south. Roads are narrow, winding up hills with trees on both sides. A helpful clue are the lamp posts, which are commonly seen. When this area appears in a world map, it can be confusing to newer players, as there are very few language or architecture clues available. The washed out early Generation 2 coverage can help with identifying it as being located in Macau.
 
 ## Spotlight
 

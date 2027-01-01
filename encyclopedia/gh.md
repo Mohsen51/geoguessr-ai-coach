@@ -3,6 +3,17 @@
 Source: [Plonk It](https://www.plonkit.net/ghana), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-06-22.
 
+## Regional clues
+
+- The coverage in Ghana is **limited **and easy to memorize, as most of it was taken on its main roads and in major cities. The most dense coverage is located in the south, around the cities of Accra and Kumasi.
+- The majority of generation 4 coverage is close to Accra or Kumasi, with only a few major roads being covered.
+- This map shows the distribution of **paved and unpaved roads** across the country. _You can click on the image to enlarge it._
+- Ghana features 3 distinct types of tape on the google car: In the southwest, you can find the ‘[unpeeled tape](https://www.google.com/maps/@5.0031389,-2.025501,3a,17.5y,227.34h,35.62t/data=!3m6!1e1!3m4!1s62SoTE21Q6VCvYwLPIrzhA!2e0!7i13312!8i6656)’, which is essentially a mostly **intact tape**, which is not peeling off. In the east and north, you can find the ‘[peeled tape](https://goo.gl/maps/aCFqaQwVS6q6zmqh7)’, which unlike the ‘unpeeled tape’, is slightly **peeled off**. North of Kumasi, and west of Tamale, you can find this ‘[scotched tape](https://goo.gl/maps/zZadCxUZeGzku5QS8)’, which has two distinct **white spots** on the left side of the tape.
+- Northern Ghana features a **savannah** landscape, which can be identified by its dry soil and less dense vegetation.
+- **Tall mountain ranges **in Ghana are typically seen near Lake Volta in the highlighted area. NOTE: Mountain ranges to the east are more common in the area near Togo.
+- **Dense forests** in Ghana are typically found in the southwest and east. You will usually see many naturally occurring palm** **trees, making the two regions recognizable.
+- **Tall palm trees** are commonly found** **along the coast. Most of them are located in the west.
+
 ## Identifying Ghana
 
 - All regular road** generation 3** coverage in Ghana was made with a unique Google car. It has a visible roof rack with a piece of **black tape** on the right end of the front bar. In addition, the hood of the car is usually visible, showing a street view car wrapping that features a **red rectangle** and some other recognizable elements. Normally, this unique car is all you need to identify Ghana. NOTE: Several natural reserves were covered with different unique cars.
@@ -14,17 +25,6 @@ Guide updated on plonkit: 2026-06-22.
 - Ghana typically uses **wooden **poles with **3 insulators** on a metallic crossbar. NOTE: Kenya has a similar [pole](https://maps.app.goo.gl/Wn9yQGnjHhFSLjG37).
 - Ghana is a patriotic** **country, and you can often see things painted in the national **flag’s colours**: red, yellow, green, and sometimes including the black star.
 - **Black and white **striped signposts in Ghana are typically seen in cities. On rural roads, you will mostly see classic, non-painted, metal signposts. NOTE: Black and white signposts can be seen in other countries as well. Make sure to look at other clues before guessing.
-
-## Regional clues
-
-- The coverage in Ghana is **limited **and easy to memorize, as most of it was taken on its main roads and in major cities. The most dense coverage is located in the south, around the cities of Accra and Kumasi.
-- The majority of generation 4 coverage is close to Accra or Kumasi, with only a few major roads being covered.
-- This map shows the distribution of **paved and unpaved roads** across the country. _You can click on the image to enlarge it._
-- Ghana features 3 distinct types of tape on the google car: In the southwest, you can find the ‘[unpeeled tape](https://www.google.com/maps/@5.0031389,-2.025501,3a,17.5y,227.34h,35.62t/data=!3m6!1e1!3m4!1s62SoTE21Q6VCvYwLPIrzhA!2e0!7i13312!8i6656)’, which is essentially a mostly **intact tape**, which is not peeling off. In the east and north, you can find the ‘[peeled tape](https://goo.gl/maps/aCFqaQwVS6q6zmqh7)’, which unlike the ‘unpeeled tape’, is slightly **peeled off**. North of Kumasi, and west of Tamale, you can find this ‘[scotched tape](https://goo.gl/maps/zZadCxUZeGzku5QS8)’, which has two distinct **white spots** on the left side of the tape.
-- Northern Ghana features a **savannah** landscape, which can be identified by its dry soil and less dense vegetation.
-- **Tall mountain ranges **in Ghana are typically seen near Lake Volta in the highlighted area. NOTE: Mountain ranges to the east are more common in the area near Togo.
-- **Dense forests** in Ghana are typically found in the southwest and east. You will usually see many naturally occurring palm** **trees, making the two regions recognizable.
-- **Tall palm trees** are commonly found** **along the coast. Most of them are located in the west.
 
 ## Spotlight
 

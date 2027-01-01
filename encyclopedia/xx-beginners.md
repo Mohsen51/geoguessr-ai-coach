@@ -1,7 +1,7 @@
 # Beginner's Guide to Geoguessr (xx-beginners)
 
 Source: [Plonk It](https://www.plonkit.net/beginners-guide), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-10-30.
+Guide updated on plonkit: 2026-12-30.
 
 > While Geoguessr once was just a fun novelty game to pass the time, it now has a strong playerbase that spends a lot of time practising and researching in order to make the best guesses possible. This can make learning Geoguessr seem like a daunting task, particularly since most popular content creators are very experienced players that frequently use very in-depth and obscure clues.
 

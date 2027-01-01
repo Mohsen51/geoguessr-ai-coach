@@ -1,20 +1,7 @@
 # Australia (au)
 
 Source: [Plonk It](https://www.plonkit.net/australia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-08-09.
-
-## Identifying Australia
-
-- **Gum trees (eucalyptus)** are by far the most common type of tree in Australia. Their bark is typically light-coloured, with puffy puffy clusters of leaves. NOTE: Their look may vary significantly, depending on your location within the country. More details can be found in the region-guessing section.
-- Australian bollards are white, with a **red reflector** on the front, and a grey reflector on the back. NOTE: New Zealand uses a bollard where the red reflector wraps around the back, meaning the reflector goes from end to end while the Australian one stops in the middle.
-- Australia drives on the **left**. NOTE: A handful of other countries also drive on the left. See [this](/images/australia/rightleftdrive.png) infographic for more information.
-- Australia uses almost exclusively **white road lines**, with a few rare exceptions in alpine regions such as Mount Kosciuszko and Mount Hotham. NOTE: If you are considering guessing in Australia, but see yellow outside lines or a yellow middle line, you will probably be in South Africa or New Zealand respectively. Note that New Zealand can have all white road lines as well.
-- Outside lines in Australia sometimes feature **rumble strips** that look like small white stripes perpendicular to the road line. NOTE: Northern Territory roads very rarely have rumble strips. !!In addition, you can find similar rumble strips in New Zealand.
-- **Give-way signs** in Australia have a white border and black text. NOTE: New Zealand’s give-way signs use red, instead of black, text. Give-way signs are very rarely seen in South Africa.
-- Australia uses **white on black** and **black on yellow** chevrons. NOTE: Chevrons in New Zealand use the same colours, but the yellow ones will have a thin [black border](https://maps.app.goo.gl/biUUqnrPGEgyF2HFA) and often, a speed limit.
-- **Green **signs with white arrows on either side can be seen at intersections which show nearby towns or cities. A number indicating the number of **kilometres **away the town can sometimes be seen. NOTE: Whereas Australian highways have alphanumeric names (e.g. A2, C222), highways in New Zealand are represented as a number on a [red crest](https://goo.gl/maps/BvKMsNeuFMqAUriLA).
-- Australian speed limit signs have black text in a red circle on a large white **rectangle**. NOTE: New Zealand speed limit signs normally do not have the white rectangular background.
-- A **long** antenna can be seen in Generation 3 coverage.
+Guide updated on plonkit: 2026-12-23.
 
 ## Regional and state-specific clues
 
@@ -58,7 +45,7 @@ Guide updated on plonkit: 2026-08-09.
 - New South Wales is the only state to use **red ‘No Stopping’ signs**. NOTE: All other states use white versions.
 - The white ‘No Stopping’ and ‘No Parking’ signs that** include text** are unique to the Australian Capital Territory.
 - **White **directional signs can only be found in Tasmania.
-- Roads that start with the letter **‘C’ **are only found in Victoria and Tasmania. In addition, South Australia has some C roads near the border with Victoria. NOTE: Since these are smaller and less major roads, Generation 1 or 2 is common.
+- Roads that start with the letter **‘C’ **are only found in Victoria and Tasmania. In addition, South Australia has some C roads near the border with Victoria.
 - Within Australia, a speed limit of **130 km/h** can only be found in the Northern Territory.
 - Some ‘Keep Left’ signs in New South Wales, Queensland, and the Northern Territory use this thinner version, which does **not **include an arrow.
 - Traffic lights with a **white outline** around the frame are found in the eastern and western states of WA, QLD, NSW, ACT and Tas. Traffic lights without a border are found in the remaining, central states.
@@ -73,6 +60,19 @@ Guide updated on plonkit: 2026-08-09.
 - **Generation 2** **cannot** be found in the Northern Territory.
 - Australia is home to dozens of **rare Google cars**, which can usually be found in natural reserves. Most rare Google cars with **snorkels **are located in New South Wales and the Australian Capital Territory. The [snorkels](https://en.wikipedia.org/wiki/Vehicle_snorkel) are dark grey or black extensions to the side of the car, to keep the engine dry when submerged in water. NOTE: The only snorkels outside NSW and ACT are found on two cars in Western Australia ([1](https://goo.gl/maps/wFgk2iGZBaQLe2nN8) and [2](https://goo.gl/maps/Em5BHeArvFHzkiJ29)). _GeoHints has a complete overview of all rare cars, which can be found on [this page](https://geohints.com/meta/googleVehicles/cars)._
 - For country streak purposes, Christmas Island and Cocos (Keeling) Islands **are counted** as part of Australia. For example, clicking Australia on Christmas Island counts as a country streak. These islands have **unique cars** which makes them easily identifiable. _Plonk It has a more in-depth guide to Christmas Island [here](https://www.plonkit.net/christmas-island)._ _Plonk It has a more in-depth guide to Cocos (Keeling) Islands [here](https://www.plonkit.net/cocos-islands)._
+
+## Identifying Australia
+
+- **Gum trees (eucalyptus)** are by far the most common type of tree in Australia. Their bark is typically light-coloured, with very puffy clusters of leaves. NOTE: Their look may vary significantly, depending on your location within the country. More details can be found in the region-guessing section.
+- Australian bollards are white, with a **red reflector** on the front, and a grey reflector on the back. NOTE: New Zealand uses a bollard where the red reflector wraps around the back, meaning the reflector goes from end to end while the Australian one stops in the middle.
+- Australia drives on the **left**. NOTE: A handful of other countries also drive on the left. See [this](/images/australia/rightleftdrive.png) infographic for more information.
+- Australia uses almost exclusively **white road lines**, with a few rare exceptions in alpine regions such as Mount Kosciuszko and Mount Hotham. NOTE: If you are considering guessing in Australia, but see yellow outside lines or a yellow middle line, you will probably be in South Africa or New Zealand respectively. Note that New Zealand can have all white road lines as well.
+- Outside lines in Australia sometimes feature **rumble strips** that look like small white stripes perpendicular to the road line. NOTE: Northern Territory roads very rarely have rumble strips. !!In addition, you can find similar rumble strips in New Zealand.
+- **Give-way signs** in Australia have a white border and black text. NOTE: New Zealand’s give-way signs use red, instead of black, text. Give-way signs are very rarely seen in South Africa.
+- Australia uses **white on black** and **black on yellow** chevrons. NOTE: Chevrons in New Zealand use the same colours, but the yellow ones will have a thin [black border](https://maps.app.goo.gl/biUUqnrPGEgyF2HFA) and often, a speed limit.
+- **Green **signs with **white arrows** on one or both sides can be seen at intersections, showing nearby towns or cities and possibly a highway name. Sometimes, a [number](https://maps.app.goo.gl/qfLcjgAbsdzv6rLU7) will be displayed indicating how many kilometres away the town displayed is from the location of the sign. NOTE: Whereas Australian highways have alphanumeric names (e.g. A2, C222), highways in New Zealand are represented as a number on a [red crest](https://goo.gl/maps/BvKMsNeuFMqAUriLA).
+- Australian speed limit signs have black text in a red circle on a large white **rectangle**. NOTE: New Zealand speed limit signs normally do not have the white rectangular background.
+- A **long** antenna can be seen in Generation 3 coverage.
 
 ## Spotlight
 

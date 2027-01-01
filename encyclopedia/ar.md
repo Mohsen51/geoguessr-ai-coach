@@ -1,20 +1,7 @@
 # Argentina (ar)
 
 Source: [Plonk It](https://www.plonkit.net/argentina), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-08-08.
-
-## Identifying Argentina
-
-- Argentina uses two types of licence plates: a black one, which will be visible on street view with a **black dot** in the middle, and a white one with a **blue bar** at the top. NOTE: The black dot can only be found on Argentinian licence plates, while the blue bar can be found in Brazil as well.
-- Argentina has a **black** Google car in Generation 3 coverage. NOTE: Within South America, only Argentina, Peru and Uruguay have a black Google car.
-- Argentina also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. NOTE: Peru, Brazil and Argentina are the only South American countries with smallcam.
-- Round concrete poles sustaining three electricity lines in an **alternating pattern** are very common in Argentina. **Doubled up poles** like in the second image is also a good clue for Argentina. NOTE: Similar doubled concrete poles can occasionally be found throughout [Bolivia](https://goo.gl/maps/9soPnAuBufSD1GmH7).
-- Wooden poles are somewhat common in Argentina, they can be found either with a crossbar or without. NOTE: Wooden A-frame poles in South America are only found in Argentina.
-- Argentina typically uses **white-and-red** chevrons. NOTE: Argentina is the only American country with these chevrons.
-- Road lines in Argentina are mainly dashed** white**, double** yellow** or a mix in between.
-- Argentinian kilometre markers are typically white with a **black strip** displaying the road number at the top. NOTE: The markers on national highways are indicated with RN, while RP indicates a provincial highway. National highways will be labelled white on the map, while provincial highways will be labelled green.
-- **Yellow and red rectangular reflectors** can often be seen on Argentinian guardrails. NOTE: Within South America, they can also be found in Uruguay.** **However, Uruguayan guardrails can be differentiated from Argentinian guardrails by the shape of their [support](/images/argentina/argentinauruguay_guardrailsupport.jpg).
-- While Argentina features a plethora of different landscapes, most of the country is relatively flat, mostly treeless, and sparsely populated. In the absence of better clues, you should consider Argentina when you see landscapes like this with a very “wide open”, desolate feel.
+Guide updated on plonkit: 2026-12-13.
 
 ## Regional and province-specific clues
 
@@ -28,7 +15,7 @@ Guide updated on plonkit: 2026-08-08.
 - **Flat** and **barren** landscapes like this are typically found in central southern Argentina.
 - If you see this kind of vegetation with **flat grass** and a low number of bushes, you are almost certainly in the state of Tierra del Fuego or southeastern Santa Cruz.
 - The majority of **tree plantations** in Argentina are located in the Entre Rios province. NOTE: Uruguay and southern Brazil have them as well. Make sure to look at other clues before guessing.
-- **Beech forests** are commonly found in the state of Tierra del Fuego.
+- **Southern Beech forests** are commonly found in the state of Tierra del Fuego. Southern Beech trees typically have **smooth bark** with distinctive **small leaves**.
 - [Coperinicia alba](https://en.wikipedia.org/wiki/Copernicia_alba), also known as the Caranday Wax Palm,** **have short, **fan-like leaves **that tend to grow in low-density, single-species forests. Most common in Formosa, they can also be found in Chaco, Corrientes and northern Santa Fe.
 - [Trithrinax Campestris](https://en.wikipedia.org/wiki/Trithrinax_campestris), or the caranday palm, not to be confused with the Caranday Wax Palm, is a rustic palm native to the Sierras de Córdoba with a broader distribution in San Luis and northern mountainous Argentina. It can be identified by its compact fan-like leaves** **with a trunk hidden by a **coat of dead-leaves.**
 - The [Butia yatay palm](https://en.wikipedia.org/wiki/Butia_yatay)** **has arching, [pinnate leaves](https://en.wikipedia.org/wiki/Pinnation) and often grows at an incline with varying heights. It is most common in Corrientes and Parque Nacional El Palmar, Entre Rios.
@@ -48,6 +35,19 @@ Guide updated on plonkit: 2026-08-08.
 - **White** **vertical pole stickers** with several **digits** can be found in Tucumán.
 - You can find these unique markers on **provincial roads** in Cordoba.
 - T-Junctions in La Pampa sometimes have these **yellow rectangular signs**, with a chevron pattern on the bottom, and the Road Number(s) above, with an arrow on both sides.
+
+## Identifying Argentina
+
+- Argentina uses two types of licence plates: a black one, which will be visible on street view with a **black dot** in the middle, and a white one with a **blue bar** at the top. NOTE: The black dot can only be found on Argentinian licence plates, while the blue bar can be found in Brazil as well.
+- Argentina has a **black** Google car in Generation 3 coverage. NOTE: Within South America, only Argentina, Peru and Uruguay have a black Google car.
+- Argentina also has Generation 4 “smallcam” coverage, which is mounted lower than regular Generation 4 and has a relatively big circular blur with a small protrusion at the front. NOTE: Argentina, Brazil, Peru and Uruguay are the only South American countries with smallcam.
+- Round concrete poles sustaining three electricity lines in an **alternating pattern** are very common in Argentina. **Doubled up poles** like in the second image is also a good clue for Argentina. NOTE: Similar doubled concrete poles can occasionally be found throughout [Bolivia](https://goo.gl/maps/9soPnAuBufSD1GmH7).
+- Wooden poles are somewhat common in Argentina, they can be found either with a crossbar or without. NOTE: Wooden A-frame poles in South America are only found in Argentina.
+- Argentina typically uses **white-and-red** chevrons. NOTE: Argentina is the only American country with these chevrons.
+- Road lines in Argentina are mainly dashed** white**, double** yellow** or a mix in between.
+- Argentinian kilometre markers are typically white with a **black strip** displaying the road number at the top. NOTE: The markers on national highways are indicated with RN, while RP indicates a provincial highway. National highways will be labelled white on the map, while provincial highways will be labelled green.
+- **Yellow and red rectangular reflectors** can often be seen on Argentinian guardrails. NOTE: Within South America, they can also be found in Uruguay.** **However, Uruguayan guardrails can be differentiated from Argentinian guardrails by the shape of their [support](/images/argentina/argentinauruguay_guardrailsupport.jpg).
+- While Argentina features a plethora of different landscapes, most of the country is relatively flat, mostly treeless, and sparsely populated. In the absence of better clues, you should consider Argentina when you see landscapes like this with a very “wide open”, desolate feel.
 
 ## Spotlight
 

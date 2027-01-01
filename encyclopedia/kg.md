@@ -3,17 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/kyrgyzstan), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-02-06.
 
-## Identifying Kyrgyzstan
-
-- Licence plates in Kyrgyzstan have a **red strip** on them. NOTE: Licence plates with red strips can sometimes be seen in Albania and very rarely in the UAE.
-- Kyrgyzstan can be recognised from the **silver car** and **four bars** that are visible. All coverage is Generation 3. NOTE: No other country with a similar landscape has a similar Street View car.
-- The Kyrgyz script is similar to Russian. However, the Cyrillic script used for Kyrgyz includes additional characters not found in Russian Cyrillic, such as: - Ө - Ү - Ң
-- All of Kyrgyzstan was covered during the **winter months**, so many of the trees will lack leaves, the landscape will be quite drab, and you can see snow in many parts of Kyrgyzstan.
-- In Kyrgyzstan, you will often see trees and concrete poles that are **painted white** on the bottom.
-- Kyrgyzstan uses these simple white bollards with a diagonal black stripe near the top.
-- These kilometre markers with a **red-and white** triangle pattern are unique to Kyrgyzstan.
-- The majority of Kyrgyzstan’s population is Muslim. Hence, you will see a lot of **mosques** throughout the country.
-
 ## Regional clues
 
 - The coverage in Kyrgyzstan is very limited. So learning which roads are covered will help you improve a lot. _You can click on the image to enlarge it._
@@ -30,6 +19,17 @@ Guide updated on plonkit: 2026-02-06.
 - **Divided roads** are mostly concentrated in and around the capital, Bishkek. A major divided highway runs from Bishkek to Balykchy in the east. NOTE: The cities marked on the map also have at least one divided road.
 - Lake Issyk Kul is the **biggest body of water** in Kyrgyzstan. You will often be able to spot it on the roads north and south of the lake. Sometimes it will be obscured by buildings or trees, but the lack of any mountains in the direction of the lake will be a good clue. NOTE: There are two other significant bodies of water that can be seen from the road: the [Toktogul Reservoir](https://goo.gl/maps/ay9ZJWwV3ZNPLviu6) and [Lake Song-Kul](https://goo.gl/maps/zgw4obnegxGGkWSPA). With a bit of practice, you can reliably distinguish these from Issyk Kul however.
 - These northern roads have a considerable amount of **snow**, and the sky is generally bright. The individual sections of these roads are discussed in more detail in step 3. NOTE: There is also snow coverage in the south. However, you can use the mirror to distinguish these roads.
+
+## Identifying Kyrgyzstan
+
+- Licence plates in Kyrgyzstan have a **red strip** on them. NOTE: Licence plates with red strips can sometimes be seen in Albania and very rarely in the UAE.
+- Kyrgyzstan can be recognised from the **silver car** and **four bars** that are visible. All coverage is Generation 3. NOTE: No other country with a similar landscape has a similar Street View car.
+- The Kyrgyz script is similar to Russian. However, the Cyrillic script used for Kyrgyz includes additional characters not found in Russian Cyrillic, such as: - Ө - Ү - Ң
+- All of Kyrgyzstan was covered during the **winter months**, so many of the trees will lack leaves, the landscape will be quite drab, and you can see snow in many parts of Kyrgyzstan.
+- In Kyrgyzstan, you will often see trees and concrete poles that are **painted white** on the bottom.
+- Kyrgyzstan uses these simple white bollards with a diagonal black stripe near the top.
+- These kilometre markers with a **red-and white** triangle pattern are unique to Kyrgyzstan.
+- The majority of Kyrgyzstan’s population is Muslim. Hence, you will see a lot of **mosques** throughout the country.
 
 ## Spotlight
 

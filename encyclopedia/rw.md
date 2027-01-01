@@ -3,6 +3,17 @@
 Source: [Plonk It](https://www.plonkit.net/rwanda), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-07-17.
 
+## Regional clues
+
+- Rwanda has **quite limited coverage**: street view is limited to Kigali, and a couple of other patches elsewhere in Rwanda. NOTE: Coverage is being sporadically released, so click the link below to view an up-to-date map. _You can check out the coverage in detail on [this site](https://sv-map.netlify.app#base=roadmap&cov=official&zoom=10&center=-1.9256780081968785%2C30.20828247070313)._
+- Street names often have a two-letter code, which tells you the district you are in.
+- Lamps are fairly consistent on National Roads in Rwanda, but other designs can be sometimes found on some sections. - Roads marked in green mainly use lamps, with lamp arms that have a [slight curve](https://maps.app.goo.gl/oatgzfoVkRCh6UfJ7) near the end and extend past the lamppost. - Roads marked as red have lamps with [shorter arms](https://maps.app.goo.gl/B9E1RXDR4ZUonFjs6) and a sharper bend near the top of the lamppost. - Roads marked with blue use lamps with a longer arm that curves for the [entire length](https://maps.app.goo.gl/t21vjYtX5t6ndqHz7). - Grey roads rarely have lamps.
+- Lampposts along many national roads will have the road number painted in black letters. Below that, you will find the lamp number, which generally, but not always, increases the further from Kigali you get.
+- **Tea plantations **are common in Western Rwanda, and a couple other pockets.
+- Northeastern Rwanda has less extreme elevation compared to the rest of Rwanda. It more so consists of rolling hills and open agricultural land or undeveloped grassland.
+- **Volcanoes **and **volcanic rocks **can be seen in northwestern Rwanda.
+- The Akagera national park features a very **vegetated **yet **dry **landscape with wide unpaved roads that are reddish-brown in colour. You can also find these rectangular [waystones](https://www.google.com/maps/@-1.9022489,30.722706,2a,20y,181.31h,78.8t/data=!3m7!1e1!3m5!1sB9e29rgnkACmiNgJg_aagQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fw%3D900%26h%3D600%26panoid%3DB9e29rgnkACmiNgJg_aagQ%26cb_client%3Dmaps_sv.share%26yaw%3D182.35496720275722%26pitch%3D10.959278061715409%26thumbfov%3D18!7i16384!8i8192?coh=205409&entry=ttu) at intersections. This coverage was taken with the **brown **Google car. NOTE: There is some coverage on the [paved section](https://www.google.com/maps/@-1.8994956,30.6816537,2a,75y,17.57h,83.7t/data=!3m7!1e1!3m5!1sTssJn2-WhW4H8e6A7POLGQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DTssJn2-WhW4H8e6A7POLGQ%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D25.209553%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192?coh=205409&entry=ttu) south of the national park.
+
 ## Identifying Rwanda
 
 - Rwanda uses long **white front** and **yellow back** licence plates.
@@ -21,17 +32,6 @@ Guide updated on plonkit: 2026-07-17.
 - Villa neighbourhoods often have a lot of tall **security fences and walls**.
 - Rwanda drives on the **right**.
 - All motorcyclists in Rwanda are required to wear **red vests and helmets**.
-
-## Regional clues
-
-- Rwanda has **quite limited coverage**: street view is limited to Kigali, and a couple of other patches elsewhere in Rwanda. NOTE: Coverage is being sporadically released, so click the link below to view an up-to-date map. _You can check out the coverage in detail on [this site](https://sv-map.netlify.app#base=roadmap&cov=official&zoom=10&center=-1.9256780081968785%2C30.20828247070313)._
-- Street names often have a two-letter code, which tells you the district you are in.
-- Lamps are fairly consistent on National Roads in Rwanda, but other designs can be sometimes found on some sections. - Roads marked in green mainly use lamps, with lamp arms that have a [slight curve](https://maps.app.goo.gl/oatgzfoVkRCh6UfJ7) near the end and extend past the lamppost. - Roads marked as red have lamps with [shorter arms](https://maps.app.goo.gl/B9E1RXDR4ZUonFjs6) and a sharper bend near the top of the lamppost. - Roads marked with blue use lamps with a longer arm that curves for the [entire length](https://maps.app.goo.gl/t21vjYtX5t6ndqHz7). - Grey roads rarely have lamps.
-- Lampposts along many national roads will have the road number painted in black letters. Below that, you will find the lamp number, which generally, but not always, increases the further from Kigali you get.
-- **Tea plantations **are common in Western Rwanda, and a couple other pockets.
-- Northeastern Rwanda has less extreme elevation compared to the rest of Rwanda. It more so consists of rolling hills and open agricultural land or undeveloped grassland.
-- **Volcanoes **and **volcanic rocks **can be seen in northwestern Rwanda.
-- The Akagera national park features a very **vegetated **yet **dry **landscape with wide unpaved roads that are reddish-brown in colour. You can also find these rectangular [waystones](https://www.google.com/maps/@-1.9022489,30.722706,2a,20y,181.31h,78.8t/data=!3m7!1e1!3m5!1sB9e29rgnkACmiNgJg_aagQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fw%3D900%26h%3D600%26panoid%3DB9e29rgnkACmiNgJg_aagQ%26cb_client%3Dmaps_sv.share%26yaw%3D182.35496720275722%26pitch%3D10.959278061715409%26thumbfov%3D18!7i16384!8i8192?coh=205409&entry=ttu) at intersections. This coverage was taken with the **brown **Google car. NOTE: There is some coverage on the [paved section](https://www.google.com/maps/@-1.8994956,30.6816537,2a,75y,17.57h,83.7t/data=!3m7!1e1!3m5!1sTssJn2-WhW4H8e6A7POLGQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DTssJn2-WhW4H8e6A7POLGQ%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D25.209553%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192?coh=205409&entry=ttu) south of the national park.
 
 ## Spotlight
 

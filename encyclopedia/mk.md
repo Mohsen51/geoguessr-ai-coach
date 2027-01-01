@@ -1,7 +1,12 @@
 # North Macedonia (mk)
 
 Source: [Plonk It](https://www.plonkit.net/north-macedonia), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-07-05.
+Guide updated on plonkit: 2026-11-24.
+
+## Regional/city-specific clues
+
+- Generation 3 Coverage is **sparse**, only including some highways and some cities in the country. The cities of Skopje, Bitola, Kumanovo, Prilep, Tetovo, Veles, Ohrid, and Strumica are the only ones with significant coverage inside the city. You can view the official coverage in more detail on [this site](https://sv-map.netlify.app#base=roadmap&cov=official&zoom=9&center=41.4828622445409%2C22.178649902343754).
+- Skopje is the capital and by far the largest city. If you see any **large apartments **or **buildings**, you are almost guaranteed to be in Skopje.
 
 ## Identifying North Macedonia
 
@@ -15,11 +20,6 @@ Guide updated on plonkit: 2026-07-05.
 - The general landscape of North Macedonia consists of relatively **dry grasslands**, and small hills and scattered trees.
 - These **‘Greek Lamps’** on utility poles can be found in North Macedonia. They can also be found in various other countries, such as (unsurprisingly) [Greece](https://goo.gl/maps/rSnrVdTGecgndtDG9) or [Serbia](https://goo.gl/maps/VbPpwagrgE3j4Y5r9).
 - North Macedonia normally uses **yellow-filled** **in warning signs**. Most of Europe uses white ones. NOTE: In southeastern Europe, Greece also commonly uses yellow-filled in signs. Slovenia sometimes has yellow-filled signs.
-
-## Regional/city-specific clues
-
-- Generation 3 Coverage is **sparse**, only including some highways and some cities in the country. The cities of Skopje, Bitola, Kumanovo, Prilep, Tetovo, Veles, Ohrid, and Strumica are the only ones with significant coverage inside the city. You can view the official coverage in more detail on [this site](https://sv-map.netlify.app#base=roadmap&cov=official&zoom=9&center=41.4828622445409%2C22.178649902343754).
-- Skopje is the capital and by far the largest city. If you see any **large apartments **or **buildings**, you are almost guaranteed to be in Skopje.
 
 ## City-specific obituaries
 
@@ -38,7 +38,7 @@ Guide updated on plonkit: 2026-07-05.
 - Ohrid is the only large city located next to a** lake**.
 - These **long rectangular lamps** are only found in the city of Prilep.
 - These two **extremely rocky hills** are visible in some parts of the city of Prilep.
-- In GENERATION 3 coverage A** green truck** is visible behind the Google Car for a portion of the E-65. The truck is visible from Kichevo to Arbinovo. NOTE: This hint is mostly obsolete
+- In GENERATION 3 coverage A** green truck** is visible behind the Google Car for a portion of the E-65. The truck is visible from Kichevo to Arbinovo. NOTE: This hint is mostly obsolete.
 
 ## Community documents
 

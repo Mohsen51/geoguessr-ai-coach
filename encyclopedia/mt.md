@@ -3,6 +3,11 @@
 Source: [Plonk It](https://www.plonkit.net/malta), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-12-07.
 
+## Regional clues
+
+- Regular metal guardrails are rare on Gozo Island. **Low stone barriers** are more common instead.
+- Uniquely, all bus routes on Gozo Island are in the **300s**. These can be quite hard to see, meaning they are most useful in moving games.
+
 ## Identifying Malta
 
 - Malta drives on the **left**. NOTE: Cyprus also drives on the left.
@@ -16,11 +21,6 @@ Guide updated on plonkit: 2025-12-07.
 - Like the UK and Ireland, Malta uses these distinctive **double yellow no parking lines**.
 - **English** is the primary language of Malta.
 - Apart from English it is also common to see the **Maltese** language. Maltese uses the Latin script, but with unique letters, which include: - Ċ ċ - Ġ ġ - Ħ ħ - Ż ż
-
-## Regional clues
-
-- Regular metal guardrails are rare on Gozo Island. **Low stone barriers** are more common instead.
-- Uniquely, all bus routes on Gozo Island are in the **300s**. These can be quite hard to see, meaning they are most useful in moving games.
 
 ## Spotlight
 

@@ -1,29 +1,7 @@
 # Mexico (mx)
 
 Source: [Plonk It](https://www.plonkit.net/mexico), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
-Guide updated on plonkit: 2026-10-25.
-
-## Identifying Mexico
-
-- Most utility poles in Mexico are made of concrete and have an **octagonal shape**. There will often be engravings on the side. NOTE: Octagonal poles are also common in Colombia.
-- Mexico uses short licence plates with a large variety of designs. Front plates are required. NOTE: For an overview of the most common regional designs, see step 2.
-- The most typical Mexican road lines are white solid outer lines with a **single unbroken yellow middle line**. NOTE: [Single](https://goo.gl/maps/Dbjb5sJ1xcrQBTof7) broken yellow middle lines and [double](https://goo.gl/maps/L9YSqFc6h79idwkm8) yellow middle lines are also common.
-- These small, **cylindrical** white bollards with a **black base** are unique to Mexico. A yellow reflector can sometimes be seen, as well as a flat version.
-- Mexico has two general road shields; one for national highways with “MEXICO” written at the top and a slightly curvy design, and one for state roads which have straight borders, and typically has the state initials written at the top.
-- Mexican directional signs have a distinctly large, **all-caps** white font.
-- Mexican **kilometre markers** are white, with black font and outline.
-- **Cacti**, of many different species, are extremely common in Mexico.
-- Mexico uses the word “ALTO” on stop signs. NOTE: All of South America, as well as Puerto Rico, use the word “PARE”. Panama, Costa Rica, and Guatemala also use “ALTO”.
-- Arrows on signs are noticeably **very thick**.
-- **Yellow **accents on kerbs and bridge barriers are quite common.
-- You will commonly see wide cylindrical, **black or white water tanks** on rooftops.
-- **OXXO** and **Pemex** are two of the most popular gas station brands in Mexico. NOTE: While less common, OXXO can still be found in [other countries](https://www.google.com/maps/@-33.4481518,-70.5764202,3a,15y,199.57h,89.44t,1.18r/data=!3m7!1e1!3m5!1sJaAVdAE4oby9-yp1rsx3PQ!2e0!5s20230501T000000!7i16384!8i8192?entry=ttu).
-- Many place names in Mexico are of [Nahuatl](https://en.wikipedia.org/wiki/Nahuatl) origin, featuring a lot of ‘x’ and ‘tl’ as well as ‘-ec’ and ‘-tlan’ suffixes.
-- Mexico uses **circular** electricity counters. NOTE: Circular electricity counters are not unique to Mexico and can also be found in the US, Guatemala, Dominican Republic and the Philippines.
-- United States car brands are popular in Mexico. In particular, you will see a lot of **pickup trucks**.
-- Mexico is one of very few Latin American countries that has **Generation 2 coverage**. NOTE: Brazil has some Generation 2, but it is considerably more rare, as most of it is overwritten.
-- The Generation 3 coverage in Mexico mainly feature two cars: - A white car with a **stubby antenna**. There is a diagonal coil wrapped around the antenna. - A white car with a more **visible **back and a long red **brake light** instead of an antenna. It is possible to find a white car without a stubby antenna, but with a tiny [sliver](https://goo.gl/maps/qxynyEHgmp85RBmu5) visible where the antenna should be.
-- The Generation 4 cars in Mexico commonly have a visible front and can feature various different colour patterns. The three most common ones are: - Blue - White with a blue stripe - Black
+Guide updated on plonkit: 2026-12-26.
 
 ## Region-specific clues
 
@@ -90,24 +68,46 @@ Guide updated on plonkit: 2026-10-25.
 - This style of **cobblestone pavement**, unorganised with irregular tiles, can be found in most of the central states, but is by far most commonly found in the states of Nayarit, Jalisco, Colima, and Queretaro.
 - This pavement consisting of **hexagonal tiles** is found in Puebla and Tlaxcala.
 - This exact pavement design with **three lines** of cobblestone patterning is mainly found in Oaxaca.
-- Taxis in and around Mexico City have a white lower half with a **pink upper half**.
+
+## Identifying Mexico
+
+- Most utility poles in Mexico are made of concrete and have an **octagonal shape**. There will often be engravings on the side. NOTE: Octagonal poles are also common in Colombia.
+- Mexico uses short licence plates with a large variety of designs. Front plates are required. NOTE: For an overview of the most common regional designs, see step 2.
+- The most typical Mexican road lines are white solid outer lines with a **single unbroken yellow middle line**. NOTE: [Single](https://goo.gl/maps/Dbjb5sJ1xcrQBTof7) broken yellow middle lines and [double](https://goo.gl/maps/L9YSqFc6h79idwkm8) yellow middle lines are also common.
+- These small, **cylindrical** white bollards with a **black base** are unique to Mexico. A yellow reflector can sometimes be seen, as well as a flat version.
+- Mexico has two general road shields; one for national highways with “MEXICO” written at the top and a slightly curvy design, and one for state roads which have straight borders, and typically has the state initials written at the top.
+- Mexican directional signs have a distinctly large, **all-caps** white font.
+- Mexican **kilometre markers** are white, with black font and outline.
+- **Cacti**, of many different species, are extremely common in Mexico.
+- Mexico uses the word “ALTO” on stop signs. NOTE: All of South America, as well as Puerto Rico, use the word “PARE”. Panama, Costa Rica, and Guatemala also use “ALTO”.
+- Arrows on signs are noticeably **very thick**.
+- **Yellow **accents on kerbs and bridge barriers are quite common.
+- You will commonly see wide cylindrical, **black or white water tanks** on rooftops. NOTE: Similar looking water tanks exist in Peru and Argentina.
+- **OXXO** and **Pemex** are two of the most popular gas station brands in Mexico. NOTE: While less common, OXXO can still be found in [other countries](https://www.google.com/maps/@-33.4481518,-70.5764202,3a,15y,199.57h,89.44t,1.18r/data=!3m7!1e1!3m5!1sJaAVdAE4oby9-yp1rsx3PQ!2e0!5s20230501T000000!7i16384!8i8192?entry=ttu).
+- Many place names in Mexico are of [Nahuatl](https://en.wikipedia.org/wiki/Nahuatl) origin, featuring a lot of ‘x’ and ‘tl’ as well as ‘-ec’ and ‘-tlan’ suffixes.
+- Mexico uses **circular** electricity counters. NOTE: Circular electricity counters are not unique to Mexico and can also be found in the US, Guatemala, Dominican Republic and the Philippines.
+- United States car brands are popular in Mexico. In particular, you will see a lot of **pickup trucks**.
+- Mexico is one of very few Latin American countries that has **Generation 2 coverage**. NOTE: Brazil has some Generation 2, but it is considerably more rare, as most of it is overwritten.
+- The Generation 3 coverage in Mexico mainly feature two cars: - A white car with a **stubby antenna**. There is a diagonal coil wrapped around the antenna. - A white car with a more **visible **back and a long red **brake light** instead of an antenna. It is possible to find a white car without a stubby antenna, but with a tiny [sliver](https://goo.gl/maps/qxynyEHgmp85RBmu5) visible where the antenna should be.
+- The Generation 4 cars in Mexico commonly have a visible front and can feature various different colour patterns. The three most common ones are: - Blue - White with a blue stripe - Black
 
 ## Spotlight
 
+- Taxis in and around Mexico City have a white lower half with a **pink upper half**.
+- The 54 through northeastern Zacatecas is recognizable because it is a divided highway which features **yucca trees** spammed on both sides of the road. The road angle is generally northeast.
+- The 40D that crosses the Sinaloa-Durango state line is recognizable by the stunning lush **cliffs **and mountains along the road. The highway commonly passes through tunnels. In some coverage, the cliffs can look dry.
+- This road divider with a **yellow** **top **and **bottom **edge is found all along the 95D from Mexico City to Acapulco.
 - The area around **Mexicali** features flat farmland with a ridge to the west. [Washingtonia](https://goo.gl/maps/Z9JhouH2WnYeJW1z8)[ palms](https://goo.gl/maps/Z9JhouH2WnYeJW1z8) are very common and these [poles](https://goo.gl/maps/JG3LABTi1T4aSrzc9) made out of brown wood can be found.
 - The area around Poza Rica in Veracruz features a lot of **citrus tree plantations**. It is common to see large amounts of these trees grown right on top of the hills.
 - The area around Ciudad Obregon is distinct due to the **pinkish-tan soil **and **canals **found around the city’s agricultural areas.
 - The **twin volcanoes** of Iztaccíhuatl and Popocatépetl are found on the border between the State of Mexico and Puebla. Keep in mind that they are [usually much less visible](https://goo.gl/maps/3zngjfu2ucdDwvcV6) than depicted in the image, which is just for reference.
 - **Cerro del Bernal **is a distinct extinct volcano that is found in southern Tamaulipas. It can be found heading directly northwest of Tampico or west of Morón.
 - This extremely **long **and **flat ridge** is found in the Sierra del Abra Tanchipa Biosphere Reserve in eastern San Luis Potosi.
-- This tall, flat ridge, with very **prominent ridgelines**, belongs to the Maderas del Carmen Biosphere Reserve in Northern Coahuila near the US border. NOTE: The only road the mountain range can be observed from is the Federal Highway 53 that leads to Boquillas del Carmen.
+- This tall, flat ridge, with very **prominent ridgelines**, belongs to the Maderas del Carmen Biosphere Reserve in Northern Coahuila near the US border.
 - The outskirts of Ciudad Juárez features a lot of dirt roads with a distinct shade of **orange soil **and **low shrubs**.
 - The area around San Cristóbal Suchixtlahuaca and south of it in Oaxaca often feature rolling hills with really distinct **orange **and **beige**-tinged soil, passing from one colour to the other with each hill. The beige-tinged soil can be seen more [prominent](https://goo.gl/maps/HzfgXbCXgYegsKodA) in some locations.
 - The town of Guaymas has a lot of **jagged **cliffs and mountains that make the area very distinct. The soil is also distinctly pinkish and organ-pipe cacti can be seen scattered on the hills and next to the road.
 - The town of Las Coloradas is famously known for the **pink lakes** around the area.
-- The 54 is a divided highway that runs through northeastern Zacatecas which features **yucca trees** spammed on both sides of the road. Additionally, the streetview car is often exposed and appears almost [white](https://goo.gl/maps/BfA6FLRVcL371P9z9) due to the sunlight.
-- The 40D that crosses the Sinaloa-Durango state line is recognizable by the stunning lush **cliffs **and mountains along the road. The highway commonly passes through tunnels and the road itself features **double yellow** middle roadlines.
-- This road divider with a **yellow** **top **and **bottom **edge is found all along the 95D from Mexico City to Acapulco.
 - The Eurus Wind Farm is located in southeast Oaxaca and is the largest wind farm in Mexico. Rows of **wind turbines** can be found along the 190 around Juchitán de Zaragoza.
 - Most lamp posts and lamp arms in Aguascalientes city are **yellow**. NOTE: They are **not **exclusive and are only very common.
 - This lamp with a **black **rectangular head is found in Cuernavaca.

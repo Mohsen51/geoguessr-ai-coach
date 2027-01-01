@@ -3,24 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/oman), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-03-28.
 
-## Identifying Oman
-
-- Most of Oman features a **desert landscape** with little vegetation. While the middle and southern half is mostly flat, the north coast features dry mountains similar to those found in the UAE. The southern coast also has mountains, though less dry.
-- The Omani Google car drivers covered a lot of small tracks in the middle of the Omani desert.
-- Licence plates on private vehicles are generally yellow, while commercial vehicles have red plates.
-- The coverage in Oman was taken with a white pickup truck. In most locations, the truck is fully blurred out, however you may sometimes see the antenna or the front of the car.
-- The official language in Oman is **Arabic**. NOTE: Due to high tourism, signs in Oman often have English writing alongside Arabic. The same also applies to the UAE.
-- Roads in Oman use **yellow outer** and **white middle lines.** NOTE: This is also common in the UAE, Israel, Jordan, as well as occasionally found in Qatar.
-- **Black-and-yellow curbs** are common in Oman. NOTE: The UAE also commonly uses similar curbs.
-- Buildings in Oman are typically made of** light-coloured stone**. The houses are **‘blocky’ **but still quite **ornate**, and they are usually surrounded by a matching fence, which often has an even more ornate gate. NOTE: Buildings in the UAE are often very similar.
-- Directional signs are** blue with white text** and are usually in **Arabic and English**. NOTE: The UAE and Qatar use similar signs.
-- Many signposts in Oman have **black-and-white stripes**. NOTE: Within the Middle East, striped signposts are only found in Oman and the UAE.
-- Oman typically uses wooden poles, which have pole tops consisting of three varying designs. The first two have 3 insulators, symmetrically attached to a horizontal metal bar. The design with the [metal triangle above the wooden pole](https://maps.app.goo.gl/iQkF9QogKvu641R2A) is unique to Oman. The third design has the [insulators attached to the side](https://maps.app.goo.gl/V2Ziykrp3nrm2k1b7). Poles in general are more common in Oman than in the UAE or Qatar.
-- Oman uses **black-and-yellow **chevrons that have an unusually large number of arrows.
-- High voltage pylons painted with a red and white pattern are common in Oman. NOTE: Within the Middle East, red and white painted pylons can also less commonly be found in [Qatar](https://maps.app.goo.gl/mgn1HPR1K2dP6zwp8).
-- The vast majority of garbage bins in Oman are either black and made of plastic or metallic and grey, with a** three-leaf logo** and the text **‘be’ah’** below it. NOTE: Garbage bins in [the UAE](https://maps.app.goo.gl/GaydqmWgcZEWEULK6) will occasionally have the text “bee’ah”, with two E’s. The bins are often more colourful too.
-- Oman uses white taxis, which have orange-coloured panels on each side.
-
 ## Region-specific clues
 
 - Northern Oman features a **dry mountainous landscape** similar to eastern UAE. The south coast of Oman also rarely features some similar mountains.
@@ -53,6 +35,24 @@ Guide updated on plonkit: 2026-03-28.
 
 - A **regular-looking antenna** that **faces upwards** is mainly found around and west of Muscat, as well as on highways in the northwest. A few other pockets include [Al Buraimi](https://maps.app.goo.gl/AAPLiRFwg7ZqPhS7A) and [Sohar](https://maps.app.goo.gl/nHSFUkLhoNNuKW6L8).
 - A **forwards-facing antenna** is only found in and around Muscat.
+
+## Identifying Oman
+
+- Most of Oman features a **desert landscape** with little vegetation. While the middle and southern half is mostly flat, the north coast features dry mountains similar to those found in the UAE. The southern coast also has mountains, though less dry.
+- The Omani Google car drivers covered a lot of small tracks in the middle of the Omani desert.
+- Licence plates on private vehicles are generally yellow, while commercial vehicles have red plates.
+- The coverage in Oman was taken with a white pickup truck. In most locations, the truck is fully blurred out, however you may sometimes see the antenna or the front of the car.
+- The official language in Oman is **Arabic**. NOTE: Due to high tourism, signs in Oman often have English writing alongside Arabic. The same also applies to the UAE.
+- Roads in Oman use **yellow outer** and **white middle lines.** NOTE: This is also common in the UAE, Israel, Jordan, as well as occasionally found in Qatar.
+- **Black-and-yellow curbs** are common in Oman. NOTE: The UAE also commonly uses similar curbs.
+- Buildings in Oman are typically made of** light-coloured stone**. The houses are **‘blocky’ **but still quite **ornate**, and they are usually surrounded by a matching fence, which often has an even more ornate gate. NOTE: Buildings in the UAE are often very similar.
+- Directional signs are** blue with white text** and are usually in **Arabic and English**. NOTE: The UAE and Qatar use similar signs.
+- Many signposts in Oman have **black-and-white stripes**. NOTE: Within the Middle East, striped signposts are only found in Oman and the UAE.
+- Oman typically uses wooden poles, which have pole tops consisting of three varying designs. The first two have 3 insulators, symmetrically attached to a horizontal metal bar. The design with the [metal triangle above the wooden pole](https://maps.app.goo.gl/iQkF9QogKvu641R2A) is unique to Oman. The third design has the [insulators attached to the side](https://maps.app.goo.gl/V2Ziykrp3nrm2k1b7). Poles in general are more common in Oman than in the UAE or Qatar.
+- Oman uses **black-and-yellow **chevrons that have an unusually large number of arrows.
+- High voltage pylons painted with a red and white pattern are common in Oman. NOTE: Within the Middle East, red and white painted pylons can also less commonly be found in [Qatar](https://maps.app.goo.gl/mgn1HPR1K2dP6zwp8).
+- The vast majority of garbage bins in Oman are either black and made of plastic or metallic and grey, with a** three-leaf logo** and the text **‘be’ah’** below it. NOTE: Garbage bins in [the UAE](https://maps.app.goo.gl/GaydqmWgcZEWEULK6) will occasionally have the text “bee’ah”, with two E’s. The bins are often more colourful too.
+- Oman uses white taxis, which have orange-coloured panels on each side.
 
 ## Spotlight
 

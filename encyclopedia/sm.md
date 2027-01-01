@@ -3,6 +3,10 @@
 Source: [Plonk It](https://www.plonkit.net/san-marino), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2024-08-06.
 
+## Regional clues
+
+- The Superstrada di San Marino runs from the border village of Dogana to the City of San Marino. It is the **only divided road** in the country, and the lanes are separated by a **metal guardrail**.
+
 ## Identifying San Marino
 
 - The 739m-tall **Monte Titano** dominates the surrounding landscape and is visible from almost every point in the Republic. NOTE: Look for the **three towers** to safely identify it.
@@ -13,10 +17,6 @@ Guide updated on plonkit: 2024-08-06.
 - San Marino is the only country in the world to use **yellow **chevrons with **burgundy red **arrows.
 - These **elaborate pedestrian crossings**, with painted blue crosswalks and hanging signs, are specific to San Marino.
 - **Lime-green bins** are particularly common in San Marino. In Generation 4 coverage some of them have been replaced by **black **bins.
-
-## Regional clues
-
-- The Superstrada di San Marino runs from the border village of Dogana to the City of San Marino. It is the **only divided road** in the country, and the lanes are separated by a **metal guardrail**.
 
 ## Spotlight
 

@@ -3,6 +3,12 @@
 Source: [Plonk It](https://www.plonkit.net/puerto-rico), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2025-12-12.
 
+## Regional clues
+
+- Southern Puerto Rico can often look distinctly **drier** than the rest of the island.
+- The North and South coasts of Puerto Rico typically feature flat **coastal plains** or **rolling hills**.
+- Most of the **mountainous regions** of Puerto Rico are located in the middle section of the country. Most of the coverage in these areas is limited to divided highways.
+
 ## Identifying Puerto Rico
 
 - Puerto Rico is a United States overseas territory. As such, it is counted as **the US** for country streaks purposes.
@@ -18,12 +24,6 @@ Guide updated on plonkit: 2025-12-12.
 - Stop signs in Puerto Rico say ‘**PARE**’ instead of stop. NOTE: ‘PARE’ is also used in all of South America as well as the Dominican Republic.
 - Puerto Rican kilometre markers are tall, green and with “**km**” written at the top, followed by a number written vertically in large text.
 - Most homes in Puerto Rico are made of **concrete** and have **flat rooftops**. Metal gates in front of homes are common features as well, especially in urban areas. NOTE: Homes in other areas of Latin America can have a similar appearance.
-
-## Regional clues
-
-- Southern Puerto Rico can often look distinctly **drier** than the rest of the island.
-- The North and South coasts of Puerto Rico typically feature flat **coastal plains** or **rolling hills**.
-- Most of the **mountainous regions** of Puerto Rico are located in the middle section of the country. Most of the coverage in these areas is limited to divided highways.
 
 ## Spotlight
 

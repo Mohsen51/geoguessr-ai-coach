@@ -3,30 +3,6 @@
 Source: [Plonk It](https://www.plonkit.net/vietnam), licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Text only; open the page for the pictures.
 Guide updated on plonkit: 2026-10-29.
 
-## Identifying Vietnam
-
-- Vietnam drives on the **right side** of the road. NOTE: Cambodia and the Philippines are the only other southeast Asian countries with normal Street View that drive on the right side.
-- Vietnamese licence plates are **white** with black lettering. Both long and short versions are in use.
-- The Vietnamese language uses a modified version of the Latin script, but with a far larger number of **diacritics** than any other script found on Street View. Words are generally somewhat short, typically consisting of a **single syllable**.
-- The most common bollard type is a small square concrete bollard that is painted **white with a red top**.
-- The posts of road signs are usually painted with a **red and white stripe** pattern.
-- Road signs have a **yellow-orange background**. Within southeast Asia, this is unique.
-- Waystones that are painted white with a **colourful top**, usually red or blue, are common throughout the country. NOTE: Waystones like these are also common in Thailand and Cambodia. Often, they will include the road number in a large font on the side, and in a smaller font in the red area on the back and front. In addition, the front and back will list distances to towns. This information can be really helpful with pinpointing.
-- Chevrons are either **black on yellow** or **white on red** and typically only have one arrow.
-- Directional signs are typically blue with either a very [thin white border](https://maps.app.goo.gl/u7UCtnpyaBFKZ1bR6) or no border at all. The signs usually contain white arrows, which rather than being orthogonal often point in slightly strange directions.
-- While multiple different types of road lines, both white and yellow, can be found in Vietnam, unusually **short yellow middle dashes** are particularly common and distinct.
-- Minor roads made of **concrete blocks** are very common in Vietnam. NOTE: This is also common in both the Philippines and Thailand, and to a lesser extent in Indonesia.
-- Vietnam uses A-type guardrails. Instead of having just one colour, each reflector is **red** on one side and **yellow** on the other, making them very recognisable.
-- Red and white striped concrete safety barriers are somewhat common on mountain roads.
-- **Holey poles**, with holes either only on the lower half or almost all the way to the top, are common in Vietnam. NOTE: The only other Asian country that commonly has holey poles is Sri Lanka, where the holes are [significantly larger](https://maps.app.goo.gl/srBQjDH9RRz2uPG48).
-- Vietnam often has round concrete poles with indents and **small pin holes** near the top. NOTE: The same type of pole is also common in [Cambodia](https://goo.gl/maps/JdVDH4F2dURiwAew8) as well as in [Taiwan](https://maps.app.goo.gl/pzPeYUqFoGAVftCb9).
-- Poletops shaped like **upside down trapezoids** are common in Vietnam. NOTE: These may look similar to the poletops found in [central and northern Sulawesi](https://maps.app.goo.gl/F77f85pkPtnfWexk6), Indonesia.
-- Double poles, which can be of different varieties, are fairly common in Vietnam.
-- Utility poles often feature these light grey **electricity boxes**, which can have anywhere from 1 to 4 small indented windows. They have a very characteristic shape, where the bottom part** slopes down **slightly.
-- Vietnam has a fair amount of **motorcycle coverage**. This can be recognized by the unique shape of the car blur, which vaguely resembles the shape of a bone, and extends slightly higher up on one side. Sometimes you will only see the [helmet of the motorcyclist](https://maps.app.goo.gl/Md2n5vSVD72w2y197). There is both Generation 3 and [Generation 4](https://maps.app.goo.gl/C1gwqT4kMgTz54pE6) motorcycle coverage. Vietnam has by far the most motorcycle coverage in the world. In particular, if you see this type of coverage in a rural place, you are almost guaranteed to be in Vietnam.
-- **Shitcam** can be found in some areas of Vietnam. Notably, the shitcam coverage has a car blur similar to the one from the previous tip, which makes it distinct from other countries where shitcam usually has a larger and more circular blur. NOTE: The areas in which shitcam can be found will be discussed further at the end of step 2.
-- It is somewhat common to see grains being spread out on roads to dry. NOTE: This practice is also common in the Philippines, and more rarely in Thailand as well.
-
 ## Regional clues
 
 - **Addresses on signs** are _extremely _common in Vietnam, in particular on storefronts. These addresses follow a hierarchical sequence that usually goes from specific (house/building) to general (city/province). These can be tremendously helpful to find your exact location. Usually an address will contain all or some of the following elements, from left to right: - House and street number - Ward/commune: - - Ward (urban areas): **phường** - - Commune (rural areas): **xã** - District: - - Urban district: **quận** - - Rural district: **huyện** - - District level town: **thị xã** - - Municipal/provincial city:** thành phố** - Province/City - - Province: **tỉnh** - - Municipality: **thành phố **(a municipality in Vietnam is a city that is on the same administrative level as a province, such as Ha Noi, or Hải Phòng) These words are often abbreviated. For example, huyện can be abbreviated as just H., thành phố as just TP., etc. Additionally, sometimes the province itself may be abbreviated, for instance [here](https://maps.app.goo.gl/jrN2XEvhZ31gQmJy5) Thái Bình is abbreviated as TB.
@@ -60,6 +36,30 @@ Guide updated on plonkit: 2026-10-29.
 - Thin **bamboo poles** can be found in rural areas of the northwestern mountains.
 - Poles in the northern parts of the country will often have **black pole stickers**, similar to those found in Malaysia but often with a more simple design.
 - Shitcam is only found in a few spots in the Red River Delta.
+
+## Identifying Vietnam
+
+- Vietnam drives on the **right side** of the road. NOTE: Cambodia and the Philippines are the only other southeast Asian countries with normal Street View that drive on the right side.
+- Vietnamese licence plates are **white** with black lettering. Both long and short versions are in use.
+- The Vietnamese language uses a modified version of the Latin script, but with a far larger number of **diacritics** than any other script found on Street View. Words are generally somewhat short, typically consisting of a **single syllable**.
+- The most common bollard type is a small square concrete bollard that is painted **white with a red top**.
+- The posts of road signs are usually painted with a **red and white stripe** pattern.
+- Road signs have a **yellow-orange background**. Within southeast Asia, this is unique.
+- Waystones that are painted white with a **colourful top**, usually red or blue, are common throughout the country. NOTE: Waystones like these are also common in Thailand and Cambodia. Often, they will include the road number in a large font on the side, and in a smaller font in the red area on the back and front. In addition, the front and back will list distances to towns. This information can be really helpful with pinpointing.
+- Chevrons are either **black on yellow** or **white on red** and typically only have one arrow.
+- Directional signs are typically blue with either a very [thin white border](https://maps.app.goo.gl/u7UCtnpyaBFKZ1bR6) or no border at all. The signs usually contain white arrows, which rather than being orthogonal often point in slightly strange directions.
+- While multiple different types of road lines, both white and yellow, can be found in Vietnam, unusually **short yellow middle dashes** are particularly common and distinct.
+- Minor roads made of **concrete blocks** are very common in Vietnam. NOTE: This is also common in both the Philippines and Thailand, and to a lesser extent in Indonesia.
+- Vietnam uses A-type guardrails. Instead of having just one colour, each reflector is **red** on one side and **yellow** on the other, making them very recognisable.
+- Red and white striped concrete safety barriers are somewhat common on mountain roads.
+- **Holey poles**, with holes either only on the lower half or almost all the way to the top, are common in Vietnam. NOTE: The only other Asian country that commonly has holey poles is Sri Lanka, where the holes are [significantly larger](https://maps.app.goo.gl/srBQjDH9RRz2uPG48).
+- Vietnam often has round concrete poles with indents and **small pin holes** near the top. NOTE: The same type of pole is also common in [Cambodia](https://goo.gl/maps/JdVDH4F2dURiwAew8) as well as in [Taiwan](https://maps.app.goo.gl/pzPeYUqFoGAVftCb9).
+- Poletops shaped like **upside down trapezoids** are common in Vietnam. NOTE: These may look similar to the poletops found in [central and northern Sulawesi](https://maps.app.goo.gl/F77f85pkPtnfWexk6), Indonesia.
+- Double poles, which can be of different varieties, are fairly common in Vietnam.
+- Utility poles often feature these light grey **electricity boxes**, which can have anywhere from 1 to 4 small indented windows. They have a very characteristic shape, where the bottom part** slopes down **slightly.
+- Vietnam has a fair amount of **motorcycle coverage**. This can be recognized by the unique shape of the car blur, which vaguely resembles the shape of a bone, and extends slightly higher up on one side. Sometimes you will only see the [helmet of the motorcyclist](https://maps.app.goo.gl/Md2n5vSVD72w2y197). There is both Generation 3 and [Generation 4](https://maps.app.goo.gl/C1gwqT4kMgTz54pE6) motorcycle coverage. Vietnam has by far the most motorcycle coverage in the world. In particular, if you see this type of coverage in a rural place, you are almost guaranteed to be in Vietnam.
+- **Shitcam** can be found in some areas of Vietnam. Notably, the shitcam coverage has a car blur similar to the one from the previous tip, which makes it distinct from other countries where shitcam usually has a larger and more circular blur. NOTE: The areas in which shitcam can be found will be discussed further at the end of step 2.
+- It is somewhat common to see grains being spread out on roads to dry. NOTE: This practice is also common in the Philippines, and more rarely in Thailand as well.
 
 ## Spotlight
 
